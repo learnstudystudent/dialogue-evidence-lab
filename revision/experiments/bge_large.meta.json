@@ -1,0 +1,33 @@
+{
+  "python": "3.12.7",
+  "input_sha256": "9890142004e699a5ec19ba3894fe20de2204075e3be905b49beccb3fe2862e45",
+  "n": 48,
+  "batch": 8,
+  "model": "bge_large",
+  "code_sha256": {
+    "stimuli.py": "e903058646bb87c2232108b76dcd9232ccdd5a4ffeb3fdf69de0467dfb8fac9c",
+    "predict.py": "446e89435ea2b1aed6a22beac65e4aeacc9da8d698da557a1c562b7211b99135",
+    "fetch_qwen.py": "af6be6155b9ba08f23fd93fac12a588b2bbdf6b8606f606012989a884a19b0e9"
+  },
+  "torch": "2.9.0+cu128",
+  "transformers": "5.4.0",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "training_items": 240,
+  "sklearn": "1.5.1",
+  "exact_text_overlap": 0,
+  "supervision": "separate synthetic training utterances",
+  "model_name": "BAAI/bge-large-zh-v1.5",
+  "config_revision": "79e7739b6ab944e86d6171e44d24c997fc1e0116",
+  "weights_revision": "0cc67d9f159c4037e86efde28c42dadf6e3de7aa",
+  "config_sha256": "2d4f53504b43a856f982dad647835c0ae98f91a73c8ff0db95ab89e3e4806fa9",
+  "tokenizer_sha256": "7dfbf1966ebf99d471c3796e9b457329d2b2182b817e144f1e904b957745c839",
+  "weights_sha256": "74541fa3bddf35c2ed35a7c21542776fb830cde7d372dbe05ca42aa70f2bf904",
+  "pooling": "last_hidden_state [:,0,:] L2 normalised",
+  "dtype": "float32",
+  "classifier": "LinearSVC",
+  "C": 10.0,
+  "iterations": 341,
+  "runtime_seconds_including_load": 10.617,
+  "predictions_sha256": "c9b3e04ec606c148e046f734a5664d88d2cff8cb3d9272395b8b2357d4742734"
+}

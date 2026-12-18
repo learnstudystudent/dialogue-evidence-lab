@@ -1,0 +1,75 @@
+{
+  "predictions": 1193,
+  "prediction_sha256": "8dfb0607e74fd9f844389b238d35e9e5e5aa6a98e05a2cf6e2740b191defc024",
+  "n": 1168,
+  "hits": {
+    "originalF": 42,
+    "fixed": 71,
+    "union": 126,
+    "carry": 80,
+    "direct0": 133
+  },
+  "paired": {
+    "carry minus fixed": {
+      "win": 9,
+      "loss": 0,
+      "net": 9,
+      "pp": 0.770548,
+      "ci_dialog": [
+        0.336417,
+        1.299827
+      ]
+    },
+    "carry minus union": {
+      "win": 17,
+      "loss": 63,
+      "net": -46,
+      "pp": -3.938356,
+      "ci_dialog": [
+        -5.513147,
+        -2.44964
+      ]
+    },
+    "direct0 minus union": {
+      "win": 20,
+      "loss": 13,
+      "net": 7,
+      "pp": 0.599315,
+      "ci_dialog": [
+        -0.343053,
+        1.557093
+      ]
+    },
+    "direct0 minus originalF": {
+      "win": 100,
+      "loss": 9,
+      "net": 91,
+      "pp": 7.791096,
+      "ci_dialog": [
+        6.015597,
+        9.682948
+      ]
+    }
+  },
+  "slack": {
+    "before_sentences": 1704,
+    "before_words": 34177,
+    "before_sentence_full": 410,
+    "before_word_full": 37,
+    "before_room_both": 743,
+    "after_sentences": 1338,
+    "after_words": 26918,
+    "can_add": 199,
+    "did_add": 199,
+    "added_paragraphs": 225,
+    "empty": 0,
+    "ceiling": 81,
+    "direct0_drops_F_paragraph": 362,
+    "direct0_drops_fixed_paragraph": 1053
+  },
+  "sources": {
+    "carry.py": "56a0dc2cebb039b094a91302feb4229a8961ca5db59b436f65391c18e057b5a9",
+    "CARRY.md": "4c8c613c8155cdc0dda94462bdc2b48d73df78e566d024c507fdb9e08e4656cb",
+    "results.json": "376f1a17da8c024ff1dc73987b9f4adff0bb42a2ed76ee0024137fb32e495d9a"
+  }
+}

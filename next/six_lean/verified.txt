@@ -1,0 +1,96 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+generate.py sha256_lf=bd962ca1ce2b9b75722b626299b03e3b723910f1dff1cea9bd46699e1fc364dd
+SixSpec.lean sha256_lf=03de6a26fe74b714bcd252d915d1e470b50607fb8a682b8d51ef0553d2d8a5b6
+replaying SixSpec
+PASS SixSpec theorems=0
+PASS regenerated SixData.lean
+SixData.lean sha256_lf=193701e7d906b1b36124e8814e6741f1d1ac4b23add4f574deaf2d3ed85e3756
+'SixGame.accepted4' depends on axioms: [propext]
+'SixGame.accepted5' depends on axioms: [propext]
+'SixGame.accepted6' depends on axioms: [propext]
+replaying SixData
+PASS SixData theorems=3
+SixTransport.lean sha256_lf=2b33c31e5d6f3340cdc1318417050c21b808b94f2ea87b91dc13cb2ce62575d0
+'SixGame.score_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.each6_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.sum6_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.sum6_nat_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.lift_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.lift_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.lifted_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.transport_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.verified_header' depends on axioms: [propext, Quot.sound]
+'SixGame.verified_at' depends on axioms: [propext, Quot.sound]
+'SixGame.verified_upper' depends on axioms: [propext, Quot.sound]
+'SixGame.verified_lower' depends on axioms: [propext, Quot.sound]
+'SixGame.common_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.separate_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.separate_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.base_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.wall_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixTransport
+PASS SixTransport theorems=18
+SixPolicy.lean sha256_lf=9a523cd034d6655ee0d07efecacd986951046613b119c2cb54675d924761276c
+'SixGame.separate_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.mean_add' depends on axioms: [propext, Quot.sound]
+'SixGame.mean_mul' depends on axioms: [propext, Quot.sound]
+'SixGame.mean_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.mean_const' depends on axioms: [propext, Quot.sound]
+'SixGame.mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.rows_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.common_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.ticket_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.tickets_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.positive_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.endpoint_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.endpoint_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.scale_mean' depends on axioms: [propext, Quot.sound]
+'SixGame.mixed_mean' depends on axioms: [propext, Quot.sound]
+'SixGame.scale_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.mixed_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.mixed_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.mixed_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixPolicy
+PASS SixPolicy theorems=20
+SixFrontier.lean sha256_lf=49e0725abdd256d3dc19534c2a4ec9c9afc4decabc5fd20577b9760645ce0a57
+'SixGame.checked_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.left_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.right_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.strict_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.real_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.sep_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.wall_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.exact_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.exact_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.every_optimizer_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.necessary_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.relaxed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.strict_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.optimal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.wider_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.wider_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.wider_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.width_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.width_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.width_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.width_six_or_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.case_inputs' depends on axioms: [propext]
+'SixGame.all_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.gap_for_every_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.rows_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.frontier_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.all_width_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.verify_bits' depends on axioms: [propext]
+'SixGame.mask_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.mask_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixGame.bits_roundtrip' depends on axioms: [propext]
+'SixGame.mask_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixFrontier
+PASS SixFrontier theorems=36
+PASS modules=5 unique_theorems=77 axiom_reports=77

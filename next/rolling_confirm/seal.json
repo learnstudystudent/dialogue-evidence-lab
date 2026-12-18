@@ -1,0 +1,8 @@
+{
+  "rolling_confirm/PROTOCOL.md": "b28199ef792f99046286d84bbe001bb93d4ccd076e8496a86f179dad51252523",
+  "rolling_confirm/seal.py": "fbd76396eb29c154a147b5a51b5f8220f365cd1a52630968a7c56834fdb0e4e9",
+  "rolling_confirm/replay.py": "733a7baac60aa5597f50f247a0b25a435c453dfc75cbcc1ff6e471d8cae9544b",
+  "confirm/lock.json": "7240c2628ea75b0d39a441aa06a1313cf61de3d9e18cababb6728a10dc577628",
+  "confirm/results.json": "a4980c70b9fcad57a3912e09dded567e60528862877b107ca9044cf970bf6a48",
+  "confirm/audit.py": "b72c5ec88cbdca217ed65790861495124a19e09b45d39356f2f66e6be629b393"
+}

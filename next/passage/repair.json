@@ -1,0 +1,870 @@
+{
+  "predeclared": {
+    "REPAIR_PROTOCOL.md": "f1f59f58102b3a4b6e250e12af609884c1507b78de54d004f1f508729ee68bd3",
+    "bids.py": "663b98d1a983ab6459a9057befe41f119a4b984a8ffc3649dff9a4e24b09aa55",
+    "study.py": "edeeefe291a17b8f846aa7cb1bf98325de26e04f76e40b4215e76078be0ea8bc",
+    "whole.py": "138d81c4926b6b6bc5cb019d53f8e12cd6a740936f1b3820d77adf63ed55d85d",
+    "results.json": "28ddb2023148070e2ca9c5bd9e254c0caf363ccfeda4a1234ba4888d627431ce"
+  },
+  "prelabel_rounds": 416,
+  "paired_selection_checks": 1664,
+  "prediction_sha256": "308a57a3baa648b6b7be0aea0151251b75ad29c28076b96867392fb600dcd36e",
+  "results": {
+    "static.ten": {
+      "n": 399,
+      "dialogs": 86,
+      "summary": {
+        "original": {
+          "hit": 21,
+          "whole": 456,
+          "added": 0,
+          "dropped": 0,
+          "added_turns": 0,
+          "sentences": 3990,
+          "words": 85433,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 0,
+          "word_decrease": 0,
+          "empty": 0,
+          "same_set": 399
+        },
+        "keep.strict": {
+          "hit": 33,
+          "whole": 1046,
+          "added": 590,
+          "dropped": 0,
+          "added_turns": 355,
+          "sentences": 3486,
+          "words": 75565,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 218,
+          "word_decrease": 367,
+          "empty": 0,
+          "same_set": 19
+        },
+        "keep.touched": {
+          "hit": 33,
+          "whole": 1034,
+          "added": 578,
+          "dropped": 0,
+          "added_turns": 356,
+          "sentences": 3533,
+          "words": 75734,
+          "extra": 88,
+          "extra_turns": 63,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 210,
+          "word_decrease": 366,
+          "empty": 0,
+          "same_set": 19
+        },
+        "keep.cap": {
+          "hit": 37,
+          "whole": 1144,
+          "added": 688,
+          "dropped": 0,
+          "added_turns": 372,
+          "sentences": 3851,
+          "words": 87634,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 181,
+          "sentence_decrease": 98,
+          "word_decrease": 195,
+          "empty": 0,
+          "same_set": 19
+        },
+        "keep.both": {
+          "hit": 37,
+          "whole": 1126,
+          "added": 670,
+          "dropped": 0,
+          "added_turns": 373,
+          "sentences": 3876,
+          "words": 87691,
+          "extra": 117,
+          "extra_turns": 79,
+          "sentence_increase": 0,
+          "word_increase": 182,
+          "sentence_decrease": 90,
+          "word_decrease": 192,
+          "empty": 0,
+          "same_set": 19
+        },
+        "free.strict": {
+          "hit": 33,
+          "whole": 1035,
+          "added": 599,
+          "dropped": 20,
+          "added_turns": 358,
+          "sentences": 3488,
+          "words": 75465,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 218,
+          "word_decrease": 368,
+          "empty": 0,
+          "same_set": 19
+        },
+        "free.cap": {
+          "hit": 37,
+          "whole": 1130,
+          "added": 692,
+          "dropped": 18,
+          "added_turns": 373,
+          "sentences": 3851,
+          "words": 87481,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 181,
+          "sentence_decrease": 98,
+          "word_decrease": 195,
+          "empty": 0,
+          "same_set": 19
+        },
+        "free.both": {
+          "hit": 36,
+          "whole": 1106,
+          "added": 673,
+          "dropped": 23,
+          "added_turns": 374,
+          "sentences": 3878,
+          "words": 87543,
+          "extra": 125,
+          "extra_turns": 83,
+          "sentence_increase": 0,
+          "word_increase": 181,
+          "sentence_decrease": 89,
+          "word_decrease": 193,
+          "empty": 0,
+          "same_set": 19
+        }
+      },
+      "versus_original": {
+        "keep.strict": {
+          "win": 12,
+          "loss": 0,
+          "net": 12,
+          "pp": 3.007519,
+          "ci_dialog": [
+            1.503759,
+            4.656863
+          ]
+        },
+        "keep.touched": {
+          "win": 12,
+          "loss": 0,
+          "net": 12,
+          "pp": 3.007519,
+          "ci_dialog": [
+            1.463415,
+            4.810127
+          ]
+        },
+        "keep.cap": {
+          "win": 16,
+          "loss": 0,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            2.072539,
+            6.138107
+          ]
+        },
+        "keep.both": {
+          "win": 16,
+          "loss": 0,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            2.238667,
+            6.015185
+          ]
+        },
+        "free.strict": {
+          "win": 12,
+          "loss": 0,
+          "net": 12,
+          "pp": 3.007519,
+          "ci_dialog": [
+            1.503759,
+            4.656863
+          ]
+        },
+        "free.cap": {
+          "win": 16,
+          "loss": 0,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            2.072539,
+            6.138107
+          ]
+        },
+        "free.both": {
+          "win": 16,
+          "loss": 1,
+          "net": 15,
+          "pp": 3.759398,
+          "ci_dialog": [
+            1.804124,
+            5.822785
+          ]
+        }
+      }
+    },
+    "static.F": {
+      "n": 399,
+      "dialogs": 86,
+      "summary": {
+        "original": {
+          "hit": 17,
+          "whole": 414,
+          "added": 0,
+          "dropped": 0,
+          "added_turns": 0,
+          "sentences": 3945,
+          "words": 77061,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 0,
+          "word_decrease": 0,
+          "empty": 0,
+          "same_set": 399
+        },
+        "keep.strict": {
+          "hit": 30,
+          "whole": 994,
+          "added": 580,
+          "dropped": 0,
+          "added_turns": 352,
+          "sentences": 3300,
+          "words": 68978,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 267,
+          "word_decrease": 367,
+          "empty": 1,
+          "same_set": 12
+        },
+        "keep.touched": {
+          "hit": 31,
+          "whole": 977,
+          "added": 563,
+          "dropped": 0,
+          "added_turns": 353,
+          "sentences": 3334,
+          "words": 69153,
+          "extra": 83,
+          "extra_turns": 56,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 263,
+          "word_decrease": 369,
+          "empty": 1,
+          "same_set": 12
+        },
+        "keep.cap": {
+          "hit": 31,
+          "whole": 1049,
+          "added": 635,
+          "dropped": 0,
+          "added_turns": 363,
+          "sentences": 3506,
+          "words": 74658,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 8,
+          "word_increase": 126,
+          "sentence_decrease": 210,
+          "word_decrease": 249,
+          "empty": 1,
+          "same_set": 12
+        },
+        "keep.both": {
+          "hit": 32,
+          "whole": 1033,
+          "added": 619,
+          "dropped": 0,
+          "added_turns": 364,
+          "sentences": 3541,
+          "words": 74984,
+          "extra": 98,
+          "extra_turns": 64,
+          "sentence_increase": 8,
+          "word_increase": 128,
+          "sentence_decrease": 204,
+          "word_decrease": 249,
+          "empty": 1,
+          "same_set": 12
+        },
+        "free.strict": {
+          "hit": 30,
+          "whole": 986,
+          "added": 591,
+          "dropped": 19,
+          "added_turns": 354,
+          "sentences": 3306,
+          "words": 69034,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 267,
+          "word_decrease": 367,
+          "empty": 1,
+          "same_set": 12
+        },
+        "free.cap": {
+          "hit": 31,
+          "whole": 1040,
+          "added": 642,
+          "dropped": 16,
+          "added_turns": 364,
+          "sentences": 3510,
+          "words": 74593,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 8,
+          "word_increase": 124,
+          "sentence_decrease": 210,
+          "word_decrease": 250,
+          "empty": 1,
+          "same_set": 12
+        },
+        "free.both": {
+          "hit": 31,
+          "whole": 1019,
+          "added": 626,
+          "dropped": 21,
+          "added_turns": 365,
+          "sentences": 3549,
+          "words": 74953,
+          "extra": 106,
+          "extra_turns": 68,
+          "sentence_increase": 8,
+          "word_increase": 126,
+          "sentence_decrease": 202,
+          "word_decrease": 251,
+          "empty": 1,
+          "same_set": 12
+        }
+      },
+      "versus_original": {
+        "keep.strict": {
+          "win": 13,
+          "loss": 0,
+          "net": 13,
+          "pp": 3.258145,
+          "ci_dialog": [
+            1.546392,
+            5.089059
+          ]
+        },
+        "keep.touched": {
+          "win": 14,
+          "loss": 0,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.724138,
+            5.529147
+          ]
+        },
+        "keep.cap": {
+          "win": 14,
+          "loss": 0,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.546392,
+            5.707196
+          ]
+        },
+        "keep.both": {
+          "win": 15,
+          "loss": 0,
+          "net": 15,
+          "pp": 3.759398,
+          "ci_dialog": [
+            1.822917,
+            5.867347
+          ]
+        },
+        "free.strict": {
+          "win": 13,
+          "loss": 0,
+          "net": 13,
+          "pp": 3.258145,
+          "ci_dialog": [
+            1.546392,
+            5.089059
+          ]
+        },
+        "free.cap": {
+          "win": 14,
+          "loss": 0,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.546392,
+            5.707196
+          ]
+        },
+        "free.both": {
+          "win": 15,
+          "loss": 1,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.515152,
+            5.670103
+          ]
+        }
+      }
+    },
+    "rolling.ten": {
+      "n": 399,
+      "dialogs": 86,
+      "summary": {
+        "original": {
+          "hit": 45,
+          "whole": 488,
+          "added": 0,
+          "dropped": 0,
+          "added_turns": 0,
+          "sentences": 3990,
+          "words": 84865,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 0,
+          "word_decrease": 0,
+          "empty": 0,
+          "same_set": 399
+        },
+        "keep.strict": {
+          "hit": 68,
+          "whole": 1097,
+          "added": 609,
+          "dropped": 0,
+          "added_turns": 362,
+          "sentences": 3479,
+          "words": 74566,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 228,
+          "word_decrease": 379,
+          "empty": 1,
+          "same_set": 6
+        },
+        "keep.touched": {
+          "hit": 69,
+          "whole": 1079,
+          "added": 591,
+          "dropped": 0,
+          "added_turns": 362,
+          "sentences": 3523,
+          "words": 74623,
+          "extra": 69,
+          "extra_turns": 46,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 217,
+          "word_decrease": 381,
+          "empty": 1,
+          "same_set": 6
+        },
+        "keep.cap": {
+          "hit": 73,
+          "whole": 1191,
+          "added": 703,
+          "dropped": 0,
+          "added_turns": 378,
+          "sentences": 3853,
+          "words": 86695,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 191,
+          "sentence_decrease": 108,
+          "word_decrease": 197,
+          "empty": 0,
+          "same_set": 6
+        },
+        "keep.both": {
+          "hit": 71,
+          "whole": 1168,
+          "added": 680,
+          "dropped": 0,
+          "added_turns": 378,
+          "sentences": 3866,
+          "words": 86474,
+          "extra": 101,
+          "extra_turns": 61,
+          "sentence_increase": 0,
+          "word_increase": 189,
+          "sentence_decrease": 105,
+          "word_decrease": 198,
+          "empty": 0,
+          "same_set": 6
+        },
+        "free.strict": {
+          "hit": 67,
+          "whole": 1077,
+          "added": 612,
+          "dropped": 23,
+          "added_turns": 364,
+          "sentences": 3488,
+          "words": 74557,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 226,
+          "word_decrease": 379,
+          "empty": 1,
+          "same_set": 6
+        },
+        "free.cap": {
+          "hit": 71,
+          "whole": 1174,
+          "added": 708,
+          "dropped": 22,
+          "added_turns": 379,
+          "sentences": 3856,
+          "words": 86641,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 193,
+          "sentence_decrease": 105,
+          "word_decrease": 195,
+          "empty": 0,
+          "same_set": 6
+        },
+        "free.both": {
+          "hit": 68,
+          "whole": 1143,
+          "added": 684,
+          "dropped": 29,
+          "added_turns": 379,
+          "sentences": 3867,
+          "words": 86290,
+          "extra": 110,
+          "extra_turns": 66,
+          "sentence_increase": 0,
+          "word_increase": 189,
+          "sentence_decrease": 103,
+          "word_decrease": 198,
+          "empty": 0,
+          "same_set": 6
+        }
+      },
+      "versus_original": {
+        "keep.strict": {
+          "win": 23,
+          "loss": 0,
+          "net": 23,
+          "pp": 5.764411,
+          "ci_dialog": [
+            3.759398,
+            7.940447
+          ]
+        },
+        "keep.touched": {
+          "win": 24,
+          "loss": 0,
+          "net": 24,
+          "pp": 6.015038,
+          "ci_dialog": [
+            3.960152,
+            8.247487
+          ]
+        },
+        "keep.cap": {
+          "win": 28,
+          "loss": 0,
+          "net": 28,
+          "pp": 7.017544,
+          "ci_dialog": [
+            4.591837,
+            9.605911
+          ]
+        },
+        "keep.both": {
+          "win": 26,
+          "loss": 0,
+          "net": 26,
+          "pp": 6.516291,
+          "ci_dialog": [
+            4.314721,
+            8.910891
+          ]
+        },
+        "free.strict": {
+          "win": 25,
+          "loss": 3,
+          "net": 22,
+          "pp": 5.513784,
+          "ci_dialog": [
+            3.194103,
+            7.988998
+          ]
+        },
+        "free.cap": {
+          "win": 30,
+          "loss": 4,
+          "net": 26,
+          "pp": 6.516291,
+          "ci_dialog": [
+            3.773466,
+            9.452736
+          ]
+        },
+        "free.both": {
+          "win": 27,
+          "loss": 4,
+          "net": 23,
+          "pp": 5.764411,
+          "ci_dialog": [
+            3.376405,
+            8.247423
+          ]
+        }
+      }
+    },
+    "rolling.F": {
+      "n": 399,
+      "dialogs": 86,
+      "summary": {
+        "original": {
+          "hit": 35,
+          "whole": 447,
+          "added": 0,
+          "dropped": 0,
+          "added_turns": 0,
+          "sentences": 3945,
+          "words": 76042,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 0,
+          "word_decrease": 0,
+          "empty": 0,
+          "same_set": 399
+        },
+        "keep.strict": {
+          "hit": 65,
+          "whole": 1048,
+          "added": 601,
+          "dropped": 0,
+          "added_turns": 355,
+          "sentences": 3247,
+          "words": 67730,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 284,
+          "word_decrease": 371,
+          "empty": 1,
+          "same_set": 3
+        },
+        "keep.touched": {
+          "hit": 68,
+          "whole": 1031,
+          "added": 584,
+          "dropped": 0,
+          "added_turns": 355,
+          "sentences": 3299,
+          "words": 67914,
+          "extra": 69,
+          "extra_turns": 45,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 272,
+          "word_decrease": 371,
+          "empty": 1,
+          "same_set": 3
+        },
+        "keep.cap": {
+          "hit": 67,
+          "whole": 1112,
+          "added": 665,
+          "dropped": 0,
+          "added_turns": 371,
+          "sentences": 3504,
+          "words": 74275,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 5,
+          "word_increase": 131,
+          "sentence_decrease": 222,
+          "word_decrease": 250,
+          "empty": 0,
+          "same_set": 3
+        },
+        "keep.both": {
+          "hit": 68,
+          "whole": 1090,
+          "added": 643,
+          "dropped": 0,
+          "added_turns": 371,
+          "sentences": 3541,
+          "words": 74337,
+          "extra": 91,
+          "extra_turns": 57,
+          "sentence_increase": 5,
+          "word_increase": 130,
+          "sentence_decrease": 212,
+          "word_decrease": 250,
+          "empty": 0,
+          "same_set": 3
+        },
+        "free.strict": {
+          "hit": 63,
+          "whole": 1029,
+          "added": 607,
+          "dropped": 25,
+          "added_turns": 359,
+          "sentences": 3254,
+          "words": 67895,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 0,
+          "word_increase": 0,
+          "sentence_decrease": 283,
+          "word_decrease": 369,
+          "empty": 1,
+          "same_set": 3
+        },
+        "free.cap": {
+          "hit": 66,
+          "whole": 1095,
+          "added": 670,
+          "dropped": 22,
+          "added_turns": 372,
+          "sentences": 3499,
+          "words": 74274,
+          "extra": 0,
+          "extra_turns": 0,
+          "sentence_increase": 4,
+          "word_increase": 131,
+          "sentence_decrease": 222,
+          "word_decrease": 249,
+          "empty": 0,
+          "same_set": 3
+        },
+        "free.both": {
+          "hit": 67,
+          "whole": 1065,
+          "added": 646,
+          "dropped": 28,
+          "added_turns": 372,
+          "sentences": 3534,
+          "words": 74211,
+          "extra": 100,
+          "extra_turns": 62,
+          "sentence_increase": 4,
+          "word_increase": 128,
+          "sentence_decrease": 212,
+          "word_decrease": 251,
+          "empty": 0,
+          "same_set": 3
+        }
+      },
+      "versus_original": {
+        "keep.strict": {
+          "win": 30,
+          "loss": 0,
+          "net": 30,
+          "pp": 7.518797,
+          "ci_dialog": [
+            4.926108,
+            10.199005
+          ]
+        },
+        "keep.touched": {
+          "win": 33,
+          "loss": 0,
+          "net": 33,
+          "pp": 8.270677,
+          "ci_dialog": [
+            5.670103,
+            10.972569
+          ]
+        },
+        "keep.cap": {
+          "win": 32,
+          "loss": 0,
+          "net": 32,
+          "pp": 8.02005,
+          "ci_dialog": [
+            5.30303,
+            10.817494
+          ]
+        },
+        "keep.both": {
+          "win": 33,
+          "loss": 0,
+          "net": 33,
+          "pp": 8.270677,
+          "ci_dialog": [
+            5.735661,
+            10.895884
+          ]
+        },
+        "free.strict": {
+          "win": 30,
+          "loss": 2,
+          "net": 28,
+          "pp": 7.017544,
+          "ci_dialog": [
+            4.455446,
+            9.708986
+          ]
+        },
+        "free.cap": {
+          "win": 32,
+          "loss": 1,
+          "net": 31,
+          "pp": 7.769424,
+          "ci_dialog": [
+            5.063291,
+            10.513447
+          ]
+        },
+        "free.both": {
+          "win": 33,
+          "loss": 1,
+          "net": 32,
+          "pp": 8.02005,
+          "ci_dialog": [
+            5.513784,
+            10.628142
+          ]
+        }
+      }
+    }
+  }
+}

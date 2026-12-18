@@ -1,0 +1,14 @@
+{
+  "first_rowspace_patterns": 15756,
+  "possible_sources": 62886,
+  "adjacent_swaps": 112956,
+  "ordered_graphs": 33866,
+  "matching_layouts": 67732,
+  "ternary_dag_pivot_runs": 5946,
+  "shuffled_rational_runs": 64,
+  "example_calls": 8,
+  "two_batch_hard_models": 522,
+  "two_batch_hard_pairs": 19016,
+  "two_input_models": 33,
+  "two_input_runs": 99
+}

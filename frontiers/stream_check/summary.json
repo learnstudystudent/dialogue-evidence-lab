@@ -1,0 +1,975 @@
+{
+  "source_url": "https://raw.githubusercontent.com/unspecifiedcoder/streaming-asr-research/a885d2026a930620e4671d460f1eb854f5a722c0/experiments/out/sarvam-streaming/raw-events.jsonl",
+  "sha256": "87a6776d208376be86ac40142bb93914816d5ae1212fc02e90b5a4122a7cb757",
+  "fast_us": 200000,
+  "slow_us": 600000,
+  "raw_streams": {
+    "150": 69,
+    "200": 205,
+    "300": 69,
+    "500": 205
+  },
+  "by_silence_ms": {
+    "150": {
+      "streams": 58,
+      "final_words": 787,
+      "integrated_intervals": 83,
+      "policies": {
+        "deadline": {
+          "early": 195,
+          "late": 0,
+          "violations": 195,
+          "erasures": 779,
+          "rewrite_events": 273,
+          "mean_final_delay_ms": 112.879182
+        },
+        "matching": {
+          "early": 81,
+          "late": 149,
+          "violations": 230,
+          "erasures": 751,
+          "rewrite_events": 264,
+          "mean_final_delay_ms": 131.885095
+        },
+        "offline": {
+          "early": 138,
+          "late": 30,
+          "violations": 168,
+          "erasures": 751,
+          "rewrite_events": 264,
+          "mean_final_delay_ms": 119.603139
+        },
+        "water": {
+          "early": 170.134514,
+          "late": 14.648335,
+          "violations": 184.782849,
+          "erasures": 768.082597,
+          "rewrite_events": 271.230911,
+          "mean_final_delay_ms": 116.071502
+        }
+      },
+      "expected_cover": 185.618895,
+      "exact_cover": [
+        "183",
+        "9/2"
+      ],
+      "exact_water": {
+        "early": [
+          "148",
+          "1141/30"
+        ],
+        "late": [
+          "33",
+          "-473/15"
+        ],
+        "violations": [
+          "181",
+          "13/2"
+        ],
+        "erasures": [
+          "763",
+          "131/15"
+        ],
+        "rewrite_events": [
+          "269",
+          "23/6"
+        ],
+        "delay_us": [
+          "93738702",
+          "-12322297/3"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 12,
+          "equal": 37,
+          "higher": 9
+        },
+        "matching": {
+          "lower": 29,
+          "equal": 22,
+          "higher": 7
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 37,
+          "higher": 21
+        }
+      }
+    },
+    "200": {
+      "streams": 182,
+      "final_words": 2763,
+      "integrated_intervals": 261,
+      "policies": {
+        "deadline": {
+          "early": 645,
+          "late": 0,
+          "violations": 645,
+          "erasures": 2992,
+          "rewrite_events": 985,
+          "mean_final_delay_ms": 95.312716
+        },
+        "matching": {
+          "early": 279,
+          "late": 498,
+          "violations": 777,
+          "erasures": 2937,
+          "rewrite_events": 965,
+          "mean_final_delay_ms": 112.884253
+        },
+        "offline": {
+          "early": 485,
+          "late": 91,
+          "violations": 576,
+          "erasures": 2934,
+          "rewrite_events": 966,
+          "mean_final_delay_ms": 100.745681
+        },
+        "water": {
+          "early": 585.008038,
+          "late": 44.732277,
+          "violations": 629.740314,
+          "erasures": 2984.657993,
+          "rewrite_events": 981.674273,
+          "mean_final_delay_ms": 97.414121
+        }
+      },
+      "expected_cover": 635.926738,
+      "exact_cover": [
+        "628",
+        "1471/108"
+      ],
+      "exact_water": {
+        "early": [
+          "511",
+          "763/6"
+        ],
+        "late": [
+          "103",
+          "-10813/108"
+        ],
+        "violations": [
+          "614",
+          "2921/108"
+        ],
+        "erasures": [
+          "2972",
+          "87/4"
+        ],
+        "rewrite_events": [
+          "976",
+          "39/4"
+        ],
+        "delay_us": [
+          "277440293",
+          "-42708293/3"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 31,
+          "equal": 133,
+          "higher": 18
+        },
+        "matching": {
+          "lower": 91,
+          "equal": 67,
+          "higher": 24
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 126,
+          "higher": 56
+        }
+      }
+    },
+    "300": {
+      "streams": 65,
+      "final_words": 1080,
+      "integrated_intervals": 93,
+      "policies": {
+        "deadline": {
+          "early": 256,
+          "late": 0,
+          "violations": 256,
+          "erasures": 1190,
+          "rewrite_events": 402,
+          "mean_final_delay_ms": 101.961333
+        },
+        "matching": {
+          "early": 115,
+          "late": 199,
+          "violations": 314,
+          "erasures": 1168,
+          "rewrite_events": 398,
+          "mean_final_delay_ms": 117.631586
+        },
+        "offline": {
+          "early": 198,
+          "late": 32,
+          "violations": 230,
+          "erasures": 1168,
+          "rewrite_events": 398,
+          "mean_final_delay_ms": 105.104371
+        },
+        "water": {
+          "early": 233.352905,
+          "late": 15.630815,
+          "violations": 248.98372,
+          "erasures": 1186.23779,
+          "rewrite_events": 402.0,
+          "mean_final_delay_ms": 103.294413
+        }
+      },
+      "expected_cover": 249.819767,
+      "exact_cover": [
+        "244",
+        "10"
+      ],
+      "exact_water": {
+        "early": [
+          "206",
+          "47"
+        ],
+        "late": [
+          "36",
+          "-35"
+        ],
+        "violations": [
+          "242",
+          "12"
+        ],
+        "erasures": [
+          "1181",
+          "9"
+        ],
+        "rewrite_events": [
+          "402",
+          "0"
+        ],
+        "delay_us": [
+          "113562370",
+          "-3444130"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 12,
+          "equal": 46,
+          "higher": 7
+        },
+        "matching": {
+          "lower": 46,
+          "equal": 13,
+          "higher": 6
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 43,
+          "higher": 22
+        }
+      }
+    },
+    "500": {
+      "streams": 201,
+      "final_words": 3523,
+      "integrated_intervals": 306,
+      "policies": {
+        "deadline": {
+          "early": 894,
+          "late": 0,
+          "violations": 894,
+          "erasures": 4011,
+          "rewrite_events": 1330,
+          "mean_final_delay_ms": 92.367961
+        },
+        "matching": {
+          "early": 364,
+          "late": 679,
+          "violations": 1043,
+          "erasures": 3936,
+          "rewrite_events": 1320,
+          "mean_final_delay_ms": 112.259744
+        },
+        "offline": {
+          "early": 652,
+          "late": 130,
+          "violations": 782,
+          "erasures": 3935,
+          "rewrite_events": 1320,
+          "mean_final_delay_ms": 97.661193
+        },
+        "water": {
+          "early": 796.383762,
+          "late": 63.014433,
+          "violations": 859.398194,
+          "erasures": 3999.824127,
+          "rewrite_events": 1327.49186,
+          "mean_final_delay_ms": 94.49268
+        }
+      },
+      "expected_cover": 866.021101,
+      "exact_cover": [
+        "838",
+        "1300/27"
+      ],
+      "exact_water": {
+        "early": [
+          "678",
+          "2441/12"
+        ],
+        "late": [
+          "146",
+          "-3850/27"
+        ],
+        "violations": [
+          "824",
+          "6569/108"
+        ],
+        "erasures": [
+          "3978",
+          "75/2"
+        ],
+        "rewrite_events": [
+          "1324",
+          "6"
+        ],
+        "delay_us": [
+          "343320778",
+          "-71639053/4"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 42,
+          "equal": 134,
+          "higher": 25
+        },
+        "matching": {
+          "lower": 125,
+          "equal": 46,
+          "higher": 30
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 125,
+          "higher": 76
+        }
+      }
+    }
+  },
+  "identical_ids": {
+    "150": {
+      "streams": 50,
+      "final_words": 727,
+      "integrated_intervals": 74,
+      "policies": {
+        "deadline": {
+          "early": 186,
+          "late": 0,
+          "violations": 186,
+          "erasures": 726,
+          "rewrite_events": 249,
+          "mean_final_delay_ms": 113.892385
+        },
+        "matching": {
+          "early": 76,
+          "late": 142,
+          "violations": 218,
+          "erasures": 699,
+          "rewrite_events": 241,
+          "mean_final_delay_ms": 132.245132
+        },
+        "offline": {
+          "early": 130,
+          "late": 29,
+          "violations": 159,
+          "erasures": 699,
+          "rewrite_events": 241,
+          "mean_final_delay_ms": 120.645065
+        },
+        "water": {
+          "early": 161.134514,
+          "late": 14.230311,
+          "violations": 175.364825,
+          "erasures": 715.082597,
+          "rewrite_events": 247.230911,
+          "mean_final_delay_ms": 117.331268
+        }
+      },
+      "expected_cover": 176.200872,
+      "exact_cover": [
+        "173",
+        "11/2"
+      ],
+      "exact_water": {
+        "early": [
+          "139",
+          "1141/30"
+        ],
+        "late": [
+          "32",
+          "-458/15"
+        ],
+        "violations": [
+          "171",
+          "15/2"
+        ],
+        "erasures": [
+          "710",
+          "131/15"
+        ],
+        "rewrite_events": [
+          "245",
+          "23/6"
+        ],
+        "delay_us": [
+          "87673154",
+          "-12234109/3"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 12,
+          "equal": 30,
+          "higher": 8
+        },
+        "matching": {
+          "lower": 27,
+          "equal": 16,
+          "higher": 7
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 30,
+          "higher": 20
+        }
+      }
+    },
+    "200": {
+      "streams": 50,
+      "final_words": 770,
+      "integrated_intervals": 68,
+      "policies": {
+        "deadline": {
+          "early": 182,
+          "late": 0,
+          "violations": 182,
+          "erasures": 810,
+          "rewrite_events": 274,
+          "mean_final_delay_ms": 95.868242
+        },
+        "matching": {
+          "early": 76,
+          "late": 150,
+          "violations": 226,
+          "erasures": 790,
+          "rewrite_events": 267,
+          "mean_final_delay_ms": 112.405536
+        },
+        "offline": {
+          "early": 145,
+          "late": 23,
+          "violations": 168,
+          "erasures": 790,
+          "rewrite_events": 267,
+          "mean_final_delay_ms": 98.307258
+        },
+        "water": {
+          "early": 170.75029,
+          "late": 9.741571,
+          "violations": 180.49186,
+          "erasures": 808.073837,
+          "rewrite_events": 273.036918,
+          "mean_final_delay_ms": 96.786425
+        }
+      },
+      "expected_cover": 182.581977,
+      "exact_cover": [
+        "182",
+        "1"
+      ],
+      "exact_water": {
+        "early": [
+          "153",
+          "61/2"
+        ],
+        "late": [
+          "24",
+          "-49/2"
+        ],
+        "violations": [
+          "177",
+          "6"
+        ],
+        "erasures": [
+          "804",
+          "7"
+        ],
+        "rewrite_events": [
+          "271",
+          "7/2"
+        ],
+        "delay_us": [
+          "75509843",
+          "-1691297"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 7,
+          "equal": 37,
+          "higher": 6
+        },
+        "matching": {
+          "lower": 29,
+          "equal": 16,
+          "higher": 5
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 36,
+          "higher": 14
+        }
+      }
+    },
+    "300": {
+      "streams": 50,
+      "final_words": 826,
+      "integrated_intervals": 72,
+      "policies": {
+        "deadline": {
+          "early": 190,
+          "late": 0,
+          "violations": 190,
+          "erasures": 853,
+          "rewrite_events": 293,
+          "mean_final_delay_ms": 113.531897
+        },
+        "matching": {
+          "early": 87,
+          "late": 145,
+          "violations": 232,
+          "erasures": 836,
+          "rewrite_events": 291,
+          "mean_final_delay_ms": 129.56378
+        },
+        "offline": {
+          "early": 147,
+          "late": 23,
+          "violations": 170,
+          "erasures": 836,
+          "rewrite_events": 291,
+          "mean_final_delay_ms": 116.691731
+        },
+        "water": {
+          "early": 172.824127,
+          "late": 11.159594,
+          "violations": 183.98372,
+          "erasures": 849.23779,
+          "rewrite_events": 293.0,
+          "mean_final_delay_ms": 114.870157
+        }
+      },
+      "expected_cover": 184.819767,
+      "exact_cover": [
+        "179",
+        "10"
+      ],
+      "exact_water": {
+        "early": [
+          "151",
+          "75/2"
+        ],
+        "late": [
+          "26",
+          "-51/2"
+        ],
+        "violations": [
+          "177",
+          "12"
+        ],
+        "erasures": [
+          "844",
+          "9"
+        ],
+        "rewrite_events": [
+          "293",
+          "0"
+        ],
+        "delay_us": [
+          "96421703",
+          "-2644356"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 10,
+          "equal": 36,
+          "higher": 4
+        },
+        "matching": {
+          "lower": 35,
+          "equal": 10,
+          "higher": 5
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 33,
+          "higher": 17
+        }
+      }
+    },
+    "500": {
+      "streams": 50,
+      "final_words": 829,
+      "integrated_intervals": 77,
+      "policies": {
+        "deadline": {
+          "early": 218,
+          "late": 0,
+          "violations": 218,
+          "erasures": 923,
+          "rewrite_events": 303,
+          "mean_final_delay_ms": 100.973916
+        },
+        "matching": {
+          "early": 95,
+          "late": 169,
+          "violations": 264,
+          "erasures": 897,
+          "rewrite_events": 300,
+          "mean_final_delay_ms": 110.033368
+        },
+        "offline": {
+          "early": 164,
+          "late": 30,
+          "violations": 194,
+          "erasures": 896,
+          "rewrite_events": 300,
+          "mean_final_delay_ms": 103.353832
+        },
+        "water": {
+          "early": 197.47994,
+          "late": 15.339827,
+          "violations": 212.819767,
+          "erasures": 917.057557,
+          "rewrite_events": 302.163953,
+          "mean_final_delay_ms": 101.874809
+        }
+      },
+      "expected_cover": 214.49186,
+      "exact_cover": [
+        "211",
+        "6"
+      ],
+      "exact_water": {
+        "early": [
+          "171",
+          "91/2"
+        ],
+        "late": [
+          "36",
+          "-71/2"
+        ],
+        "violations": [
+          "207",
+          "10"
+        ],
+        "erasures": [
+          "906",
+          "19"
+        ],
+        "rewrite_events": [
+          "301",
+          "2"
+        ],
+        "delay_us": [
+          "85493977",
+          "-1786601"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 9,
+          "equal": 32,
+          "higher": 9
+        },
+        "matching": {
+          "lower": 33,
+          "equal": 11,
+          "higher": 6
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 30,
+          "higher": 20
+        }
+      }
+    }
+  },
+  "primary_language": {
+    "en_us": {
+      "streams": 65,
+      "final_words": 1267,
+      "integrated_intervals": 85,
+      "policies": {
+        "deadline": {
+          "early": 227,
+          "late": 0,
+          "violations": 227,
+          "erasures": 1202,
+          "rewrite_events": 336,
+          "mean_final_delay_ms": 92.947272
+        },
+        "matching": {
+          "early": 139,
+          "late": 151,
+          "violations": 290,
+          "erasures": 1180,
+          "rewrite_events": 336,
+          "mean_final_delay_ms": 102.787279
+        },
+        "offline": {
+          "early": 197,
+          "late": 19,
+          "violations": 216,
+          "erasures": 1180,
+          "rewrite_events": 336,
+          "mean_final_delay_ms": 93.549787
+        },
+        "water": {
+          "early": 218.258429,
+          "late": 9.075668,
+          "violations": 227.334098,
+          "erasures": 1200.110755,
+          "rewrite_events": 336.0,
+          "mean_final_delay_ms": 93.2092
+        }
+      },
+      "expected_cover": 231.430405,
+      "exact_cover": [
+        "236",
+        "-212/27"
+      ],
+      "exact_water": {
+        "early": [
+          "204",
+          "49/2"
+        ],
+        "late": [
+          "23",
+          "-646/27"
+        ],
+        "violations": [
+          "227",
+          "31/54"
+        ],
+        "erasures": [
+          "1194",
+          "21/2"
+        ],
+        "rewrite_events": [
+          "336",
+          "0"
+        ],
+        "delay_us": [
+          "118558078",
+          "-793884"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 4,
+          "equal": 53,
+          "higher": 8
+        },
+        "matching": {
+          "lower": 37,
+          "equal": 24,
+          "higher": 4
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 53,
+          "higher": 12
+        }
+      }
+    },
+    "hi_in": {
+      "streams": 69,
+      "final_words": 1352,
+      "integrated_intervals": 94,
+      "policies": {
+        "deadline": {
+          "early": 262,
+          "late": 0,
+          "violations": 262,
+          "erasures": 1628,
+          "rewrite_events": 490,
+          "mean_final_delay_ms": 87.396033
+        },
+        "matching": {
+          "early": 146,
+          "late": 219,
+          "violations": 365,
+          "erasures": 1611,
+          "rewrite_events": 488,
+          "mean_final_delay_ms": 96.945511
+        },
+        "offline": {
+          "early": 231,
+          "late": 19,
+          "violations": 250,
+          "erasures": 1611,
+          "rewrite_events": 488,
+          "mean_final_delay_ms": 87.953756
+        },
+        "water": {
+          "early": 252.877324,
+          "late": 10.286629,
+          "violations": 263.163953,
+          "erasures": 1626.23779,
+          "rewrite_events": 489.581977,
+          "mean_final_delay_ms": 87.495946
+        }
+      },
+      "expected_cover": 264.418023,
+      "exact_cover": [
+        "265",
+        "-1"
+      ],
+      "exact_water": {
+        "early": [
+          "236",
+          "29"
+        ],
+        "late": [
+          "26",
+          "-27"
+        ],
+        "violations": [
+          "262",
+          "2"
+        ],
+        "erasures": [
+          "1621",
+          "9"
+        ],
+        "rewrite_events": [
+          "489",
+          "1"
+        ],
+        "delay_us": [
+          "118970728",
+          "-1161917"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 6,
+          "equal": 52,
+          "higher": 11
+        },
+        "matching": {
+          "lower": 51,
+          "equal": 15,
+          "higher": 3
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 50,
+          "higher": 19
+        }
+      }
+    },
+    "te_in": {
+      "streams": 67,
+      "final_words": 904,
+      "integrated_intervals": 127,
+      "policies": {
+        "deadline": {
+          "early": 405,
+          "late": 0,
+          "violations": 405,
+          "erasures": 1181,
+          "rewrite_events": 504,
+          "mean_final_delay_ms": 98.991919
+        },
+        "matching": {
+          "early": 79,
+          "late": 309,
+          "violations": 388,
+          "erasures": 1145,
+          "rewrite_events": 496,
+          "mean_final_delay_ms": 148.439454
+        },
+        "offline": {
+          "early": 224,
+          "late": 92,
+          "violations": 316,
+          "erasures": 1144,
+          "rewrite_events": 496,
+          "mean_final_delay_ms": 117.941732
+        },
+        "water": {
+          "early": 325.248008,
+          "late": 43.652135,
+          "violations": 368.900143,
+          "erasures": 1173.475581,
+          "rewrite_events": 501.909884,
+          "mean_final_delay_ms": 106.755683
+        }
+      },
+      "expected_cover": 370.172672,
+      "exact_cover": [
+        "337",
+        "57"
+      ],
+      "exact_water": {
+        "early": [
+          "238",
+          "1799/12"
+        ],
+        "late": [
+          "97",
+          "-275/3"
+        ],
+        "violations": [
+          "335",
+          "233/4"
+        ],
+        "erasures": [
+          "1163",
+          "18"
+        ],
+        "rewrite_events": [
+          "499",
+          "5"
+        ],
+        "delay_us": [
+          "105791972",
+          "-63815849/4"
+        ]
+      },
+      "water_vs": {
+        "deadline": {
+          "lower": 32,
+          "equal": 29,
+          "higher": 6
+        },
+        "matching": {
+          "lower": 37,
+          "equal": 7,
+          "higher": 23
+        },
+        "offline": {
+          "lower": 0,
+          "equal": 22,
+          "higher": 45
+        }
+      }
+    }
+  }
+}

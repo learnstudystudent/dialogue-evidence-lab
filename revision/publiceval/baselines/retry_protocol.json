@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-15T19:30:33.127949+00:00",
+  "protocol": {
+    "original_protocol_sha256": "641a5acfee7218f05b00ff9e3b656fc101e65c96e201456bd6d6998472a50c79",
+    "source": "9a3f45d291ce34e1531cf9af7e85083c08a536e5850d56fd139bdee65b208cdc",
+    "reason": "LBFGS 1000 iterations reached on CrossWOZ training before any held-out prediction",
+    "change": "only solver replaced by Newton-CG",
+    "logistic": {
+      "C": 1.0,
+      "penalty": "l2",
+      "solver": "newton-cg",
+      "tol": 1e-08,
+      "max_iter": 1000,
+      "random_state": 97231
+    }
+  }
+}

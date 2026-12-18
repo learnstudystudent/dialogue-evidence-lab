@@ -1,0 +1,44 @@
+{
+  "module_sha256": "4f68c4d8bc2bf1fb246784b998d6ad91019622c60c67db840633642f60108baa",
+  "results": {
+    "1": {
+      "instances": 2,
+      "cases": 6,
+      "subsets": 6,
+      "tied_optima": 0
+    },
+    "2": {
+      "instances": 30,
+      "cases": 480,
+      "subsets": 540,
+      "tied_optima": 24
+    },
+    "3": {
+      "instances": 882,
+      "cases": 105840,
+      "subsets": 142884,
+      "tied_optima": 8454
+    },
+    "4": {
+      "instances": 695,
+      "cases": 800640,
+      "subsets": 1351080,
+      "tied_optima": 140664
+    },
+    "synthetic": {
+      "cases": 802,
+      "subsets": 63671,
+      "tied_optima": 121
+    },
+    "protocol": {
+      "cases": 6,
+      "subsets": 209508,
+      "tied_optima": 0
+    }
+  },
+  "totals": {
+    "cases": 907774,
+    "subsets": 1767689,
+    "tied_optima": 149263
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "crosswoz": {
+    "before": {
+      "wrong_dialogues": 155,
+      "wrong_fields": 251,
+      "wrong_turns": 227
+    },
+    "calibration_turns": 4229,
+    "marginal": {
+      "gap": {
+        "asked_fields": 1261,
+        "asked_turns": 946,
+        "extra_requests": 56,
+        "fixed_fields": 166,
+        "missed_requests": 29,
+        "no_questions": 3292,
+        "out_of_vocabulary": {},
+        "over_three": 11,
+        "threshold": 0.733214116,
+        "unknown_labels": 0,
+        "wrong_dialogues": 61,
+        "wrong_fields": 85,
+        "wrong_turns": 79
+      },
+      "learned": {
+        "asked_fields": 1228,
+        "asked_turns": 1008,
+        "extra_requests": 41,
+        "fixed_fields": 185,
+        "missed_requests": 25,
+        "no_questions": 3230,
+        "out_of_vocabulary": {},
+        "over_three": 9,
+        "threshold": 0.962370256206,
+        "unknown_labels": 0,
+        "wrong_dialogues": 49,
+        "wrong_fields": 66,
+        "wrong_turns": 57
+      },
+      "rank": 451
+    },
+    "n": 500,
+    "single_95": {
+      "gap": {
+        "asked_fields": 3203,
+        "asked_turns": 1694,
+        "extra_requests": 41,
+        "fixed_fields": 190,
+        "missed_requests": 20,
+        "no_questions": 2544,
+        "out_of_vocabulary": {},
+        "over_three": 178,
+        "threshold": 0.94147143,
+        "unknown_labels": 0,
+        "wrong_dialogues": 47,
+        "wrong_fields": 61,
+        "wrong_turns": 55
+      },
+      "learned": {
+        "asked_fields": 1728,
+        "asked_turns": 1391,
+        "extra_requests": 30,
+        "fixed_fields": 197,
+        "missed_requests": 24,
+        "no_questions": 2847,
+        "out_of_vocabulary": {},
+        "over_three": 17,
+        "threshold": 0.979713867437,
+        "unknown_labels": 0,
+        "wrong_dialogues": 42,
+        "wrong_fields": 54,
+        "wrong_turns": 47
+      },
+      "rank": 462
+    },
+    "test_turns": 4238,
+    "two_95": {
+      "criterion_met": true,
+      "delta": {
+        "asked_fields": {
+          "observed": -2322,
+          "p025": -2524,
+          "p975": -2124
+        },
+        "asked_turns": {
+          "observed": -377,
+          "p025": -443,
+          "p975": -313
+        },
+        "wrong_dialogues": {
+          "observed": -4,
+          "p025": -14,
+          "p975": 6
+        }
+      },
+      "gap": {
+        "asked_fields": 4376,
+        "asked_turns": 1995,
+        "extra_requests": 38,
+        "fixed_fields": 196,
+        "missed_requests": 17,
+        "no_questions": 2243,
+        "out_of_vocabulary": {},
+        "over_three": 318,
+        "threshold": 0.990209683,
+        "unknown_labels": 0,
+        "wrong_dialogues": 42,
+        "wrong_fields": 55,
+        "wrong_turns": 49
+      },
+      "learned": {
+        "asked_fields": 2054,
+        "asked_turns": 1618,
+        "extra_requests": 25,
+        "fixed_fields": 203,
+        "missed_requests": 23,
+        "no_questions": 2620,
+        "out_of_vocabulary": {},
+        "over_three": 30,
+        "threshold": 0.985006278992,
+        "unknown_labels": 0,
+        "wrong_dialogues": 38,
+        "wrong_fields": 48,
+        "wrong_turns": 42
+      },
+      "rank": 464
+    },
+    "unknown_on_calibration": []
+  },
+  "multiwoz": {
+    "before": {
+      "wrong_dialogues": 453,
+      "wrong_fields": 883,
+      "wrong_turns": 691
+    },
+    "calibration_turns": 7374,
+    "marginal": {
+      "gap": {
+        "asked_fields": 23895,
+        "asked_turns": 7217,
+        "extra_requests": 9,
+        "fixed_fields": 764,
+        "missed_requests": 110,
+        "no_questions": 155,
+        "out_of_vocabulary": {},
+        "over_three": 2443,
+        "threshold": 1.194825023,
+        "unknown_labels": 0,
+        "wrong_dialogues": 96,
+        "wrong_fields": 119,
+        "wrong_turns": 119
+      },
+      "learned": {
+        "asked_fields": 7386,
+        "asked_turns": 2602,
+        "extra_requests": 7,
+        "fixed_fields": 788,
+        "missed_requests": 88,
+        "no_questions": 4770,
+        "out_of_vocabulary": {},
+        "over_three": 731,
+        "threshold": 0.992652288843,
+        "unknown_labels": 0,
+        "wrong_dialogues": 84,
+        "wrong_fields": 95,
+        "wrong_turns": 94
+      },
+      "rank": 901
+    },
+    "n": 1000,
+    "single_95": {
+      "gap": {
+        "asked_fields": 41881,
+        "asked_turns": 7372,
+        "extra_requests": 7,
+        "fixed_fields": 784,
+        "missed_requests": 92,
+        "no_questions": 0,
+        "out_of_vocabulary": {},
+        "over_three": 6562,
+        "threshold": 1.27220328,
+        "unknown_labels": 0,
+        "wrong_dialogues": 84,
+        "wrong_fields": 99,
+        "wrong_turns": 99
+      },
+      "learned": {
+        "asked_fields": 8545,
+        "asked_turns": 2849,
+        "extra_requests": 6,
+        "fixed_fields": 802,
+        "missed_requests": 75,
+        "no_questions": 4523,
+        "out_of_vocabulary": {},
+        "over_three": 868,
+        "threshold": 0.994761292775,
+        "unknown_labels": 0,
+        "wrong_dialogues": 72,
+        "wrong_fields": 81,
+        "wrong_turns": 81
+      },
+      "rank": 916
+    },
+    "test_turns": 7372,
+    "two_95": {
+      "criterion_met": true,
+      "delta": {
+        "asked_fields": {
+          "observed": -38432,
+          "p025": -39247,
+          "p975": -37607
+        },
+        "asked_turns": {
+          "observed": -4494,
+          "p025": -4598,
+          "p975": -4388
+        },
+        "wrong_dialogues": {
+          "observed": -8,
+          "p025": -22,
+          "p975": 6
+        }
+      },
+      "gap": {
+        "asked_fields": 47144,
+        "asked_turns": 7372,
+        "extra_requests": 5,
+        "fixed_fields": 792,
+        "missed_requests": 86,
+        "no_questions": 0,
+        "out_of_vocabulary": {},
+        "over_three": 7193,
+        "threshold": 1.304437762,
+        "unknown_labels": 0,
+        "wrong_dialogues": 78,
+        "wrong_fields": 91,
+        "wrong_turns": 91
+      },
+      "learned": {
+        "asked_fields": 8712,
+        "asked_turns": 2878,
+        "extra_requests": 6,
+        "fixed_fields": 805,
+        "missed_requests": 72,
+        "no_questions": 4494,
+        "out_of_vocabulary": {},
+        "over_three": 881,
+        "threshold": 0.994941524743,
+        "unknown_labels": 0,
+        "wrong_dialogues": 70,
+        "wrong_fields": 78,
+        "wrong_turns": 78
+      },
+      "rank": 919
+    },
+    "unknown_on_calibration": []
+  }
+}

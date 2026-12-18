@@ -1,0 +1,32 @@
+{
+  "disjoint": {
+    "maximum": 183,
+    "mean": 2.39591078,
+    "med_p90_p95_p99": [
+      2.0,
+      5.0,
+      7.0,
+      17.0
+    ],
+    "total": 9023,
+    "zero": 1467
+  },
+  "fewer_nodes": 1050,
+  "fixed_rival_pruned": 5709,
+  "matches": 3766,
+  "more_nodes": 18,
+  "no_change": 2698,
+  "original": {
+    "maximum": 5669,
+    "mean": 6.45140733,
+    "med_p90_p95_p99": [
+      2.0,
+      8.0,
+      13.0,
+      53.0
+    ],
+    "total": 24296,
+    "zero": 1467
+  },
+  "sha256_total_regret": "3743f1a7256292a03a678f07bf2dd8b971c3fb83536f67056cc34fad2d5626ff"
+}

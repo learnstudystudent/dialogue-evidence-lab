@@ -1,0 +1,388 @@
+{
+  "demo": {
+    "bytes": 119895,
+    "verified_states": 126
+  },
+  "validate": {
+    "chain": {
+      "instances": 7,
+      "joint_settings": 9837,
+      "kind_edge": 7,
+      "masking_superset": 7,
+      "restricted": 820,
+      "several_minimal": 0,
+      "trials_2": 7,
+      "width_1": 1,
+      "width_2": 1,
+      "width_3": 1,
+      "width_4": 1,
+      "width_5": 1,
+      "width_6": 1,
+      "width_7": 1,
+      "widths": 40
+    },
+    "full": true,
+    "negative_tests": 11,
+    "randomized": {
+      "instances": 2400,
+      "invisible": 546,
+      "joint_settings": 460856,
+      "kind_baseline": 1655,
+      "kind_edge": 199,
+      "masking_superset": 1568,
+      "several_minimal": 94,
+      "trials_1": 1845,
+      "trials_2": 9,
+      "width_0": 1645,
+      "width_1": 209
+    },
+    "small": {
+      "graphs": 109,
+      "instances": 83930,
+      "invisible": 7093,
+      "joint_settings": 210264,
+      "kind_baseline": 37195,
+      "kind_edge": 39642,
+      "masking_superset": 53821,
+      "several_minimal": 24591,
+      "trials_1": 39570,
+      "trials_2": 37267,
+      "width_0": 37025,
+      "width_1": 39471,
+      "width_2": 341
+    }
+  },
+  "validate_access": {
+    "complete": {
+      "action_sets": 45295,
+      "confirmation_sets": 25152,
+      "exact_polynomial": 1371,
+      "families": 300,
+      "instances": 1371,
+      "true_challenges": 1791
+    },
+    "cover": {
+      "action_sets": 14336,
+      "confirmation_sets": 13824,
+      "exact_polynomial": 684,
+      "families": 96,
+      "instances": 864,
+      "loose": 6,
+      "restricted": 180,
+      "true_challenges": 1518,
+      "uncertified_initially": 42,
+      "vertex_cover": 96
+    },
+    "full": true,
+    "partial": {
+      "action_sets": 53358,
+      "confirmation_sets": 70624,
+      "exact_polynomial": 1694,
+      "families": 360,
+      "instances": 1997,
+      "loose": 4,
+      "restricted": 303,
+      "true_challenges": 2725,
+      "uncertified_initially": 78
+    }
+  },
+  "validate_compressed": {
+    "activation": {
+      "branches": 2288,
+      "budgets": 2288,
+      "configurations": 78557,
+      "confirmation_sets": 36171,
+      "delta_branches": 2288,
+      "h_0": 2288,
+      "impossible": 0,
+      "models": 450,
+      "packed_tests": 2291,
+      "xi_strict": 0
+    },
+    "counterexample": {
+      "delta": {
+        "cost": 1,
+        "exceptions": [
+          "i",
+          "q"
+        ],
+        "fields": [
+          "j"
+        ],
+        "proofs": [
+          {
+            "deleted": [],
+            "impossible": [],
+            "tests": [
+              {
+                "amount": 1,
+                "chain": [
+                  "u",
+                  "i",
+                  "q",
+                  "j"
+                ]
+              }
+            ]
+          },
+          {
+            "deleted": [
+              "i"
+            ],
+            "impossible": [],
+            "tests": []
+          },
+          {
+            "deleted": [
+              "q"
+            ],
+            "impossible": [],
+            "tests": []
+          },
+          {
+            "deleted": [
+              "i",
+              "q"
+            ],
+            "impossible": [],
+            "tests": []
+          }
+        ]
+      },
+      "xi": {
+        "cost": 1,
+        "exceptions": [],
+        "fields": [
+          "i"
+        ],
+        "proofs": [
+          {
+            "deleted": [],
+            "impossible": [],
+            "tests": [
+              {
+                "amount": 1,
+                "chain": [
+                  "u",
+                  "i",
+                  "q",
+                  "j"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "full": true,
+    "restricted": {
+      "branches": 2553,
+      "budgets": 2277,
+      "configurations": 33070,
+      "confirmation_sets": 33425,
+      "delta_branches": 3712,
+      "h_0": 2151,
+      "h_1": 83,
+      "h_2": 27,
+      "h_3": 16,
+      "impossible": 22,
+      "models": 450,
+      "packed_tests": 1744,
+      "xi_strict": 446
+    },
+    "vertex_cover": {
+      "branches": 4569,
+      "budgets": 768,
+      "configurations": 229376,
+      "confirmation_sets": 24576,
+      "delta_branches": 5346,
+      "h_0": 33,
+      "h_1": 136,
+      "h_2": 278,
+      "h_3": 248,
+      "h_4": 73,
+      "impossible": 1209,
+      "models": 768,
+      "packed_tests": 2941,
+      "xi_strict": 180
+    }
+  },
+  "validate_confirm": {
+    "bottleneck": {
+      "choices": 36893488147419103232,
+      "fixed_gate": 1,
+      "n": 64,
+      "unit_dual_paths": 64,
+      "weighted": "32",
+      "with_public_release": 64
+    },
+    "full": true,
+    "tiny": {
+      "confirmation_sets": 39366,
+      "distinct_harmful_private_sets": 8726,
+      "families": 5832,
+      "instances": 11664,
+      "joint_configs": 46656,
+      "packed_true_tests": 9040,
+      "positive": 7200,
+      "strictly_cheaper_than_all": 4607
+    },
+    "varied": {
+      "confirmation_sets": 15024,
+      "distinct_harmful_private_sets": 4952,
+      "families": 450,
+      "instances": 900,
+      "joint_configs": 108247,
+      "packed_true_tests": 1409,
+      "positive": 735,
+      "strictly_cheaper_than_all": 675
+    }
+  },
+  "validate_cover": {
+    "budget": {
+      "branches": 8,
+      "kappa": 3,
+      "optimum": 1,
+      "order_parameter": 42,
+      "private": 83,
+      "shared": 80,
+      "solution": [
+        "x"
+      ]
+    },
+    "dag_count": 32768,
+    "paths": {
+      "brute_feasible_paths": 3850,
+      "confirm_sets": 108396,
+      "kappa_0": 1260,
+      "kappa_1": 162,
+      "kappa_2": 58,
+      "kappa_3": 18,
+      "kappa_4": 2,
+      "positive_interactions": 655,
+      "runs": 1500,
+      "strict_order": 0,
+      "strict_reverse": 31,
+      "verified_branches": 1961
+    },
+    "stars": {
+      "antichain_complement": 2,
+      "branches": 4,
+      "cost": 2,
+      "head_count": 49,
+      "optimal": [
+        "x",
+        "y"
+      ],
+      "private": 98,
+      "shared": 2,
+      "tail_count": 49
+    }
+  },
+  "validate_marked": {
+    "chain": {
+      "actions": 64,
+      "choices": 18446744073709551616,
+      "difference": -1,
+      "fields": 65,
+      "min_width": 64,
+      "site_to_action_arcs": 63,
+      "witness_price": 1
+    },
+    "dialogue": {
+      "configurations": 16614,
+      "models": 200
+    },
+    "envelopes": 61380,
+    "exhaustive": {
+      "both_roles": 2200,
+      "configurations": 46656,
+      "distinguishing_configurations": 12624,
+      "impossible": 9784,
+      "models": 5832,
+      "optimizations": 29160,
+      "width_1": 16936,
+      "width_2": 2416,
+      "width_3": 24,
+      "zero_price": 6480
+    },
+    "full": true,
+    "invalid": 8,
+    "random": {
+      "both_roles": 291,
+      "configurations": 84721,
+      "distinguishing_configurations": 44060,
+      "impossible": 403,
+      "models": 450,
+      "optimizations": 2694,
+      "width_1": 1987,
+      "width_2": 298,
+      "width_3": 6,
+      "zero_price": 714
+    }
+  },
+  "validate_risk": {
+    "counts": {
+      "answer_calls": 7042,
+      "conservative": 23,
+      "direct_pairs": 99057,
+      "policies": 7500,
+      "rechecked": 287,
+      "settings": 1500,
+      "strict_improvements": 405
+    },
+    "examples": {
+      "conservative": 0.8,
+      "rounds": [
+        {
+          "cost": 1,
+          "exact": true,
+          "fields": [
+            "b"
+          ]
+        },
+        {
+          "cost": 1,
+          "exact": true,
+          "fields": [
+            "a"
+          ]
+        }
+      ],
+      "witness": {
+        "candidate": {
+          "Z": -1
+        },
+        "chain": [
+          "B",
+          "J",
+          "Z"
+        ],
+        "factors": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "nominal": {
+          "Z": 0
+        },
+        "price": 0,
+        "private": [
+          "B",
+          "J",
+          "Z"
+        ],
+        "shared": [],
+        "target": "Z"
+      }
+    }
+  },
+  "validate_window": {
+    "all_subsets_checked": 7465,
+    "certificates": 111049,
+    "history_pairs": 35983,
+    "invalid_rejected": 8,
+    "scans": 549217
+  }
+}

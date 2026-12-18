@@ -1,0 +1,72 @@
+{
+  "documents": [
+    {
+      "id": "library",
+      "title": "Library holds and pickup",
+      "spans": [
+        "You can reserve available library books online.",
+        "The library sends a pickup notice when the book reaches your branch.",
+        "We hold your book for seven days from the date of the pickup notice.",
+        "To request a longer hold, call the pickup branch before the seven days expire.",
+        "Please bring your library card or your digital card.",
+        "Your account shows the branch address and service hours.",
+        "A friend can collect an item using your collection code."
+      ]
+    },
+    {
+      "id": "returns",
+      "title": "Returning borrowed items",
+      "spans": [
+        "Books may be returned at any library branch.",
+        "Drop boxes are open when the library building is closed.",
+        "A receipt appears in your account when your return is processed.",
+        "Ask the help desk about a missing return receipt.",
+        "Oversized items must be returned at a service desk.",
+        "Book club kits must go back to their original branch.",
+        "Lost items can be reported online."
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Community workshop registration",
+      "spans": [
+        "Registration opens each Monday at noon.",
+        "Workshop reservations do not include equipment hire.",
+        "A confirmation email contains a booking number.",
+        "Seats are held for ten minutes after the workshop begins.",
+        "If the class is full, you can join a waiting list.",
+        "Cancel your booking in the events calendar.",
+        "The library may move events to a larger room."
+      ]
+    },
+    {
+      "id": "tickets",
+      "title": "Collecting theatre tickets",
+      "spans": [
+        "Choose paper or digital tickets when booking.",
+        "For postal delivery, allow three working days.",
+        "Print-at-home tickets are available from the account menu.",
+        "The ticket office opens two hours before the performance.",
+        "Pickup requires a booking code.",
+        "Uncollected tickets cannot be transferred to a later performance.",
+        "Accessible seating is available in the front row."
+      ]
+    }
+  ],
+  "history": [
+    {
+      "role": "user",
+      "text": "I reserved a library book. How will I know it is available?"
+    },
+    {
+      "role": "agent",
+      "text": "The library sends a pickup notice when the book reaches your branch."
+    },
+    {
+      "role": "user",
+      "text": "How long can you hold it and how can I request more time?"
+    }
+  ],
+  "max_items": 4,
+  "max_words": 56
+}

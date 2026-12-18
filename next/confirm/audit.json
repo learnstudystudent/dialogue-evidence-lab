@@ -1,0 +1,10 @@
+{
+  "sha256": "a4980c70b9fcad57a3912e09dded567e60528862877b107ca9044cf970bf6a48",
+  "complete_coverage_turns": 1168,
+  "all_predictions": 1193,
+  "selections": 3579,
+  "catalog_sentences": 121237,
+  "trace_sha256": "20500672fef466e890317baa51f36e5be33a11c455302c449f0175fafb23136c",
+  "paired_comparisons": 3,
+  "independently_checked": true
+}

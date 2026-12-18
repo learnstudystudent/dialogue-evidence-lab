@@ -1,0 +1,333 @@
+{
+  "panels": {
+    "all": {
+      "any": {
+        "A": 506,
+        "A_window": 995,
+        "B": 647,
+        "B_window": 1261,
+        "backward": 641,
+        "forward": 1320
+      },
+      "full": {
+        "A": 227,
+        "A_window": 605,
+        "B": 310,
+        "B_window": 810,
+        "backward": 458,
+        "forward": 963
+      },
+      "n": 3766,
+      "shuffle": [
+        276,
+        262,
+        279,
+        261,
+        281,
+        254,
+        256,
+        280,
+        257,
+        261,
+        257,
+        275,
+        273,
+        262,
+        267,
+        290,
+        268,
+        272,
+        259,
+        280
+      ],
+      "shuffle_min_mean_max": [
+        254,
+        268.5,
+        290
+      ],
+      "words": {
+        "A": 453641,
+        "A_window": 459892,
+        "B": 573066,
+        "B_window": 492268,
+        "backward": 493000,
+        "forward": 500766
+      }
+    },
+    "changed_doc": {
+      "any": {
+        "A": 163,
+        "A_window": 285,
+        "B": 145,
+        "B_window": 235,
+        "backward": 107,
+        "forward": 247
+      },
+      "full": {
+        "A": 79,
+        "A_window": 177,
+        "B": 66,
+        "B_window": 137,
+        "backward": 65,
+        "forward": 171
+      },
+      "n": 898,
+      "shuffle": [
+        47,
+        46,
+        45,
+        45,
+        43,
+        37,
+        46,
+        42,
+        39,
+        41,
+        49,
+        42,
+        39,
+        45,
+        44,
+        46,
+        44,
+        43,
+        38,
+        44
+      ],
+      "shuffle_min_mean_max": [
+        37,
+        43.25,
+        49
+      ],
+      "words": {
+        "A": 122207,
+        "A_window": 111611,
+        "B": 145803,
+        "B_window": 120802,
+        "backward": 122306,
+        "forward": 122738
+      }
+    },
+    "first_agent": {
+      "any": {
+        "A": 145,
+        "A_window": 351,
+        "B": 145,
+        "B_window": 351,
+        "backward": 126,
+        "forward": 340
+      },
+      "full": {
+        "A": 89,
+        "A_window": 253,
+        "B": 89,
+        "B_window": 253,
+        "backward": 93,
+        "forward": 291
+      },
+      "n": 661,
+      "shuffle": [
+        77,
+        73,
+        77,
+        76,
+        70,
+        88,
+        75,
+        83,
+        84,
+        77,
+        77,
+        78,
+        68,
+        68,
+        66,
+        72,
+        74,
+        69,
+        78,
+        70
+      ],
+      "shuffle_min_mean_max": [
+        66,
+        75.0,
+        88
+      ],
+      "words": {
+        "A": 75186,
+        "A_window": 78471,
+        "B": 75186,
+        "B_window": 78471,
+        "backward": 77478,
+        "forward": 78371
+      }
+    },
+    "multi_2_to_10": {
+      "any": {
+        "A": 291,
+        "A_window": 506,
+        "B": 365,
+        "B_window": 576,
+        "backward": 266,
+        "forward": 613
+      },
+      "full": {
+        "A": 12,
+        "A_window": 116,
+        "B": 28,
+        "B_window": 125,
+        "backward": 83,
+        "forward": 256
+      },
+      "n": 1603,
+      "shuffle": [
+        19,
+        21,
+        24,
+        31,
+        26,
+        15,
+        16,
+        23,
+        23,
+        26,
+        23,
+        23,
+        20,
+        26,
+        28,
+        27,
+        21,
+        23,
+        20,
+        24
+      ],
+      "shuffle_min_mean_max": [
+        15,
+        22.95,
+        31
+      ],
+      "words": {
+        "A": 196474,
+        "A_window": 197426,
+        "B": 242070,
+        "B_window": 209477,
+        "backward": 210462,
+        "forward": 212353
+      }
+    },
+    "repeat_doc": {
+      "any": {
+        "A": 343,
+        "A_window": 710,
+        "B": 502,
+        "B_window": 1026,
+        "backward": 534,
+        "forward": 1073
+      },
+      "full": {
+        "A": 148,
+        "A_window": 428,
+        "B": 244,
+        "B_window": 673,
+        "backward": 393,
+        "forward": 792
+      },
+      "n": 2868,
+      "shuffle": [
+        229,
+        216,
+        234,
+        216,
+        238,
+        217,
+        210,
+        238,
+        218,
+        220,
+        208,
+        233,
+        234,
+        217,
+        223,
+        244,
+        224,
+        229,
+        221,
+        236
+      ],
+      "shuffle_min_mean_max": [
+        208,
+        225.25,
+        244
+      ],
+      "words": {
+        "A": 331434,
+        "A_window": 348281,
+        "B": 427263,
+        "B_window": 371466,
+        "backward": 370694,
+        "forward": 378028
+      }
+    },
+    "single": {
+      "any": {
+        "A": 215,
+        "A_window": 489,
+        "B": 282,
+        "B_window": 685,
+        "backward": 375,
+        "forward": 707
+      },
+      "full": {
+        "A": 215,
+        "A_window": 489,
+        "B": 282,
+        "B_window": 685,
+        "backward": 375,
+        "forward": 707
+      },
+      "n": 2163,
+      "shuffle": [
+        257,
+        241,
+        255,
+        230,
+        255,
+        239,
+        240,
+        257,
+        234,
+        235,
+        234,
+        252,
+        253,
+        236,
+        239,
+        263,
+        247,
+        249,
+        239,
+        256
+      ],
+      "shuffle_min_mean_max": [
+        230,
+        245.55,
+        263
+      ],
+      "words": {
+        "A": 257167,
+        "A_window": 262466,
+        "B": 330996,
+        "B_window": 282791,
+        "backward": 282538,
+        "forward": 288413
+      }
+    }
+  },
+  "scope": "post-hoc descriptive, document-specific permutations fixed across turns",
+  "seeds": [
+    20261216,
+    20261235
+  ]
+}

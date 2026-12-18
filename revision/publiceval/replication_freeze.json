@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-15T19:13:22.717858+00:00",
+  "files": {
+    "publiceval/REPLICATION.md": "306fb04a4c9fa7311c88e1a3ba10527b530cdffa439f200a1f1ae1d8716ddc02",
+    "publiceval/tolerance.py": "ecf2cb34d8968a6895e21362fc80735f687d53251339d6e44da2fd407cf1e3ad",
+    "publiceval/slot_score.py": "103cc7eb89cd6f007a9be8cc81712d617b0aadc419076c92c4256a80de9cfe5a"
+  }
+}

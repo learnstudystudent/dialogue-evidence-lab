@@ -1,0 +1,58 @@
+{
+  "utc": "2026-12-15T19:29:14.455839+00:00",
+  "protocol": {
+    "status": "post-hoc exploratory controls; original primary scores predate these controls",
+    "inputs": {
+      "publiceval/baselines/fit.py": "c0dcf19e0e0684e243997843541833061c25fd1b01193e18f0ccfd3b914d2a59",
+      "publiceval/slots/fit.py": "4bd99d6074faab2c52efc2f609f3ae49c84c759c26978bc01ad79cb4663b5692",
+      "publiceval/slots/oof.py": "9b7862364dc00492df3f8a8a3023e4ea345081d21a2a9dd0e16f9b3251d82453",
+      "publiceval/slots/protocol.json": "49539f1b9125116a04fdb479b47545e30da3c0a70695f773ef79e92d430ed1f5",
+      "publiceval/data.py": "349aeec0eda0ad6be57edc05658366b3c3a1dc2042d39ff63084f8126b426df5",
+      "publiceval/train.py": "1f11106f04165b5fec015a2b5e54c67c0941024b83017c2ac0b515e94983decb",
+      "publiceval/multiwoz/fit.py": "344d13a6aac334cace44ba3694883ec4a5b38d8b91460c75429e58775533ca81",
+      "publiceval/multiwoz/inputs.py": "fad2e7c72014f701da316f844763f48e448914170afafd068aed822eb40230d9",
+      "publiceval/multiwoz/fetch.py": "839ab395aed7718d457c9de2eff6b7f7abec0d4cc5288f562e1400396c3f0eb6",
+      "publiceval/multiwoz/svm.py": "afaa2213f2a81ec9d89f3a09f1605dcb70f0042fbbb9604ec72bf86ba5ce4018",
+      "publiceval/multiwoz/archives.json": "4284dced663173320aaafb1fc762ba7e85ae567132743459fc89fa21c1e748f5",
+      "publiceval/multiwoz/protocol.json": "fde438c7bdd5f45b0cd41663b852236fa88d7ed0b920a4cc28b112109e76c252",
+      "publiceval/multiwoz/svm_protocol.json": "1e5f081834f16c7b93fc52cf26474ca966eff2960ba9e52d7d635fb7b8a17b05",
+      "experiments/requests/meta.json": "9eb68cdf7335017a7aa9f406faa1eee1e1376fd190d0a8f49a7a77954a27b202",
+      "experiments/requests/val.jsonl": "094689ff7d34e322b9d18b4bac0d212b1bc72486e70580f34d62c78d7e19f988",
+      "experiments/requests/test.jsonl": "130284c3c7cd03220db48898515e6ae484dd3d9432d346d5f21be544249b6d22",
+      "experiments/slots/train_oof.npz": "666dee56f312f1e888a9b30325370fa22dea5f74d0294d0510295aff72dd6e96",
+      "experiments/slots/oof_meta.json": "9c3d5a2a8f289c64d979ea533a510776dd46dbd1c556296d5249ae30d191a0d2",
+      "experiments/slots/meta.json": "e58bac081af64d2d6115cb24562ad88c1c6417db4db8ed463ab228cd2f6aae0e",
+      "experiments/multiwoz/svm.npz": "e67efcbb4f8a2c7a0ed338e347bc467464365a7c31ab9107fe1f4086de003035",
+      "experiments/multiwoz/svm_meta.json": "5882d0d6e66c694f0fd30136d688b96951d3f6a439997cc85071e14f45fee82f",
+      "experiments/multiwoz/meta.json": "16f43733ec06d63f646f3071efe65c1fbd1c7e75bc370eb2217f26e966598a0a",
+      "experiments/multiwoz/dev.jsonl": "b36818e513360b83280157169b1038054c9d7f8d87bff06ae7858fb0e7a28d6a",
+      "experiments/multiwoz/test.jsonl": "dcdff342037c52afb753c9d25483e6d5e07a8ad2cdde361eb820262b6f793afb"
+    },
+    "objective": "P(frozen SVM binary decision is correct)",
+    "scalar": "nondecreasing isotonic on abs(margin), out of range clipped",
+    "pooled": "all slots with same predicted sign; fit on all OOF decisions",
+    "local": "slot and predicted sign, weight k/(k+10), k=min(errors,correct); empty groups use pool",
+    "shrink": 10.0,
+    "logistic": {
+      "C": 1.0,
+      "penalty": "l2",
+      "solver": "lbfgs",
+      "tol": 1e-08,
+      "max_iter": 1000,
+      "random_state": 97231
+    },
+    "features": "same 36/31 columns and weighted sample as prior slot model",
+    "transform": "weighted standardized continuous columns, one-hot categorical and slot-by-sign",
+    "splits": {
+      "crosswoz": [
+        "val",
+        "test"
+      ],
+      "multiwoz": [
+        "dev",
+        "test"
+      ]
+    },
+    "decimals": 12
+  }
+}

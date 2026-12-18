@@ -1,0 +1,56 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "weight_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "sha256": {
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+  },
+  "n": 120,
+  "groups": 24,
+  "code_sha256": {
+    "run.py": "8e3fface762b1d403060223593136b18dc15ca25a12bd3c2c041af68ad0263ba",
+    "policy.py": "d6bb68ea7a0a2c98fc82856ed5d253e9f68527f4ee87b229ea13584230f6b955",
+    "fetch15.py": "9881e8eadcb157f7591027fedcaba739748331afa167a314f7fb26505ad05d25",
+    "../fetch_qwen.py": "af6be6155b9ba08f23fd93fac12a588b2bbdf6b8606f606012989a884a19b0e9"
+  },
+  "input_sha256": "87ed2b9d60330fa0ba293d6472119fbc2a3fdd99e62664aafec7ba042fd20c70",
+  "generation": {
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "repetition_penalty": 1.0,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.4.0"
+  },
+  "dtype": "float32",
+  "batch": 12,
+  "examples": 4,
+  "python": "3.12.7",
+  "torch": "2.9.0+cu128",
+  "transformers": "5.4.0",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "prompt_sha256": {
+    "json": "eef09dade908419973da1618e54b9608886f16f492ba2d6e77113d21431223d9",
+    "vector": "e8e99454fa22827ea2b5cdef1b0193bfab2795782f974800d60ca5879aa0e9c6"
+  },
+  "seconds": {
+    "json": 83.454,
+    "vector": 73.969
+  },
+  "predictions_sha256": "f03d38fc96512fc9754ea8f591ae37e5e10aaaef1b4c56ea601bbbb5540f99fd"
+}

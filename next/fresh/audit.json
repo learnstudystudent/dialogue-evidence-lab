@@ -1,0 +1,17 @@
+{
+  "noninitial": 416,
+  "feature_checks": 1248,
+  "lexical_max_abs_error": 0.0,
+  "prediction_sha256": "344a3206d46bdaa6f81d56f00371c7527c99438643a557f7c83f049c8c645f50",
+  "checked_comparisons": {
+    "static.ten": 11,
+    "static.F": 11,
+    "blank.ten": 11,
+    "blank.F": 11,
+    "static.blankF": 11,
+    "rolling.ten": 11,
+    "rolling.F": 11
+  },
+  "checked_systems": 16,
+  "checked_masks": 46592
+}

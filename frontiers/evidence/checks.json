@@ -1,0 +1,23 @@
+{
+  "all_families_checked_for_roles": 32412,
+  "global_ambiguity_checks": 3016,
+  "margin_joint_witness_checks": 75962,
+  "margin_pair_checks": 275632,
+  "margin_signatures": 1231,
+  "margin_single_checks": 17984,
+  "n_range": [
+    1,
+    4
+  ],
+  "nested_threshold_checks": 536,
+  "nonadditive_swap_checks": 54,
+  "outside_both_certificate_classes": 137,
+  "rows_for_fixed_margins": [
+    1,
+    4
+  ],
+  "rows_for_union_and_roles": "all subset families",
+  "status": "PASS",
+  "union_min_size_pair_checks": 1252,
+  "union_pair_checks": 340
+}

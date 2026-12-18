@@ -1,0 +1,60 @@
+% Common layout. Each paper can be built in the source directory with Tectonic.
+\usepackage[a4paper,top=25mm,bottom=24mm,left=24mm,right=24mm,headheight=15pt,headsep=9mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tabularx,graphicx,xcolor,fancyhdr,tikz,hyperref}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{ink}{HTML}{172D34}
+\definecolor{hid}{HTML}{435A5E}
+\definecolor{main}{HTML}{00675D}
+\definecolor{shade}{HTML}{EAF4EF}
+\definecolor{copper}{HTML}{A14620}
+\definecolor{pale}{HTML}{FCEEDC}
+\definecolor{wire}{HTML}{8BA09A}
+\hypersetup{colorlinks=true,linkcolor=main,urlcolor=main,citecolor=main,pdftitle={\PaperTitle},pdfauthor={Dialogue revision research project},pdfdisplaydoctitle=true}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{main}\bfseries DIALOGUE REVISION\enspace /\enspace\PaperNo}
+\fancyhead[R]{\sffamily\small\color{hid}\RunningTitle}
+\fancyfoot[L]{\sffamily\footnotesize\color{hid}Research draft\enspace $\cdot$\enspace 16 December 2026}
+\fancyfoot[R]{\sffamily\small\bfseries\color{main}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.7pt plus .5pt minus .3pt}
+\linespread{1.078}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.19}
+\newtheoremstyle{teal}{5pt}{4pt}{\normalfont}{}{\sffamily\color{main}\bfseries}{.}{.5em}{}
+\theoremstyle{teal}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\topic}[1]{\par\vspace{5pt}{\sffamily\bfseries\color{main}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{main}#1}}
+\newcommand{\hd}[2]{\par\phantomsection\pdfbookmark[1]{#2}{sec:#1}%
+{\sffamily\large\bfseries\color{main}#1\quad}{\sffamily\LARGE\bfseries #2}\par\vspace{2pt}}
+\newcommand{\newtopic}[2]{\clearpage\hd{#1}{#2}}
+\newcommand{\hero}[1]{\phantomsection\pdfbookmark[1]{\PaperTitle}{title}%
+{\sffamily\bfseries\color{ink}\fontsize{26}{30}\selectfont #1\par}\vspace{3pt}}
+\newcommand{\tagline}[1]{{\sffamily\large\color{main}\bfseries #1\par}\vspace{3pt}}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{shade}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par}
+\newcommand{\capline}[1]{\par{\small\color{hid}\sffamily #1\par}}
+\newcommand{\refitem}[3]{\par\hangindent=1.4em\hangafter=1\textbf{#1}\ \href{#2}{#3}\par}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\Term}[1]{\textit{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\N}{\mathbb N}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\poly}{\operatorname{poly}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\src}{\mathsf{s}}
+\newcommand{\snk}{\mathsf{z}}
+\tikzset{ordinary/.style={rounded corners=3pt,draw=main,fill=shade,line width=.65pt,inner sep=6pt,font=\sffamily\small,align=center},
+priv/.style={ordinary,draw=copper,fill=pale},
+nodep/.style={circle,draw=main,fill=shade,font=\small,inner sep=1pt,minimum width=7mm},
+arr/.style={-{Stealth[length=2mm]},line width=.75pt,draw=main},
+bad/.style={-{Stealth[length=2mm]},line width=.85pt,draw=copper},
+lbl/.style={font=\sffamily\footnotesize,color=hid,fill=white,inner sep=2pt}}
+\raggedbottom
+\AtBeginDocument{\color{ink}}

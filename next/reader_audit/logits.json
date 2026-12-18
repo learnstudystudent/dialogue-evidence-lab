@@ -1,0 +1,38 @@
+{
+  "source_sha256": "ad43bd4e8ea76838ca8604a634816575204eee8d9d1877844051705e6f4ffbce",
+  "audit_sha256": "63ae01a04b8b88f24c45f4b0cd19697f2c729758f73fa349ddb2f69d33060c4b",
+  "datasets": {
+    "quac": {
+      "returned": 25416,
+      "questions": 6354,
+      "windows": 22234,
+      "legal_spans": 273274617,
+      "window_ties": 1,
+      "no_valid_span": 0,
+      "window_disagreement": 0,
+      "contexts": 22216,
+      "multi_window": 18,
+      "cross_window_ties": 0,
+      "span_disagreement": 0,
+      "replay_disagreement": 0,
+      "exhaustive_disagreement": 0,
+      "all_equal": true
+    },
+    "coqa": {
+      "returned": 29932,
+      "questions": 7483,
+      "windows": 27853,
+      "legal_spans": 173911247,
+      "window_ties": 1,
+      "no_valid_span": 0,
+      "window_disagreement": 0,
+      "contexts": 27851,
+      "multi_window": 2,
+      "cross_window_ties": 0,
+      "span_disagreement": 0,
+      "replay_disagreement": 0,
+      "exhaustive_disagreement": 0,
+      "all_equal": true
+    }
+  }
+}

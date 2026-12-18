@@ -1,0 +1,15 @@
+PASS Python syntax and 53 recorded protocol, code and result hashes
+PASS Lean sources and saved logs: 7 LF hashes, 236 theorems, 2 definitions; no recompilation
+PASS HiddenDraw LF hash and 62 additional saved reports: 298 theorems + 2 definitions in total
+PASS interval toy round trips and fallback; saved enumeration and corpus counts agree
+PASS saved retrieval counts, contrasts, dense baseline and numerical error tolerance
+PASS saved minimax and partition summaries: 3766 matches, nodes 24296 -> 9023, 18 increases
+PASS saved fusion capped full hits: 1817 -> 2013 of 3766
+PASS saved fusion_inductive capped full hits: 1767 -> 1968 of 3766
+PASS saved quac transfer vs audit: n=4935, strict=1197, strict capped hits 993 -> 1054
+PASS saved coqa transfer vs audit: n=7418, strict=2588, strict capped hits 1910 -> 2066
+PASS saved history summaries: shared cap X 1496/1590/1987, blank retrain X 1496 -> 1605
+PASS saved triage: 555 misses at zero regret, top 376 recover 332 vs 273, joint rule false
+PASS saved mixed summary: 2215 strict regret reductions, expected hits 2009.01199197 of 3766
+PASS six-position exact certificates, actual vs surrogate: h=4 5/6 < 6/7, h=5 2/3 < 3/4, h=6 4/5 < 5/6
+PASS offline checks only. No training, corpus replay, CI resampling or Lean build in this step.

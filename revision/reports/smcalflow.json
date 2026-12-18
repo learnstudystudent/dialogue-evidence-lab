@@ -1,0 +1,56 @@
+{
+  "task": "classify SMCalFlow start expression, NOT enduring dependency",
+  "source": "https://raw.githubusercontent.com/microsoft/task_oriented_dialogue_as_dataflow_synthesis/bbd16fe69687b1052a7b5937ee7d20b641f2e642/datasets/SMCalFlow-2.0/",
+  "sha256": {
+    "train": "2beb5fd51056999051081300aea33fdf228378fa214f915f6167cb4924e23d28",
+    "valid": "934630242caadae80a0702e940f09ccec9f9f94422a842df06e2c5b46cfbd0d8"
+  },
+  "sklearn": "1.5.1",
+  "train": {
+    "dialogues": 32593,
+    "all_turns": 133584,
+    "selected": 4732,
+    "offset": 482
+  },
+  "valid": {
+    "dialogues": 3646,
+    "all_turns": 14751,
+    "selected": 548,
+    "offset": 56
+  },
+  "excluded_exact_overlap": 55,
+  "scored": 493,
+  "positives": 56,
+  "metrics": {
+    "always_clock": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 437,
+      "fn": 56,
+      "accuracy": 0.8864,
+      "offset_recall": 0.0,
+      "offset_f1": 0.0,
+      "macro_f1": 0.4699
+    },
+    "time_words": {
+      "tp": 55,
+      "fp": 9,
+      "tn": 428,
+      "fn": 1,
+      "accuracy": 0.9797,
+      "offset_recall": 0.9821,
+      "offset_f1": 0.9167,
+      "macro_f1": 0.9526
+    },
+    "char_svm": {
+      "tp": 55,
+      "fp": 5,
+      "tn": 432,
+      "fn": 1,
+      "accuracy": 0.9878,
+      "offset_recall": 0.9821,
+      "offset_f1": 0.9483,
+      "macro_f1": 0.9707
+    }
+  }
+}

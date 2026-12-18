@@ -1,0 +1,10 @@
+{
+  "values":{"名单":0,"名牌":0},
+  "parents":{"名牌":{"名单":1}},
+  "draft":{"名单":1,"名牌":0},
+  "alternatives":{"名单":[12],"名牌":[null]},
+  "targets":["名牌"],
+  "future":{"名单":[0,12],"名牌":[0,12,null]},
+  "budget":0,
+  "scope":"outputs"
+}

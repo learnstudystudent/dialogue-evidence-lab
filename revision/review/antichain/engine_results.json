@@ -1,0 +1,68 @@
+[
+  {
+    "family": "star",
+    "m": 2,
+    "optimum": 6,
+    "variants": {
+      "forward": 2,
+      "reverse": 2,
+      "cover": 2,
+      "antichain": 2
+    }
+  },
+  {
+    "family": "star",
+    "m": 3,
+    "optimum": 6,
+    "variants": {
+      "forward": 2,
+      "reverse": 2,
+      "cover": 2,
+      "antichain": 2
+    }
+  },
+  {
+    "family": "star",
+    "m": 4,
+    "optimum": 6,
+    "variants": {
+      "forward": 2,
+      "reverse": 2,
+      "cover": 2,
+      "antichain": 2
+    }
+  },
+  {
+    "family": "hub",
+    "m": 2,
+    "optimum": 6,
+    "variants": {
+      "forward": 4,
+      "reverse": 4,
+      "cover": 3,
+      "antichain": 4
+    }
+  },
+  {
+    "family": "hub",
+    "m": 3,
+    "optimum": 8,
+    "variants": {
+      "forward": 5,
+      "reverse": 5,
+      "cover": 3,
+      "antichain": 5
+    }
+  },
+  {
+    "family": "hub",
+    "m": 4,
+    "optimum": 10,
+    "variants": {
+      "forward": 6,
+      "reverse": 6,
+      "cover": 3,
+      "antichain": 6
+    }
+  }
+]

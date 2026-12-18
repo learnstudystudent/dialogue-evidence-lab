@@ -1,0 +1,40 @@
+{
+  "activation": [
+    {
+      "assumption": "all",
+      "systems": 240,
+      "configurations": 98438,
+      "confirmation_sets": 15360,
+      "budgets_with_forced": 823,
+      "budgets_requiring_extra": 12
+    },
+    {
+      "assumption": "predecessors",
+      "systems": 240,
+      "configurations": 50958,
+      "confirmation_sets": 15360,
+      "budgets_with_forced": 852,
+      "budgets_requiring_extra": 10
+    }
+  ],
+  "tripartite": [
+    {
+      "k": 1,
+      "graphs": 872,
+      "configurations_per_representation": 104704,
+      "confirmation_sets_both_budgets": 52352
+    },
+    {
+      "k": 2,
+      "graphs": 104,
+      "configurations_per_representation": 12800,
+      "confirmation_sets_both_budgets": 3200
+    },
+    {
+      "k": 3,
+      "graphs": 104,
+      "configurations_per_representation": 25600,
+      "confirmation_sets_both_budgets": 3200
+    }
+  ]
+}

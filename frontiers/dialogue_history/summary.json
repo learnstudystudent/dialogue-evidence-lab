@@ -1,0 +1,1878 @@
+{
+  "candidates": {
+    "candidates": 35659,
+    "terms": 8434,
+    "tokens": 686072
+  },
+  "cohorts": {
+    "all": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 56,
+            "any": 121,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 54,
+            "any": 134,
+            "gain_vs_A": 24,
+            "loss_vs_A": 26
+          },
+          "G": {
+            "all": 54,
+            "any": 134,
+            "gain_vs_A": 24,
+            "loss_vs_A": 26
+          },
+          "H": {
+            "all": 36,
+            "any": 79,
+            "gain_vs_A": 32,
+            "loss_vs_A": 52
+          },
+          "R": {
+            "all": 53,
+            "any": 123,
+            "gain_vs_A": 6,
+            "loss_vs_A": 9
+          },
+          "oracle": {
+            "all": 80,
+            "any": 188
+          }
+        },
+        "5": {
+          "A": {
+            "all": 166,
+            "any": 366,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 204,
+            "any": 430,
+            "gain_vs_A": 91,
+            "loss_vs_A": 53
+          },
+          "G": {
+            "all": 199,
+            "any": 434,
+            "gain_vs_A": 56,
+            "loss_vs_A": 23
+          },
+          "H": {
+            "all": 175,
+            "any": 314,
+            "gain_vs_A": 145,
+            "loss_vs_A": 136
+          },
+          "R": {
+            "all": 169,
+            "any": 398,
+            "gain_vs_A": 19,
+            "loss_vs_A": 16
+          },
+          "oracle": {
+            "all": 257,
+            "any": 535
+          }
+        },
+        "10": {
+          "A": {
+            "all": 227,
+            "any": 506,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 310,
+            "any": 647,
+            "gain_vs_A": 135,
+            "loss_vs_A": 52
+          },
+          "G": {
+            "all": 294,
+            "any": 617,
+            "gain_vs_A": 84,
+            "loss_vs_A": 17
+          },
+          "H": {
+            "all": 310,
+            "any": 529,
+            "gain_vs_A": 241,
+            "loss_vs_A": 158
+          },
+          "R": {
+            "all": 232,
+            "any": 540,
+            "gain_vs_A": 22,
+            "loss_vs_A": 17
+          },
+          "oracle": {
+            "all": 362,
+            "any": 749
+          }
+        },
+        "20": {
+          "A": {
+            "all": 285,
+            "any": 639,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 469,
+            "any": 893,
+            "gain_vs_A": 236,
+            "loss_vs_A": 52
+          },
+          "G": {
+            "all": 414,
+            "any": 830,
+            "gain_vs_A": 155,
+            "loss_vs_A": 26
+          },
+          "H": {
+            "all": 459,
+            "any": 776,
+            "gain_vs_A": 354,
+            "loss_vs_A": 180
+          },
+          "R": {
+            "all": 336,
+            "any": 722,
+            "gain_vs_A": 64,
+            "loss_vs_A": 13
+          },
+          "oracle": {
+            "all": 521,
+            "any": 1003
+          }
+        },
+        "50": {
+          "A": {
+            "all": 421,
+            "any": 848,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 692,
+            "any": 1217,
+            "gain_vs_A": 323,
+            "loss_vs_A": 52
+          },
+          "G": {
+            "all": 638,
+            "any": 1154,
+            "gain_vs_A": 249,
+            "loss_vs_A": 32
+          },
+          "H": {
+            "all": 786,
+            "any": 1197,
+            "gain_vs_A": 586,
+            "loss_vs_A": 221
+          },
+          "R": {
+            "all": 552,
+            "any": 1031,
+            "gain_vs_A": 146,
+            "loss_vs_A": 15
+          },
+          "oracle": {
+            "all": 744,
+            "any": 1305
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 1356,
+        "6": 904,
+        "7": 674,
+        "8": 522,
+        "9": 241,
+        "10": 69
+      },
+      "n": 3766,
+      "ref_count": 6249
+    },
+    "changed_doc": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 22,
+            "any": 40,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 12,
+            "any": 24,
+            "gain_vs_A": 2,
+            "loss_vs_A": 12
+          },
+          "G": {
+            "all": 12,
+            "any": 24,
+            "gain_vs_A": 2,
+            "loss_vs_A": 12
+          },
+          "H": {
+            "all": 1,
+            "any": 5,
+            "gain_vs_A": 0,
+            "loss_vs_A": 21
+          },
+          "R": {
+            "all": 21,
+            "any": 39,
+            "gain_vs_A": 1,
+            "loss_vs_A": 2
+          },
+          "oracle": {
+            "all": 24,
+            "any": 45
+          }
+        },
+        "5": {
+          "A": {
+            "all": 55,
+            "any": 115,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 40,
+            "any": 98,
+            "gain_vs_A": 9,
+            "loss_vs_A": 24
+          },
+          "G": {
+            "all": 47,
+            "any": 107,
+            "gain_vs_A": 3,
+            "loss_vs_A": 11
+          },
+          "H": {
+            "all": 8,
+            "any": 27,
+            "gain_vs_A": 4,
+            "loss_vs_A": 51
+          },
+          "R": {
+            "all": 55,
+            "any": 118,
+            "gain_vs_A": 8,
+            "loss_vs_A": 8
+          },
+          "oracle": {
+            "all": 64,
+            "any": 138
+          }
+        },
+        "10": {
+          "A": {
+            "all": 79,
+            "any": 163,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 66,
+            "any": 145,
+            "gain_vs_A": 9,
+            "loss_vs_A": 22
+          },
+          "G": {
+            "all": 72,
+            "any": 157,
+            "gain_vs_A": 2,
+            "loss_vs_A": 9
+          },
+          "H": {
+            "all": 24,
+            "any": 56,
+            "gain_vs_A": 12,
+            "loss_vs_A": 67
+          },
+          "R": {
+            "all": 76,
+            "any": 169,
+            "gain_vs_A": 6,
+            "loss_vs_A": 9
+          },
+          "oracle": {
+            "all": 88,
+            "any": 186
+          }
+        },
+        "20": {
+          "A": {
+            "all": 103,
+            "any": 225,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 94,
+            "any": 195,
+            "gain_vs_A": 20,
+            "loss_vs_A": 29
+          },
+          "G": {
+            "all": 101,
+            "any": 206,
+            "gain_vs_A": 10,
+            "loss_vs_A": 12
+          },
+          "H": {
+            "all": 43,
+            "any": 90,
+            "gain_vs_A": 23,
+            "loss_vs_A": 83
+          },
+          "R": {
+            "all": 108,
+            "any": 222,
+            "gain_vs_A": 11,
+            "loss_vs_A": 6
+          },
+          "oracle": {
+            "all": 123,
+            "any": 256
+          }
+        },
+        "50": {
+          "A": {
+            "all": 162,
+            "any": 305,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 155,
+            "any": 296,
+            "gain_vs_A": 19,
+            "loss_vs_A": 26
+          },
+          "G": {
+            "all": 159,
+            "any": 299,
+            "gain_vs_A": 11,
+            "loss_vs_A": 14
+          },
+          "H": {
+            "all": 86,
+            "any": 165,
+            "gain_vs_A": 38,
+            "loss_vs_A": 114
+          },
+          "R": {
+            "all": 165,
+            "any": 308,
+            "gain_vs_A": 9,
+            "loss_vs_A": 6
+          },
+          "oracle": {
+            "all": 181,
+            "any": 335
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 226,
+        "6": 234,
+        "7": 207,
+        "8": 141,
+        "9": 73,
+        "10": 17
+      },
+      "n": 898,
+      "ref_count": 1586
+    },
+    "multi_2_to_10": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 0,
+            "any": 65,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 0,
+            "any": 80,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "G": {
+            "all": 0,
+            "any": 80,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "H": {
+            "all": 0,
+            "any": 43,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "R": {
+            "all": 0,
+            "any": 70,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "oracle": {
+            "all": 0,
+            "any": 108
+          }
+        },
+        "5": {
+          "A": {
+            "all": 6,
+            "any": 206,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 14,
+            "any": 240,
+            "gain_vs_A": 11,
+            "loss_vs_A": 3
+          },
+          "G": {
+            "all": 6,
+            "any": 241,
+            "gain_vs_A": 3,
+            "loss_vs_A": 3
+          },
+          "H": {
+            "all": 7,
+            "any": 146,
+            "gain_vs_A": 7,
+            "loss_vs_A": 6
+          },
+          "R": {
+            "all": 8,
+            "any": 237,
+            "gain_vs_A": 2,
+            "loss_vs_A": 0
+          },
+          "oracle": {
+            "all": 17,
+            "any": 295
+          }
+        },
+        "10": {
+          "A": {
+            "all": 12,
+            "any": 291,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 28,
+            "any": 365,
+            "gain_vs_A": 18,
+            "loss_vs_A": 2
+          },
+          "G": {
+            "all": 22,
+            "any": 345,
+            "gain_vs_A": 12,
+            "loss_vs_A": 2
+          },
+          "H": {
+            "all": 21,
+            "any": 240,
+            "gain_vs_A": 21,
+            "loss_vs_A": 12
+          },
+          "R": {
+            "all": 14,
+            "any": 322,
+            "gain_vs_A": 3,
+            "loss_vs_A": 1
+          },
+          "oracle": {
+            "all": 30,
+            "any": 417
+          }
+        },
+        "20": {
+          "A": {
+            "all": 25,
+            "any": 379,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 51,
+            "any": 475,
+            "gain_vs_A": 35,
+            "loss_vs_A": 9
+          },
+          "G": {
+            "all": 40,
+            "any": 456,
+            "gain_vs_A": 22,
+            "loss_vs_A": 7
+          },
+          "H": {
+            "all": 43,
+            "any": 360,
+            "gain_vs_A": 40,
+            "loss_vs_A": 22
+          },
+          "R": {
+            "all": 34,
+            "any": 420,
+            "gain_vs_A": 11,
+            "loss_vs_A": 2
+          },
+          "oracle": {
+            "all": 60,
+            "any": 542
+          }
+        },
+        "50": {
+          "A": {
+            "all": 69,
+            "any": 496,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 115,
+            "any": 640,
+            "gain_vs_A": 62,
+            "loss_vs_A": 16
+          },
+          "G": {
+            "all": 102,
+            "any": 618,
+            "gain_vs_A": 41,
+            "loss_vs_A": 8
+          },
+          "H": {
+            "all": 142,
+            "any": 553,
+            "gain_vs_A": 120,
+            "loss_vs_A": 47
+          },
+          "R": {
+            "all": 92,
+            "any": 571,
+            "gain_vs_A": 29,
+            "loss_vs_A": 6
+          },
+          "oracle": {
+            "all": 131,
+            "any": 692
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 512,
+        "6": 393,
+        "7": 307,
+        "8": 242,
+        "9": 123,
+        "10": 26
+      },
+      "n": 1603,
+      "ref_count": 4086
+    },
+    "no_previous": {
+      "at": {
+        "1": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "5": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "10": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "20": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "50": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        }
+      },
+      "depth_hist": {},
+      "n": 0,
+      "ref_count": 0
+    },
+    "over_10": {
+      "at": {
+        "1": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "5": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "10": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "20": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        },
+        "50": {
+          "A": {},
+          "B": {},
+          "G": {},
+          "H": {},
+          "R": {},
+          "oracle": {}
+        }
+      },
+      "depth_hist": {},
+      "n": 0,
+      "ref_count": 0
+    },
+    "repeat_doc": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 34,
+            "any": 81,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 42,
+            "any": 110,
+            "gain_vs_A": 22,
+            "loss_vs_A": 14
+          },
+          "G": {
+            "all": 42,
+            "any": 110,
+            "gain_vs_A": 22,
+            "loss_vs_A": 14
+          },
+          "H": {
+            "all": 35,
+            "any": 74,
+            "gain_vs_A": 32,
+            "loss_vs_A": 31
+          },
+          "R": {
+            "all": 32,
+            "any": 84,
+            "gain_vs_A": 5,
+            "loss_vs_A": 7
+          },
+          "oracle": {
+            "all": 56,
+            "any": 143
+          }
+        },
+        "5": {
+          "A": {
+            "all": 111,
+            "any": 251,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 164,
+            "any": 332,
+            "gain_vs_A": 82,
+            "loss_vs_A": 29
+          },
+          "G": {
+            "all": 152,
+            "any": 327,
+            "gain_vs_A": 53,
+            "loss_vs_A": 12
+          },
+          "H": {
+            "all": 167,
+            "any": 287,
+            "gain_vs_A": 141,
+            "loss_vs_A": 85
+          },
+          "R": {
+            "all": 114,
+            "any": 280,
+            "gain_vs_A": 11,
+            "loss_vs_A": 8
+          },
+          "oracle": {
+            "all": 193,
+            "any": 397
+          }
+        },
+        "10": {
+          "A": {
+            "all": 148,
+            "any": 343,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 244,
+            "any": 502,
+            "gain_vs_A": 126,
+            "loss_vs_A": 30
+          },
+          "G": {
+            "all": 222,
+            "any": 460,
+            "gain_vs_A": 82,
+            "loss_vs_A": 8
+          },
+          "H": {
+            "all": 286,
+            "any": 473,
+            "gain_vs_A": 229,
+            "loss_vs_A": 91
+          },
+          "R": {
+            "all": 156,
+            "any": 371,
+            "gain_vs_A": 16,
+            "loss_vs_A": 8
+          },
+          "oracle": {
+            "all": 274,
+            "any": 563
+          }
+        },
+        "20": {
+          "A": {
+            "all": 182,
+            "any": 414,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 375,
+            "any": 698,
+            "gain_vs_A": 216,
+            "loss_vs_A": 23
+          },
+          "G": {
+            "all": 313,
+            "any": 624,
+            "gain_vs_A": 145,
+            "loss_vs_A": 14
+          },
+          "H": {
+            "all": 416,
+            "any": 686,
+            "gain_vs_A": 331,
+            "loss_vs_A": 97
+          },
+          "R": {
+            "all": 228,
+            "any": 500,
+            "gain_vs_A": 53,
+            "loss_vs_A": 7
+          },
+          "oracle": {
+            "all": 398,
+            "any": 747
+          }
+        },
+        "50": {
+          "A": {
+            "all": 259,
+            "any": 543,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 537,
+            "any": 921,
+            "gain_vs_A": 304,
+            "loss_vs_A": 26
+          },
+          "G": {
+            "all": 479,
+            "any": 855,
+            "gain_vs_A": 238,
+            "loss_vs_A": 18
+          },
+          "H": {
+            "all": 700,
+            "any": 1032,
+            "gain_vs_A": 548,
+            "loss_vs_A": 107
+          },
+          "R": {
+            "all": 387,
+            "any": 723,
+            "gain_vs_A": 137,
+            "loss_vs_A": 9
+          },
+          "oracle": {
+            "all": 563,
+            "any": 970
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 1130,
+        "6": 670,
+        "7": 467,
+        "8": 381,
+        "9": 168,
+        "10": 52
+      },
+      "n": 2868,
+      "ref_count": 4663
+    },
+    "single": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 56,
+            "any": 56,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 54,
+            "any": 54,
+            "gain_vs_A": 24,
+            "loss_vs_A": 26
+          },
+          "G": {
+            "all": 54,
+            "any": 54,
+            "gain_vs_A": 24,
+            "loss_vs_A": 26
+          },
+          "H": {
+            "all": 36,
+            "any": 36,
+            "gain_vs_A": 32,
+            "loss_vs_A": 52
+          },
+          "R": {
+            "all": 53,
+            "any": 53,
+            "gain_vs_A": 6,
+            "loss_vs_A": 9
+          },
+          "oracle": {
+            "all": 80,
+            "any": 80
+          }
+        },
+        "5": {
+          "A": {
+            "all": 160,
+            "any": 160,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 190,
+            "any": 190,
+            "gain_vs_A": 80,
+            "loss_vs_A": 50
+          },
+          "G": {
+            "all": 193,
+            "any": 193,
+            "gain_vs_A": 53,
+            "loss_vs_A": 20
+          },
+          "H": {
+            "all": 168,
+            "any": 168,
+            "gain_vs_A": 138,
+            "loss_vs_A": 130
+          },
+          "R": {
+            "all": 161,
+            "any": 161,
+            "gain_vs_A": 17,
+            "loss_vs_A": 16
+          },
+          "oracle": {
+            "all": 240,
+            "any": 240
+          }
+        },
+        "10": {
+          "A": {
+            "all": 215,
+            "any": 215,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 282,
+            "any": 282,
+            "gain_vs_A": 117,
+            "loss_vs_A": 50
+          },
+          "G": {
+            "all": 272,
+            "any": 272,
+            "gain_vs_A": 72,
+            "loss_vs_A": 15
+          },
+          "H": {
+            "all": 289,
+            "any": 289,
+            "gain_vs_A": 220,
+            "loss_vs_A": 146
+          },
+          "R": {
+            "all": 218,
+            "any": 218,
+            "gain_vs_A": 19,
+            "loss_vs_A": 16
+          },
+          "oracle": {
+            "all": 332,
+            "any": 332
+          }
+        },
+        "20": {
+          "A": {
+            "all": 260,
+            "any": 260,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 418,
+            "any": 418,
+            "gain_vs_A": 201,
+            "loss_vs_A": 43
+          },
+          "G": {
+            "all": 374,
+            "any": 374,
+            "gain_vs_A": 133,
+            "loss_vs_A": 19
+          },
+          "H": {
+            "all": 416,
+            "any": 416,
+            "gain_vs_A": 314,
+            "loss_vs_A": 158
+          },
+          "R": {
+            "all": 302,
+            "any": 302,
+            "gain_vs_A": 53,
+            "loss_vs_A": 11
+          },
+          "oracle": {
+            "all": 461,
+            "any": 461
+          }
+        },
+        "50": {
+          "A": {
+            "all": 352,
+            "any": 352,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 577,
+            "any": 577,
+            "gain_vs_A": 261,
+            "loss_vs_A": 36
+          },
+          "G": {
+            "all": 536,
+            "any": 536,
+            "gain_vs_A": 208,
+            "loss_vs_A": 24
+          },
+          "H": {
+            "all": 644,
+            "any": 644,
+            "gain_vs_A": 466,
+            "loss_vs_A": 174
+          },
+          "R": {
+            "all": 460,
+            "any": 460,
+            "gain_vs_A": 117,
+            "loss_vs_A": 9
+          },
+          "oracle": {
+            "all": 613,
+            "any": 613
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 844,
+        "6": 511,
+        "7": 367,
+        "8": 280,
+        "9": 118,
+        "10": 43
+      },
+      "n": 2163,
+      "ref_count": 2163
+    }
+  },
+  "counts": {
+    "agent": 4699,
+    "dialogs": 661,
+    "eligible": 3766,
+    "excluded": 933,
+    "user": 4496
+  },
+  "domains": {
+    "dmv": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 6,
+            "any": 36,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 18,
+            "any": 47,
+            "gain_vs_A": 13,
+            "loss_vs_A": 1
+          },
+          "G": {
+            "all": 18,
+            "any": 47,
+            "gain_vs_A": 13,
+            "loss_vs_A": 1
+          },
+          "H": {
+            "all": 19,
+            "any": 35,
+            "gain_vs_A": 18,
+            "loss_vs_A": 5
+          },
+          "R": {
+            "all": 9,
+            "any": 38,
+            "gain_vs_A": 3,
+            "loss_vs_A": 0
+          },
+          "oracle": {
+            "all": 19,
+            "any": 62
+          }
+        },
+        "5": {
+          "A": {
+            "all": 33,
+            "any": 108,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 49,
+            "any": 131,
+            "gain_vs_A": 29,
+            "loss_vs_A": 13
+          },
+          "G": {
+            "all": 48,
+            "any": 137,
+            "gain_vs_A": 20,
+            "loss_vs_A": 5
+          },
+          "H": {
+            "all": 61,
+            "any": 104,
+            "gain_vs_A": 53,
+            "loss_vs_A": 25
+          },
+          "R": {
+            "all": 34,
+            "any": 116,
+            "gain_vs_A": 6,
+            "loss_vs_A": 5
+          },
+          "oracle": {
+            "all": 62,
+            "any": 165
+          }
+        },
+        "10": {
+          "A": {
+            "all": 50,
+            "any": 151,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 74,
+            "any": 200,
+            "gain_vs_A": 39,
+            "loss_vs_A": 15
+          },
+          "G": {
+            "all": 72,
+            "any": 192,
+            "gain_vs_A": 26,
+            "loss_vs_A": 4
+          },
+          "H": {
+            "all": 86,
+            "any": 145,
+            "gain_vs_A": 73,
+            "loss_vs_A": 37
+          },
+          "R": {
+            "all": 53,
+            "any": 164,
+            "gain_vs_A": 6,
+            "loss_vs_A": 3
+          },
+          "oracle": {
+            "all": 89,
+            "any": 234
+          }
+        },
+        "20": {
+          "A": {
+            "all": 67,
+            "any": 195,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 128,
+            "any": 284,
+            "gain_vs_A": 73,
+            "loss_vs_A": 12
+          },
+          "G": {
+            "all": 107,
+            "any": 261,
+            "gain_vs_A": 47,
+            "loss_vs_A": 7
+          },
+          "H": {
+            "all": 127,
+            "any": 221,
+            "gain_vs_A": 105,
+            "loss_vs_A": 45
+          },
+          "R": {
+            "all": 87,
+            "any": 230,
+            "gain_vs_A": 22,
+            "loss_vs_A": 2
+          },
+          "oracle": {
+            "all": 140,
+            "any": 314
+          }
+        },
+        "50": {
+          "A": {
+            "all": 106,
+            "any": 260,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 183,
+            "any": 377,
+            "gain_vs_A": 93,
+            "loss_vs_A": 16
+          },
+          "G": {
+            "all": 173,
+            "any": 358,
+            "gain_vs_A": 75,
+            "loss_vs_A": 8
+          },
+          "H": {
+            "all": 204,
+            "any": 340,
+            "gain_vs_A": 155,
+            "loss_vs_A": 57
+          },
+          "R": {
+            "all": 141,
+            "any": 314,
+            "gain_vs_A": 42,
+            "loss_vs_A": 7
+          },
+          "oracle": {
+            "all": 199,
+            "any": 402
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 345,
+        "6": 240,
+        "7": 182,
+        "8": 133,
+        "9": 59,
+        "10": 8
+      },
+      "n": 967,
+      "ref_count": 1797
+    },
+    "ssa": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 10,
+            "any": 23,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 7,
+            "any": 25,
+            "gain_vs_A": 1,
+            "loss_vs_A": 4
+          },
+          "G": {
+            "all": 7,
+            "any": 25,
+            "gain_vs_A": 1,
+            "loss_vs_A": 4
+          },
+          "H": {
+            "all": 1,
+            "any": 10,
+            "gain_vs_A": 1,
+            "loss_vs_A": 10
+          },
+          "R": {
+            "all": 10,
+            "any": 25,
+            "gain_vs_A": 1,
+            "loss_vs_A": 1
+          },
+          "oracle": {
+            "all": 11,
+            "any": 35
+          }
+        },
+        "5": {
+          "A": {
+            "all": 29,
+            "any": 80,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 35,
+            "any": 91,
+            "gain_vs_A": 15,
+            "loss_vs_A": 9
+          },
+          "G": {
+            "all": 33,
+            "any": 87,
+            "gain_vs_A": 9,
+            "loss_vs_A": 5
+          },
+          "H": {
+            "all": 27,
+            "any": 70,
+            "gain_vs_A": 23,
+            "loss_vs_A": 25
+          },
+          "R": {
+            "all": 29,
+            "any": 85,
+            "gain_vs_A": 3,
+            "loss_vs_A": 3
+          },
+          "oracle": {
+            "all": 44,
+            "any": 113
+          }
+        },
+        "10": {
+          "A": {
+            "all": 42,
+            "any": 115,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 58,
+            "any": 145,
+            "gain_vs_A": 28,
+            "loss_vs_A": 12
+          },
+          "G": {
+            "all": 53,
+            "any": 133,
+            "gain_vs_A": 14,
+            "loss_vs_A": 3
+          },
+          "H": {
+            "all": 57,
+            "any": 125,
+            "gain_vs_A": 47,
+            "loss_vs_A": 32
+          },
+          "R": {
+            "all": 44,
+            "any": 124,
+            "gain_vs_A": 5,
+            "loss_vs_A": 3
+          },
+          "oracle": {
+            "all": 70,
+            "any": 170
+          }
+        },
+        "20": {
+          "A": {
+            "all": 52,
+            "any": 147,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 89,
+            "any": 197,
+            "gain_vs_A": 50,
+            "loss_vs_A": 13
+          },
+          "G": {
+            "all": 84,
+            "any": 191,
+            "gain_vs_A": 36,
+            "loss_vs_A": 4
+          },
+          "H": {
+            "all": 84,
+            "any": 170,
+            "gain_vs_A": 66,
+            "loss_vs_A": 34
+          },
+          "R": {
+            "all": 60,
+            "any": 160,
+            "gain_vs_A": 12,
+            "loss_vs_A": 4
+          },
+          "oracle": {
+            "all": 102,
+            "any": 231
+          }
+        },
+        "50": {
+          "A": {
+            "all": 72,
+            "any": 183,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 131,
+            "any": 271,
+            "gain_vs_A": 70,
+            "loss_vs_A": 11
+          },
+          "G": {
+            "all": 124,
+            "any": 265,
+            "gain_vs_A": 56,
+            "loss_vs_A": 4
+          },
+          "H": {
+            "all": 151,
+            "any": 262,
+            "gain_vs_A": 117,
+            "loss_vs_A": 38
+          },
+          "R": {
+            "all": 101,
+            "any": 226,
+            "gain_vs_A": 30,
+            "loss_vs_A": 1
+          },
+          "oracle": {
+            "all": 142,
+            "any": 296
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 372,
+        "6": 218,
+        "7": 152,
+        "8": 150,
+        "9": 57,
+        "10": 33
+      },
+      "n": 982,
+      "ref_count": 1683
+    },
+    "studentaid": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 26,
+            "any": 34,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 20,
+            "any": 36,
+            "gain_vs_A": 6,
+            "loss_vs_A": 12
+          },
+          "G": {
+            "all": 20,
+            "any": 36,
+            "gain_vs_A": 6,
+            "loss_vs_A": 12
+          },
+          "H": {
+            "all": 9,
+            "any": 14,
+            "gain_vs_A": 7,
+            "loss_vs_A": 24
+          },
+          "R": {
+            "all": 21,
+            "any": 30,
+            "gain_vs_A": 2,
+            "loss_vs_A": 7
+          },
+          "oracle": {
+            "all": 32,
+            "any": 50
+          }
+        },
+        "5": {
+          "A": {
+            "all": 68,
+            "any": 96,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 63,
+            "any": 106,
+            "gain_vs_A": 17,
+            "loss_vs_A": 22
+          },
+          "G": {
+            "all": 70,
+            "any": 110,
+            "gain_vs_A": 9,
+            "loss_vs_A": 7
+          },
+          "H": {
+            "all": 33,
+            "any": 52,
+            "gain_vs_A": 21,
+            "loss_vs_A": 56
+          },
+          "R": {
+            "all": 69,
+            "any": 104,
+            "gain_vs_A": 6,
+            "loss_vs_A": 5
+          },
+          "oracle": {
+            "all": 85,
+            "any": 129
+          }
+        },
+        "10": {
+          "A": {
+            "all": 90,
+            "any": 130,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 94,
+            "any": 152,
+            "gain_vs_A": 21,
+            "loss_vs_A": 17
+          },
+          "G": {
+            "all": 98,
+            "any": 152,
+            "gain_vs_A": 13,
+            "loss_vs_A": 5
+          },
+          "H": {
+            "all": 72,
+            "any": 114,
+            "gain_vs_A": 40,
+            "loss_vs_A": 58
+          },
+          "R": {
+            "all": 87,
+            "any": 134,
+            "gain_vs_A": 3,
+            "loss_vs_A": 6
+          },
+          "oracle": {
+            "all": 111,
+            "any": 171
+          }
+        },
+        "20": {
+          "A": {
+            "all": 109,
+            "any": 162,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 128,
+            "any": 197,
+            "gain_vs_A": 34,
+            "loss_vs_A": 15
+          },
+          "G": {
+            "all": 120,
+            "any": 183,
+            "gain_vs_A": 19,
+            "loss_vs_A": 8
+          },
+          "H": {
+            "all": 99,
+            "any": 164,
+            "gain_vs_A": 56,
+            "loss_vs_A": 66
+          },
+          "R": {
+            "all": 110,
+            "any": 170,
+            "gain_vs_A": 5,
+            "loss_vs_A": 4
+          },
+          "oracle": {
+            "all": 143,
+            "any": 221
+          }
+        },
+        "50": {
+          "A": {
+            "all": 134,
+            "any": 206,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 184,
+            "any": 260,
+            "gain_vs_A": 63,
+            "loss_vs_A": 13
+          },
+          "G": {
+            "all": 172,
+            "any": 252,
+            "gain_vs_A": 45,
+            "loss_vs_A": 7
+          },
+          "H": {
+            "all": 175,
+            "any": 254,
+            "gain_vs_A": 110,
+            "loss_vs_A": 69
+          },
+          "R": {
+            "all": 162,
+            "any": 235,
+            "gain_vs_A": 33,
+            "loss_vs_A": 5
+          },
+          "oracle": {
+            "all": 197,
+            "any": 278
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 185,
+        "6": 197,
+        "7": 177,
+        "8": 110,
+        "9": 52,
+        "10": 12
+      },
+      "n": 733,
+      "ref_count": 1023
+    },
+    "va": {
+      "at": {
+        "1": {
+          "A": {
+            "all": 14,
+            "any": 28,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 9,
+            "any": 26,
+            "gain_vs_A": 4,
+            "loss_vs_A": 9
+          },
+          "G": {
+            "all": 9,
+            "any": 26,
+            "gain_vs_A": 4,
+            "loss_vs_A": 9
+          },
+          "H": {
+            "all": 7,
+            "any": 20,
+            "gain_vs_A": 6,
+            "loss_vs_A": 13
+          },
+          "R": {
+            "all": 13,
+            "any": 30,
+            "gain_vs_A": 0,
+            "loss_vs_A": 1
+          },
+          "oracle": {
+            "all": 18,
+            "any": 41
+          }
+        },
+        "5": {
+          "A": {
+            "all": 36,
+            "any": 82,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 57,
+            "any": 102,
+            "gain_vs_A": 30,
+            "loss_vs_A": 9
+          },
+          "G": {
+            "all": 48,
+            "any": 100,
+            "gain_vs_A": 18,
+            "loss_vs_A": 6
+          },
+          "H": {
+            "all": 54,
+            "any": 88,
+            "gain_vs_A": 48,
+            "loss_vs_A": 30
+          },
+          "R": {
+            "all": 37,
+            "any": 93,
+            "gain_vs_A": 4,
+            "loss_vs_A": 3
+          },
+          "oracle": {
+            "all": 66,
+            "any": 128
+          }
+        },
+        "10": {
+          "A": {
+            "all": 45,
+            "any": 110,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 84,
+            "any": 150,
+            "gain_vs_A": 47,
+            "loss_vs_A": 8
+          },
+          "G": {
+            "all": 71,
+            "any": 140,
+            "gain_vs_A": 31,
+            "loss_vs_A": 5
+          },
+          "H": {
+            "all": 95,
+            "any": 145,
+            "gain_vs_A": 81,
+            "loss_vs_A": 31
+          },
+          "R": {
+            "all": 48,
+            "any": 118,
+            "gain_vs_A": 8,
+            "loss_vs_A": 5
+          },
+          "oracle": {
+            "all": 92,
+            "any": 174
+          }
+        },
+        "20": {
+          "A": {
+            "all": 57,
+            "any": 135,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 124,
+            "any": 215,
+            "gain_vs_A": 79,
+            "loss_vs_A": 12
+          },
+          "G": {
+            "all": 103,
+            "any": 195,
+            "gain_vs_A": 53,
+            "loss_vs_A": 7
+          },
+          "H": {
+            "all": 149,
+            "any": 221,
+            "gain_vs_A": 127,
+            "loss_vs_A": 35
+          },
+          "R": {
+            "all": 79,
+            "any": 162,
+            "gain_vs_A": 25,
+            "loss_vs_A": 3
+          },
+          "oracle": {
+            "all": 136,
+            "any": 237
+          }
+        },
+        "50": {
+          "A": {
+            "all": 109,
+            "any": 199,
+            "gain_vs_A": 0,
+            "loss_vs_A": 0
+          },
+          "B": {
+            "all": 194,
+            "any": 309,
+            "gain_vs_A": 97,
+            "loss_vs_A": 12
+          },
+          "G": {
+            "all": 169,
+            "any": 279,
+            "gain_vs_A": 73,
+            "loss_vs_A": 13
+          },
+          "H": {
+            "all": 256,
+            "any": 341,
+            "gain_vs_A": 204,
+            "loss_vs_A": 57
+          },
+          "R": {
+            "all": 148,
+            "any": 256,
+            "gain_vs_A": 41,
+            "loss_vs_A": 2
+          },
+          "oracle": {
+            "all": 206,
+            "any": 329
+          }
+        }
+      },
+      "depth_hist": {
+        "5": 454,
+        "6": 249,
+        "7": 163,
+        "8": 129,
+        "9": 73,
+        "10": 16
+      },
+      "n": 1084,
+      "ref_count": 1746
+    }
+  },
+  "exclusive_exclusions": {
+    "first_agent": 661,
+    "not_after_user": 272
+  },
+  "primary_bootstrap": {
+    "ci95_pp": [
+      1.515947,
+      2.902023
+    ],
+    "clusters": 661,
+    "draws": 10000,
+    "effect_pp": 2.20393,
+    "seed": 20261216
+  },
+  "protocol_sha256": "f87f6584f3b18f53c1bd7fc33293a6a8b4f3f2ca0e89ab7dcc21d399dd4e9a08",
+  "reference_histogram": {
+    "1": 2163,
+    "2": 723,
+    "3": 880
+  }
+}

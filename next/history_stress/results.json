@@ -1,0 +1,1735 @@
+{
+  "protocol_lf": "b272bd75b113ff1f0eb7932a608b243350f57394555b1411d24e0f08ce3de757",
+  "counters": {
+    "prefixes": 4496,
+    "assistant_turns": 4699,
+    "empty_O": 272,
+    "empty_X": 272
+  },
+  "by_budget": {
+    "ten": {
+      "all": {
+        "n": 3766,
+        "dialogs": 661,
+        "hits": {
+          "blank.O": 1372,
+          "blank.X": 1553,
+          "self.O": 1384,
+          "self.X": 1661,
+          "recorded.O": 1852,
+          "recorded.X": 2069
+        },
+        "words": {
+          "blank.O": 490025,
+          "blank.X": 464886,
+          "self.O": 484073,
+          "self.X": 473648,
+          "recorded.O": 478994,
+          "recorded.X": 473195
+        },
+        "segments": {
+          "blank.O": 37660,
+          "blank.X": 37660,
+          "self.O": 37660,
+          "self.X": 37660,
+          "recorded.O": 37660,
+          "recorded.X": 37660
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 310,
+            "loss": 129,
+            "net": 181,
+            "pp": 4.80616,
+            "ci_dialogue": [
+              3.779148,
+              5.865184
+            ]
+          },
+          "self.X-self.O": {
+            "win": 426,
+            "loss": 149,
+            "net": 277,
+            "pp": 7.355284,
+            "ci_dialogue": [
+              5.959371,
+              8.754663
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 355,
+            "loss": 138,
+            "net": 217,
+            "pp": 5.762082,
+            "ci_dialogue": [
+              4.596465,
+              6.93125
+            ]
+          },
+          "self.O-blank.O": {
+            "win": 234,
+            "loss": 222,
+            "net": 12,
+            "pp": 0.31864,
+            "ci_dialogue": [
+              -0.923251,
+              1.572086
+            ]
+          },
+          "self.X-blank.X": {
+            "win": 309,
+            "loss": 201,
+            "net": 108,
+            "pp": 2.867764,
+            "ci_dialogue": [
+              1.563342,
+              4.201033
+            ]
+          },
+          "blank.O-recorded.O": {
+            "win": 134,
+            "loss": 614,
+            "net": -480,
+            "pp": -12.745619,
+            "ci_dialogue": [
+              -14.327102,
+              -11.236835
+            ]
+          },
+          "blank.X-recorded.X": {
+            "win": 141,
+            "loss": 657,
+            "net": -516,
+            "pp": -13.70154,
+            "ci_dialogue": [
+              -15.313451,
+              -12.089932
+            ]
+          },
+          "self.O-recorded.O": {
+            "win": 144,
+            "loss": 612,
+            "net": -468,
+            "pp": -12.426978,
+            "ci_dialogue": [
+              -13.982517,
+              -10.839214
+            ]
+          },
+          "self.X-recorded.X": {
+            "win": 159,
+            "loss": 567,
+            "net": -408,
+            "pp": -10.833776,
+            "ci_dialogue": [
+              -12.489952,
+              -9.204244
+            ]
+          }
+        }
+      },
+      "same_doc": {
+        "n": 2868,
+        "dialogs": 661,
+        "hits": {
+          "blank.O": 1077,
+          "blank.X": 1176,
+          "self.O": 1106,
+          "self.X": 1293,
+          "recorded.O": 1566,
+          "recorded.X": 1700
+        },
+        "words": {
+          "blank.O": 368058,
+          "blank.X": 348928,
+          "self.O": 364591,
+          "self.X": 354709,
+          "recorded.O": 358398,
+          "recorded.X": 353488
+        },
+        "segments": {
+          "blank.O": 28680,
+          "blank.X": 28680,
+          "self.O": 28680,
+          "self.X": 28680,
+          "recorded.O": 28680,
+          "recorded.X": 28680
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 203,
+            "loss": 104,
+            "net": 99,
+            "pp": 3.451883,
+            "ci_dialogue": [
+              2.291647,
+              4.645537
+            ]
+          },
+          "self.X-self.O": {
+            "win": 313,
+            "loss": 126,
+            "net": 187,
+            "pp": 6.520223,
+            "ci_dialogue": [
+              4.892633,
+              8.130654
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 248,
+            "loss": 114,
+            "net": 134,
+            "pp": 4.672245,
+            "ci_dialogue": [
+              3.390989,
+              5.969688
+            ]
+          },
+          "self.O-blank.O": {
+            "win": 210,
+            "loss": 181,
+            "net": 29,
+            "pp": 1.011158,
+            "ci_dialogue": [
+              -0.486124,
+              2.596065
+            ]
+          },
+          "self.X-blank.X": {
+            "win": 274,
+            "loss": 157,
+            "net": 117,
+            "pp": 4.079498,
+            "ci_dialogue": [
+              2.469522,
+              5.699323
+            ]
+          },
+          "blank.O-recorded.O": {
+            "win": 96,
+            "loss": 585,
+            "net": -489,
+            "pp": -17.050209,
+            "ci_dialogue": [
+              -19.032489,
+              -15.114624
+            ]
+          },
+          "blank.X-recorded.X": {
+            "win": 89,
+            "loss": 613,
+            "net": -524,
+            "pp": -18.270572,
+            "ci_dialogue": [
+              -20.256233,
+              -16.324383
+            ]
+          },
+          "self.O-recorded.O": {
+            "win": 117,
+            "loss": 577,
+            "net": -460,
+            "pp": -16.039052,
+            "ci_dialogue": [
+              -18.023083,
+              -14.037496
+            ]
+          },
+          "self.X-recorded.X": {
+            "win": 129,
+            "loss": 536,
+            "net": -407,
+            "pp": -14.191074,
+            "ci_dialogue": [
+              -16.282339,
+              -12.162139
+            ]
+          }
+        }
+      },
+      "switched": {
+        "n": 898,
+        "dialogs": 550,
+        "hits": {
+          "blank.O": 295,
+          "blank.X": 377,
+          "self.O": 278,
+          "self.X": 368,
+          "recorded.O": 286,
+          "recorded.X": 369
+        },
+        "words": {
+          "blank.O": 121967,
+          "blank.X": 115958,
+          "self.O": 119482,
+          "self.X": 118939,
+          "recorded.O": 120596,
+          "recorded.X": 119707
+        },
+        "segments": {
+          "blank.O": 8980,
+          "blank.X": 8980,
+          "self.O": 8980,
+          "self.X": 8980,
+          "recorded.O": 8980,
+          "recorded.X": 8980
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 107,
+            "loss": 25,
+            "net": 82,
+            "pp": 9.131403,
+            "ci_dialogue": [
+              6.813058,
+              11.682283
+            ]
+          },
+          "self.X-self.O": {
+            "win": 113,
+            "loss": 23,
+            "net": 90,
+            "pp": 10.022272,
+            "ci_dialogue": [
+              7.642591,
+              12.405609
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 107,
+            "loss": 24,
+            "net": 83,
+            "pp": 9.242762,
+            "ci_dialogue": [
+              6.994536,
+              11.500619
+            ]
+          },
+          "self.O-blank.O": {
+            "win": 24,
+            "loss": 41,
+            "net": -17,
+            "pp": -1.893096,
+            "ci_dialogue": [
+              -3.63041,
+              -0.110251
+            ]
+          },
+          "self.X-blank.X": {
+            "win": 35,
+            "loss": 44,
+            "net": -9,
+            "pp": -1.002227,
+            "ci_dialogue": [
+              -2.91896,
+              0.877217
+            ]
+          },
+          "blank.O-recorded.O": {
+            "win": 38,
+            "loss": 29,
+            "net": 9,
+            "pp": 1.002227,
+            "ci_dialogue": [
+              -0.704329,
+              2.705631
+            ]
+          },
+          "blank.X-recorded.X": {
+            "win": 52,
+            "loss": 44,
+            "net": 8,
+            "pp": 0.890869,
+            "ci_dialogue": [
+              -1.229119,
+              3.102683
+            ]
+          },
+          "self.O-recorded.O": {
+            "win": 27,
+            "loss": 35,
+            "net": -8,
+            "pp": -0.890869,
+            "ci_dialogue": [
+              -2.561319,
+              0.781272
+            ]
+          },
+          "self.X-recorded.X": {
+            "win": 30,
+            "loss": 31,
+            "net": -1,
+            "pp": -0.111359,
+            "ci_dialogue": [
+              -1.818182,
+              1.631702
+            ]
+          }
+        }
+      },
+      "dmv": {
+        "n": 967,
+        "dialogs": 165,
+        "hits": {
+          "blank.O": 399,
+          "blank.X": 458,
+          "self.O": 395,
+          "self.X": 483,
+          "recorded.O": 492,
+          "recorded.X": 554
+        },
+        "words": {
+          "blank.O": 130918,
+          "blank.X": 122933,
+          "self.O": 128255,
+          "self.X": 123583,
+          "recorded.O": 127777,
+          "recorded.X": 123769
+        },
+        "segments": {
+          "blank.O": 9670,
+          "blank.X": 9670,
+          "self.O": 9670,
+          "self.X": 9670,
+          "recorded.O": 9670,
+          "recorded.X": 9670
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 98,
+            "loss": 39,
+            "net": 59,
+            "pp": 6.101344
+          },
+          "self.X-self.O": {
+            "win": 125,
+            "loss": 37,
+            "net": 88,
+            "pp": 9.10031
+          },
+          "recorded.X-recorded.O": {
+            "win": 99,
+            "loss": 37,
+            "net": 62,
+            "pp": 6.411582
+          },
+          "self.O-blank.O": {
+            "win": 51,
+            "loss": 55,
+            "net": -4,
+            "pp": -0.41365
+          },
+          "self.X-blank.X": {
+            "win": 71,
+            "loss": 46,
+            "net": 25,
+            "pp": 2.585315
+          },
+          "blank.O-recorded.O": {
+            "win": 37,
+            "loss": 130,
+            "net": -93,
+            "pp": -9.617373
+          },
+          "blank.X-recorded.X": {
+            "win": 42,
+            "loss": 138,
+            "net": -96,
+            "pp": -9.927611
+          },
+          "self.O-recorded.O": {
+            "win": 35,
+            "loss": 132,
+            "net": -97,
+            "pp": -10.031024
+          },
+          "self.X-recorded.X": {
+            "win": 48,
+            "loss": 119,
+            "net": -71,
+            "pp": -7.342296
+          }
+        }
+      },
+      "ssa": {
+        "n": 982,
+        "dialogs": 180,
+        "hits": {
+          "blank.O": 242,
+          "blank.X": 276,
+          "self.O": 234,
+          "self.X": 299,
+          "recorded.O": 360,
+          "recorded.X": 431
+        },
+        "words": {
+          "blank.O": 122538,
+          "blank.X": 117467,
+          "self.O": 122204,
+          "self.X": 120501,
+          "recorded.O": 118303,
+          "recorded.X": 118355
+        },
+        "segments": {
+          "blank.O": 9820,
+          "blank.X": 9820,
+          "self.O": 9820,
+          "self.X": 9820,
+          "recorded.O": 9820,
+          "recorded.X": 9820
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 69,
+            "loss": 35,
+            "net": 34,
+            "pp": 3.462322
+          },
+          "self.X-self.O": {
+            "win": 100,
+            "loss": 35,
+            "net": 65,
+            "pp": 6.619145
+          },
+          "recorded.X-recorded.O": {
+            "win": 113,
+            "loss": 42,
+            "net": 71,
+            "pp": 7.230143
+          },
+          "self.O-blank.O": {
+            "win": 48,
+            "loss": 56,
+            "net": -8,
+            "pp": -0.814664
+          },
+          "self.X-blank.X": {
+            "win": 86,
+            "loss": 63,
+            "net": 23,
+            "pp": 2.342159
+          },
+          "blank.O-recorded.O": {
+            "win": 39,
+            "loss": 157,
+            "net": -118,
+            "pp": -12.016293
+          },
+          "blank.X-recorded.X": {
+            "win": 30,
+            "loss": 185,
+            "net": -155,
+            "pp": -15.784114
+          },
+          "self.O-recorded.O": {
+            "win": 38,
+            "loss": 164,
+            "net": -126,
+            "pp": -12.830957
+          },
+          "self.X-recorded.X": {
+            "win": 38,
+            "loss": 170,
+            "net": -132,
+            "pp": -13.441955
+          }
+        }
+      },
+      "studentaid": {
+        "n": 733,
+        "dialogs": 131,
+        "hits": {
+          "blank.O": 322,
+          "blank.X": 368,
+          "self.O": 339,
+          "self.X": 391,
+          "recorded.O": 436,
+          "recorded.X": 476
+        },
+        "words": {
+          "blank.O": 99791,
+          "blank.X": 94778,
+          "self.O": 97641,
+          "self.X": 96555,
+          "recorded.O": 96411,
+          "recorded.X": 95756
+        },
+        "segments": {
+          "blank.O": 7330,
+          "blank.X": 7330,
+          "self.O": 7330,
+          "self.X": 7330,
+          "recorded.O": 7330,
+          "recorded.X": 7330
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 66,
+            "loss": 20,
+            "net": 46,
+            "pp": 6.27558
+          },
+          "self.X-self.O": {
+            "win": 87,
+            "loss": 35,
+            "net": 52,
+            "pp": 7.094134
+          },
+          "recorded.X-recorded.O": {
+            "win": 67,
+            "loss": 27,
+            "net": 40,
+            "pp": 5.457026
+          },
+          "self.O-blank.O": {
+            "win": 70,
+            "loss": 53,
+            "net": 17,
+            "pp": 2.319236
+          },
+          "self.X-blank.X": {
+            "win": 68,
+            "loss": 45,
+            "net": 23,
+            "pp": 3.13779
+          },
+          "blank.O-recorded.O": {
+            "win": 26,
+            "loss": 140,
+            "net": -114,
+            "pp": -15.552524
+          },
+          "blank.X-recorded.X": {
+            "win": 29,
+            "loss": 137,
+            "net": -108,
+            "pp": -14.73397
+          },
+          "self.O-recorded.O": {
+            "win": 34,
+            "loss": 131,
+            "net": -97,
+            "pp": -13.233288
+          },
+          "self.X-recorded.X": {
+            "win": 39,
+            "loss": 124,
+            "net": -85,
+            "pp": -11.59618
+          }
+        }
+      },
+      "va": {
+        "n": 1084,
+        "dialogs": 185,
+        "hits": {
+          "blank.O": 409,
+          "blank.X": 451,
+          "self.O": 416,
+          "self.X": 488,
+          "recorded.O": 564,
+          "recorded.X": 608
+        },
+        "words": {
+          "blank.O": 136778,
+          "blank.X": 129708,
+          "self.O": 135973,
+          "self.X": 133009,
+          "recorded.O": 136503,
+          "recorded.X": 135315
+        },
+        "segments": {
+          "blank.O": 10840,
+          "blank.X": 10840,
+          "self.O": 10840,
+          "self.X": 10840,
+          "recorded.O": 10840,
+          "recorded.X": 10840
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 77,
+            "loss": 35,
+            "net": 42,
+            "pp": 3.874539
+          },
+          "self.X-self.O": {
+            "win": 114,
+            "loss": 42,
+            "net": 72,
+            "pp": 6.642066
+          },
+          "recorded.X-recorded.O": {
+            "win": 76,
+            "loss": 32,
+            "net": 44,
+            "pp": 4.059041
+          },
+          "self.O-blank.O": {
+            "win": 65,
+            "loss": 58,
+            "net": 7,
+            "pp": 0.645756
+          },
+          "self.X-blank.X": {
+            "win": 84,
+            "loss": 47,
+            "net": 37,
+            "pp": 3.413284
+          },
+          "blank.O-recorded.O": {
+            "win": 32,
+            "loss": 187,
+            "net": -155,
+            "pp": -14.298893
+          },
+          "blank.X-recorded.X": {
+            "win": 40,
+            "loss": 197,
+            "net": -157,
+            "pp": -14.483395
+          },
+          "self.O-recorded.O": {
+            "win": 37,
+            "loss": 185,
+            "net": -148,
+            "pp": -13.653137
+          },
+          "self.X-recorded.X": {
+            "win": 34,
+            "loss": 154,
+            "net": -120,
+            "pp": -11.070111
+          }
+        }
+      }
+    },
+    "shared_blank_F": {
+      "all": {
+        "n": 3766,
+        "dialogs": 661,
+        "hits": {
+          "blank.O": 1339,
+          "blank.X": 1496,
+          "self.O": 1332,
+          "self.X": 1590,
+          "recorded.O": 1805,
+          "recorded.X": 1987
+        },
+        "words": {
+          "blank.O": 418144,
+          "blank.X": 403314,
+          "self.O": 412055,
+          "self.X": 406651,
+          "recorded.O": 411497,
+          "recorded.X": 406799
+        },
+        "segments": {
+          "blank.O": 37342,
+          "blank.X": 37322,
+          "self.O": 37065,
+          "self.X": 37102,
+          "recorded.O": 37210,
+          "recorded.X": 37179
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 293,
+            "loss": 136,
+            "net": 157,
+            "pp": 4.168879,
+            "ci_dialogue": [
+              3.136724,
+              5.235353
+            ]
+          },
+          "self.X-self.O": {
+            "win": 426,
+            "loss": 168,
+            "net": 258,
+            "pp": 6.85077,
+            "ci_dialogue": [
+              5.393787,
+              8.27828
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 342,
+            "loss": 160,
+            "net": 182,
+            "pp": 4.832714,
+            "ci_dialogue": [
+              3.711587,
+              5.986322
+            ]
+          },
+          "self.O-blank.O": {
+            "win": 223,
+            "loss": 230,
+            "net": -7,
+            "pp": -0.185874,
+            "ci_dialogue": [
+              -1.414736,
+              1.105292
+            ]
+          },
+          "self.X-blank.X": {
+            "win": 299,
+            "loss": 205,
+            "net": 94,
+            "pp": 2.496017,
+            "ci_dialogue": [
+              1.196164,
+              3.840069
+            ]
+          },
+          "blank.O-recorded.O": {
+            "win": 138,
+            "loss": 604,
+            "net": -466,
+            "pp": -12.373871,
+            "ci_dialogue": [
+              -13.91838,
+              -10.876357
+            ]
+          },
+          "blank.X-recorded.X": {
+            "win": 153,
+            "loss": 644,
+            "net": -491,
+            "pp": -13.037706,
+            "ci_dialogue": [
+              -14.645933,
+              -11.447976
+            ]
+          },
+          "self.O-recorded.O": {
+            "win": 139,
+            "loss": 612,
+            "net": -473,
+            "pp": -12.559745,
+            "ci_dialogue": [
+              -14.13192,
+              -10.98593
+            ]
+          },
+          "self.X-recorded.X": {
+            "win": 162,
+            "loss": 559,
+            "net": -397,
+            "pp": -10.541689,
+            "ci_dialogue": [
+              -12.174851,
+              -8.918693
+            ]
+          }
+        }
+      },
+      "same_doc": {
+        "n": 2868,
+        "dialogs": 661,
+        "hits": {
+          "blank.O": 1049,
+          "blank.X": 1132,
+          "self.O": 1058,
+          "self.X": 1233,
+          "recorded.O": 1519,
+          "recorded.X": 1631
+        },
+        "words": {
+          "blank.O": 312689,
+          "blank.X": 301748,
+          "self.O": 308369,
+          "self.X": 303943,
+          "recorded.O": 307126,
+          "recorded.X": 303752
+        },
+        "segments": {
+          "blank.O": 28417,
+          "blank.X": 28391,
+          "self.O": 28158,
+          "self.X": 28201,
+          "recorded.O": 28293,
+          "recorded.X": 28304
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 191,
+            "loss": 108,
+            "net": 83,
+            "pp": 2.894003,
+            "ci_dialogue": [
+              1.74216,
+              4.061095
+            ]
+          },
+          "self.X-self.O": {
+            "win": 315,
+            "loss": 140,
+            "net": 175,
+            "pp": 6.101813,
+            "ci_dialogue": [
+              4.489201,
+              7.732685
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 238,
+            "loss": 126,
+            "net": 112,
+            "pp": 3.90516,
+            "ci_dialogue": [
+              2.631556,
+              5.192108
+            ]
+          },
+          "self.O-blank.O": {
+            "win": 200,
+            "loss": 191,
+            "net": 9,
+            "pp": 0.313808,
+            "ci_dialogue": [
+              -1.1847,
+              1.886216
+            ]
+          },
+          "self.X-blank.X": {
+            "win": 262,
+            "loss": 161,
+            "net": 101,
+            "pp": 3.521618,
+            "ci_dialogue": [
+              1.95529,
+              5.133565
+            ]
+          },
+          "blank.O-recorded.O": {
+            "win": 105,
+            "loss": 575,
+            "net": -470,
+            "pp": -16.387727,
+            "ci_dialogue": [
+              -18.378002,
+              -14.491228
+            ]
+          },
+          "blank.X-recorded.X": {
+            "win": 98,
+            "loss": 597,
+            "net": -499,
+            "pp": -17.398884,
+            "ci_dialogue": [
+              -19.395801,
+              -15.440614
+            ]
+          },
+          "self.O-recorded.O": {
+            "win": 115,
+            "loss": 576,
+            "net": -461,
+            "pp": -16.073919,
+            "ci_dialogue": [
+              -18.112729,
+              -14.080538
+            ]
+          },
+          "self.X-recorded.X": {
+            "win": 129,
+            "loss": 527,
+            "net": -398,
+            "pp": -13.877266,
+            "ci_dialogue": [
+              -15.932068,
+              -11.819356
+            ]
+          }
+        }
+      },
+      "switched": {
+        "n": 898,
+        "dialogs": 550,
+        "hits": {
+          "blank.O": 290,
+          "blank.X": 364,
+          "self.O": 274,
+          "self.X": 357,
+          "recorded.O": 286,
+          "recorded.X": 356
+        },
+        "words": {
+          "blank.O": 105455,
+          "blank.X": 101566,
+          "self.O": 103686,
+          "self.X": 102708,
+          "recorded.O": 104371,
+          "recorded.X": 103047
+        },
+        "segments": {
+          "blank.O": 8925,
+          "blank.X": 8931,
+          "self.O": 8907,
+          "self.X": 8901,
+          "recorded.O": 8917,
+          "recorded.X": 8875
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 102,
+            "loss": 28,
+            "net": 74,
+            "pp": 8.240535,
+            "ci_dialogue": [
+              5.882353,
+              10.698772
+            ]
+          },
+          "self.X-self.O": {
+            "win": 111,
+            "loss": 28,
+            "net": 83,
+            "pp": 9.242762,
+            "ci_dialogue": [
+              6.731655,
+              11.836353
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 104,
+            "loss": 34,
+            "net": 70,
+            "pp": 7.7951,
+            "ci_dialogue": [
+              5.420339,
+              10.192525
+            ]
+          },
+          "self.O-blank.O": {
+            "win": 23,
+            "loss": 39,
+            "net": -16,
+            "pp": -1.781737,
+            "ci_dialogue": [
+              -3.57977,
+              0.0
+            ]
+          },
+          "self.X-blank.X": {
+            "win": 37,
+            "loss": 44,
+            "net": -7,
+            "pp": -0.77951,
+            "ci_dialogue": [
+              -2.831257,
+              1.229119
+            ]
+          },
+          "blank.O-recorded.O": {
+            "win": 33,
+            "loss": 29,
+            "net": 4,
+            "pp": 0.445434,
+            "ci_dialogue": [
+              -1.247269,
+              2.092524
+            ]
+          },
+          "blank.X-recorded.X": {
+            "win": 55,
+            "loss": 47,
+            "net": 8,
+            "pp": 0.890869,
+            "ci_dialogue": [
+              -1.441242,
+              3.232999
+            ]
+          },
+          "self.O-recorded.O": {
+            "win": 24,
+            "loss": 36,
+            "net": -12,
+            "pp": -1.336303,
+            "ci_dialogue": [
+              -3.008563,
+              0.335196
+            ]
+          },
+          "self.X-recorded.X": {
+            "win": 33,
+            "loss": 32,
+            "net": 1,
+            "pp": 0.111359,
+            "ci_dialogue": [
+              -1.600854,
+              1.868132
+            ]
+          }
+        }
+      },
+      "dmv": {
+        "n": 967,
+        "dialogs": 165,
+        "hits": {
+          "blank.O": 384,
+          "blank.X": 437,
+          "self.O": 377,
+          "self.X": 462,
+          "recorded.O": 472,
+          "recorded.X": 531
+        },
+        "words": {
+          "blank.O": 111818,
+          "blank.X": 107639,
+          "self.O": 110241,
+          "self.X": 107510,
+          "recorded.O": 109985,
+          "recorded.X": 107904
+        },
+        "segments": {
+          "blank.O": 9576,
+          "blank.X": 9592,
+          "self.O": 9511,
+          "self.X": 9513,
+          "recorded.O": 9556,
+          "recorded.X": 9557
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 92,
+            "loss": 39,
+            "net": 53,
+            "pp": 5.480869
+          },
+          "self.X-self.O": {
+            "win": 123,
+            "loss": 38,
+            "net": 85,
+            "pp": 8.790072
+          },
+          "recorded.X-recorded.O": {
+            "win": 102,
+            "loss": 43,
+            "net": 59,
+            "pp": 6.101344
+          },
+          "self.O-blank.O": {
+            "win": 50,
+            "loss": 57,
+            "net": -7,
+            "pp": -0.723888
+          },
+          "self.X-blank.X": {
+            "win": 70,
+            "loss": 45,
+            "net": 25,
+            "pp": 2.585315
+          },
+          "blank.O-recorded.O": {
+            "win": 37,
+            "loss": 125,
+            "net": -88,
+            "pp": -9.10031
+          },
+          "blank.X-recorded.X": {
+            "win": 42,
+            "loss": 136,
+            "net": -94,
+            "pp": -9.720786
+          },
+          "self.O-recorded.O": {
+            "win": 32,
+            "loss": 127,
+            "net": -95,
+            "pp": -9.824199
+          },
+          "self.X-recorded.X": {
+            "win": 44,
+            "loss": 113,
+            "net": -69,
+            "pp": -7.135471
+          }
+        }
+      },
+      "ssa": {
+        "n": 982,
+        "dialogs": 180,
+        "hits": {
+          "blank.O": 233,
+          "blank.X": 259,
+          "self.O": 229,
+          "self.X": 279,
+          "recorded.O": 351,
+          "recorded.X": 407
+        },
+        "words": {
+          "blank.O": 104517,
+          "blank.X": 100477,
+          "self.O": 102616,
+          "self.X": 102312,
+          "recorded.O": 101658,
+          "recorded.X": 101316
+        },
+        "segments": {
+          "blank.O": 9725,
+          "blank.X": 9720,
+          "self.O": 9641,
+          "self.X": 9695,
+          "recorded.O": 9685,
+          "recorded.X": 9681
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 64,
+            "loss": 38,
+            "net": 26,
+            "pp": 2.647658
+          },
+          "self.X-self.O": {
+            "win": 92,
+            "loss": 42,
+            "net": 50,
+            "pp": 5.09165
+          },
+          "recorded.X-recorded.O": {
+            "win": 100,
+            "loss": 44,
+            "net": 56,
+            "pp": 5.702648
+          },
+          "self.O-blank.O": {
+            "win": 51,
+            "loss": 55,
+            "net": -4,
+            "pp": -0.407332
+          },
+          "self.X-blank.X": {
+            "win": 82,
+            "loss": 62,
+            "net": 20,
+            "pp": 2.03666
+          },
+          "blank.O-recorded.O": {
+            "win": 40,
+            "loss": 158,
+            "net": -118,
+            "pp": -12.016293
+          },
+          "blank.X-recorded.X": {
+            "win": 30,
+            "loss": 178,
+            "net": -148,
+            "pp": -15.071283
+          },
+          "self.O-recorded.O": {
+            "win": 38,
+            "loss": 160,
+            "net": -122,
+            "pp": -12.423625
+          },
+          "self.X-recorded.X": {
+            "win": 35,
+            "loss": 163,
+            "net": -128,
+            "pp": -13.034623
+          }
+        }
+      },
+      "studentaid": {
+        "n": 733,
+        "dialogs": 131,
+        "hits": {
+          "blank.O": 322,
+          "blank.X": 362,
+          "self.O": 330,
+          "self.X": 377,
+          "recorded.O": 433,
+          "recorded.X": 465
+        },
+        "words": {
+          "blank.O": 83086,
+          "blank.X": 81086,
+          "self.O": 81377,
+          "self.X": 80914,
+          "recorded.O": 81723,
+          "recorded.X": 81289
+        },
+        "segments": {
+          "blank.O": 7263,
+          "blank.X": 7239,
+          "self.O": 7199,
+          "self.X": 7211,
+          "recorded.O": 7232,
+          "recorded.X": 7220
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 60,
+            "loss": 20,
+            "net": 40,
+            "pp": 5.457026
+          },
+          "self.X-self.O": {
+            "win": 90,
+            "loss": 43,
+            "net": 47,
+            "pp": 6.412005
+          },
+          "recorded.X-recorded.O": {
+            "win": 66,
+            "loss": 34,
+            "net": 32,
+            "pp": 4.365621
+          },
+          "self.O-blank.O": {
+            "win": 62,
+            "loss": 54,
+            "net": 8,
+            "pp": 1.091405
+          },
+          "self.X-blank.X": {
+            "win": 62,
+            "loss": 47,
+            "net": 15,
+            "pp": 2.046385
+          },
+          "blank.O-recorded.O": {
+            "win": 25,
+            "loss": 136,
+            "net": -111,
+            "pp": -15.143247
+          },
+          "blank.X-recorded.X": {
+            "win": 32,
+            "loss": 135,
+            "net": -103,
+            "pp": -14.051842
+          },
+          "self.O-recorded.O": {
+            "win": 31,
+            "loss": 134,
+            "net": -103,
+            "pp": -14.051842
+          },
+          "self.X-recorded.X": {
+            "win": 39,
+            "loss": 127,
+            "net": -88,
+            "pp": -12.005457
+          }
+        }
+      },
+      "va": {
+        "n": 1084,
+        "dialogs": 185,
+        "hits": {
+          "blank.O": 400,
+          "blank.X": 438,
+          "self.O": 396,
+          "self.X": 472,
+          "recorded.O": 549,
+          "recorded.X": 584
+        },
+        "words": {
+          "blank.O": 118723,
+          "blank.X": 114112,
+          "self.O": 117821,
+          "self.X": 115915,
+          "recorded.O": 118131,
+          "recorded.X": 116290
+        },
+        "segments": {
+          "blank.O": 10778,
+          "blank.X": 10771,
+          "self.O": 10714,
+          "self.X": 10683,
+          "recorded.O": 10737,
+          "recorded.X": 10721
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 77,
+            "loss": 39,
+            "net": 38,
+            "pp": 3.505535
+          },
+          "self.X-self.O": {
+            "win": 121,
+            "loss": 45,
+            "net": 76,
+            "pp": 7.01107
+          },
+          "recorded.X-recorded.O": {
+            "win": 74,
+            "loss": 39,
+            "net": 35,
+            "pp": 3.228782
+          },
+          "self.O-blank.O": {
+            "win": 60,
+            "loss": 64,
+            "net": -4,
+            "pp": -0.369004
+          },
+          "self.X-blank.X": {
+            "win": 85,
+            "loss": 51,
+            "net": 34,
+            "pp": 3.136531
+          },
+          "blank.O-recorded.O": {
+            "win": 36,
+            "loss": 185,
+            "net": -149,
+            "pp": -13.745387
+          },
+          "blank.X-recorded.X": {
+            "win": 49,
+            "loss": 195,
+            "net": -146,
+            "pp": -13.468635
+          },
+          "self.O-recorded.O": {
+            "win": 38,
+            "loss": 191,
+            "net": -153,
+            "pp": -14.114391
+          },
+          "self.X-recorded.X": {
+            "win": 44,
+            "loss": 156,
+            "net": -112,
+            "pp": -10.332103
+          }
+        }
+      }
+    },
+    "own_F": {
+      "all": {
+        "n": 3766,
+        "dialogs": 661,
+        "hits": {
+          "blank.O": 1339,
+          "blank.X": 1496,
+          "self.O": 1343,
+          "self.X": 1620,
+          "recorded.O": 1817,
+          "recorded.X": 2013
+        },
+        "words": {
+          "blank.O": 418144,
+          "blank.X": 403314,
+          "self.O": 435733,
+          "self.X": 429413,
+          "recorded.O": 433006,
+          "recorded.X": 427973
+        },
+        "segments": {
+          "blank.O": 37342,
+          "blank.X": 37322,
+          "self.O": 37444,
+          "self.X": 37412,
+          "recorded.O": 37476,
+          "recorded.X": 37452
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 293,
+            "loss": 136,
+            "net": 157,
+            "pp": 4.168879,
+            "ci_dialogue": [
+              3.136724,
+              5.235353
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 345,
+            "loss": 149,
+            "net": 196,
+            "pp": 5.204461,
+            "ci_dialogue": [
+              4.07297,
+              6.352179
+            ]
+          }
+        }
+      },
+      "same_doc": {
+        "n": 2868,
+        "dialogs": 661,
+        "hits": {
+          "blank.O": 1049,
+          "blank.X": 1132,
+          "self.O": 1072,
+          "self.X": 1265,
+          "recorded.O": 1537,
+          "recorded.X": 1656
+        },
+        "words": {
+          "blank.O": 312689,
+          "blank.X": 301748,
+          "self.O": 328912,
+          "self.X": 323035,
+          "recorded.O": 324518,
+          "recorded.X": 320885
+        },
+        "segments": {
+          "blank.O": 28417,
+          "blank.X": 28391,
+          "self.O": 28498,
+          "self.X": 28475,
+          "recorded.O": 28533,
+          "recorded.X": 28505
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 191,
+            "loss": 108,
+            "net": 83,
+            "pp": 2.894003,
+            "ci_dialogue": [
+              1.74216,
+              4.061095
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 239,
+            "loss": 120,
+            "net": 119,
+            "pp": 4.149233,
+            "ci_dialogue": [
+              2.904489,
+              5.418637
+            ]
+          }
+        }
+      },
+      "switched": {
+        "n": 898,
+        "dialogs": 550,
+        "hits": {
+          "blank.O": 290,
+          "blank.X": 364,
+          "self.O": 271,
+          "self.X": 355,
+          "recorded.O": 280,
+          "recorded.X": 357
+        },
+        "words": {
+          "blank.O": 105455,
+          "blank.X": 101566,
+          "self.O": 106821,
+          "self.X": 106378,
+          "recorded.O": 108488,
+          "recorded.X": 107088
+        },
+        "segments": {
+          "blank.O": 8925,
+          "blank.X": 8931,
+          "self.O": 8946,
+          "self.X": 8937,
+          "recorded.O": 8943,
+          "recorded.X": 8947
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 102,
+            "loss": 28,
+            "net": 74,
+            "pp": 8.240535,
+            "ci_dialogue": [
+              5.882353,
+              10.698772
+            ]
+          },
+          "recorded.X-recorded.O": {
+            "win": 106,
+            "loss": 29,
+            "net": 77,
+            "pp": 8.57461,
+            "ci_dialogue": [
+              6.228766,
+              10.923594
+            ]
+          }
+        }
+      },
+      "dmv": {
+        "n": 967,
+        "dialogs": 165,
+        "hits": {
+          "blank.O": 384,
+          "blank.X": 437,
+          "self.O": 382,
+          "self.X": 470,
+          "recorded.O": 478,
+          "recorded.X": 535
+        },
+        "words": {
+          "blank.O": 111818,
+          "blank.X": 107639,
+          "self.O": 115471,
+          "self.X": 113487,
+          "recorded.O": 115526,
+          "recorded.X": 113359
+        },
+        "segments": {
+          "blank.O": 9576,
+          "blank.X": 9592,
+          "self.O": 9618,
+          "self.X": 9611,
+          "recorded.O": 9624,
+          "recorded.X": 9625
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 92,
+            "loss": 39,
+            "net": 53,
+            "pp": 5.480869
+          },
+          "recorded.X-recorded.O": {
+            "win": 98,
+            "loss": 41,
+            "net": 57,
+            "pp": 5.894519
+          }
+        }
+      },
+      "ssa": {
+        "n": 982,
+        "dialogs": 180,
+        "hits": {
+          "blank.O": 233,
+          "blank.X": 259,
+          "self.O": 230,
+          "self.X": 286,
+          "recorded.O": 351,
+          "recorded.X": 415
+        },
+        "words": {
+          "blank.O": 104517,
+          "blank.X": 100477,
+          "self.O": 109773,
+          "self.X": 108060,
+          "recorded.O": 106790,
+          "recorded.X": 106419
+        },
+        "segments": {
+          "blank.O": 9725,
+          "blank.X": 9720,
+          "self.O": 9751,
+          "self.X": 9745,
+          "recorded.O": 9773,
+          "recorded.X": 9745
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 64,
+            "loss": 38,
+            "net": 26,
+            "pp": 2.647658
+          },
+          "recorded.X-recorded.O": {
+            "win": 109,
+            "loss": 45,
+            "net": 64,
+            "pp": 6.517312
+          }
+        }
+      },
+      "studentaid": {
+        "n": 733,
+        "dialogs": 131,
+        "hits": {
+          "blank.O": 322,
+          "blank.X": 362,
+          "self.O": 331,
+          "self.X": 387,
+          "recorded.O": 435,
+          "recorded.X": 471
+        },
+        "words": {
+          "blank.O": 83086,
+          "blank.X": 81086,
+          "self.O": 87693,
+          "self.X": 86709,
+          "recorded.O": 86490,
+          "recorded.X": 85636
+        },
+        "segments": {
+          "blank.O": 7263,
+          "blank.X": 7239,
+          "self.O": 7290,
+          "self.X": 7295,
+          "recorded.O": 7291,
+          "recorded.X": 7296
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 60,
+            "loss": 20,
+            "net": 40,
+            "pp": 5.457026
+          },
+          "recorded.X-recorded.O": {
+            "win": 64,
+            "loss": 28,
+            "net": 36,
+            "pp": 4.911323
+          }
+        }
+      },
+      "va": {
+        "n": 1084,
+        "dialogs": 185,
+        "hits": {
+          "blank.O": 400,
+          "blank.X": 438,
+          "self.O": 400,
+          "self.X": 477,
+          "recorded.O": 553,
+          "recorded.X": 592
+        },
+        "words": {
+          "blank.O": 118723,
+          "blank.X": 114112,
+          "self.O": 122796,
+          "self.X": 121157,
+          "recorded.O": 124200,
+          "recorded.X": 122559
+        },
+        "segments": {
+          "blank.O": 10778,
+          "blank.X": 10771,
+          "self.O": 10785,
+          "self.X": 10761,
+          "recorded.O": 10788,
+          "recorded.X": 10786
+        },
+        "comparisons": {
+          "blank.X-blank.O": {
+            "win": 77,
+            "loss": 39,
+            "net": 38,
+            "pp": 3.505535
+          },
+          "recorded.X-recorded.O": {
+            "win": 74,
+            "loss": 35,
+            "net": 39,
+            "pp": 3.597786
+          }
+        }
+      }
+    }
+  },
+  "own_cap_sum": {
+    "blank.O": 464465,
+    "blank.X": 464465,
+    "self.O": 499115,
+    "self.X": 499145,
+    "recorded.O": 500766,
+    "recorded.X": 500766
+  }
+}

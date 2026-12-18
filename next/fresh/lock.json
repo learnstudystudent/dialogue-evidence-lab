@@ -1,0 +1,36 @@
+{
+  "protocol_and_sources": {
+    "decision/retrieve.py": "0a99ae64077721bf15afca9499e857b239c3c8f2d03534243eeca0e3ea2fa325",
+    "decision/packing.py": "e72df71a042cf0de82406c5bc231a937ac9cb45721731dbc3bff43ac6aeca31a",
+    "decision/evaluate.py": "0932279947bc4c38359dd037209d1039681ece4cd6102dd707095aaf8129331d",
+    "fusion/features.py": "f38d29431d7c940e27755b1f3b8566e3e042fccf49c6022dfe532131e2aa3095",
+    "fusion/fusion_data.py": "fa4e0ee9a85f8b8c77d27f74d524ce9a07b59890b5d3bd0f5ddf813aefa0d63d",
+    "use/trees.py": "34c01214529dd1a288e6e9512ee2c7e383da222ad3bdb209d85f972271c0d71b",
+    "dense/encoder.py": "12d572ce557b472bf9ae85e15782d6a9ad6ab35827bfaee9a4824069c03d3153",
+    "dense/fetch.py": "5b5820f226d04ee4e56510b37267d403516eb20bfe1b694dca3aeb12b64ce536",
+    "quac/run.py": "392bf1ec6f26df493ab7cfd2d4a9cde56d8594f1c0a2b6f3806efe607fbd1a9e",
+    "fusion_transfer/run_transfer.py": "d61aae770a90cccdb692d23b304dccff0af58102f5620a10959fd7f72180c3f4",
+    "cross_corpus/transfer.py": "6e1f49b57d88e76d3385451a86e58e2e700e4d0d93f8796f75e6d220db964384",
+    "fresh/PROTOCOL.md": "28744e6e78b63b1cf3674bbb80da51e35e5a6e4b05dd5dcaa3ba81323e3073e7",
+    "fresh/source.py": "17a42bf573b88ea212433c1dad713330faddf7f6af0513204fbb373c1924aa27",
+    "fresh/lock.py": "e8772fd5f3cbe3059c7dca1b9f49d5360c0375aa801863d3ba9b725cc458856b"
+  },
+  "pretrained_sha256": {
+    "config.json": "5dfb0363cd0243be179c03bcaafd1542d0fbb95e8cbcf575fff3e229342adc2f",
+    "model.safetensors": "45bfa60070649aae2244fbc9d508537779b93b6f353c17b0f95ceccb1c5116c1",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+  },
+  "tree_arrays_sha256": {
+    "lexical_g.npz": "4cc43896116bff21423142319042eb468db2a58b3d90e0a599c9380e0954abf1",
+    "lexical_i.npz": "c200b6f49103985166fa36e239763590d3df9eddec967892553a18e279be616c",
+    "fusion_g.npz": "7de15fef2bc70e92db44f8b9a24e8a2659e4378b12ea16f3dccde6ad77e13b89",
+    "fusion_i.npz": "f8b14681bd063c979b9ba554b5cccb9fac9a1386152cf7145839ce056aa00133"
+  },
+  "official_sha256": {
+    "dev.json": "00d8760bbf42637a8628d52af88f32441b3d4cea32e0fe26d5c9dbe7e1aa4243",
+    "bm25_dev.json": "5b47ce8a2ef03f03d6aeaea24b6c74ed8902a42ccc6fbaea18fedec4aa84e3c2"
+  }
+}

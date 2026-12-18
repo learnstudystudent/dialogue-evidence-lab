@@ -1,0 +1,99 @@
+{
+  "all_families_n2_to_4": {
+    "families": 32411,
+    "marker_classes": 56,
+    "marker_queries": 672
+  },
+  "feverous_pages": {
+    "excluded_singleton_universe": 6124,
+    "max_n": 7,
+    "source_counts": {
+      "REFUTES": 3481,
+      "SUPPORTS": 3908,
+      "claims": 7890,
+      "empty_metadata_lines_excluded": 1,
+      "excluded_nei_claims": 501,
+      "included_claims": 7389,
+      "nonempty_units": 7389,
+      "verified_item_occurrences": 31672,
+      "with_multiple_evidence_documents": 1265
+    },
+    "source_sha256": "1ac8cfd964d4dcedc5de3375850fe3f93d39b89a73a475734bde864da1701f8f",
+    "strata": {
+      "all": {
+        "M_exact": 1245,
+        "P_exact": 1143,
+        "both": 1136,
+        "items_lost": 29,
+        "neither": 13,
+        "union_shrinks": 27,
+        "units": 1265
+      },
+      "n2": {
+        "M_exact": 1136,
+        "P_exact": 1136,
+        "both": 1136,
+        "items_lost": 23,
+        "neither": 0,
+        "union_shrinks": 23,
+        "units": 1136
+      },
+      "n3plus": {
+        "M_exact": 109,
+        "P_exact": 7,
+        "both": 0,
+        "items_lost": 6,
+        "neither": 13,
+        "union_shrinks": 4,
+        "units": 129
+      }
+    },
+    "subsets_exhausted": 5872,
+    "units_exhausted": 1265
+  },
+  "scifact_sentences": {
+    "excluded_singleton_universe": 111,
+    "max_n": 6,
+    "source_counts": {
+      "CONTRADICT": 71,
+      "SUPPORT": 138,
+      "claims": 300,
+      "excluded_no_evidence_claims": 112,
+      "included_claims": 188,
+      "nonempty_units": 209,
+      "with_multiple_evidence_documents": 10
+    },
+    "source_sha256": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+    "strata": {
+      "all": {
+        "M_exact": 59,
+        "P_exact": 85,
+        "both": 57,
+        "items_lost": 0,
+        "neither": 11,
+        "union_shrinks": 0,
+        "units": 98
+      },
+      "n2": {
+        "M_exact": 57,
+        "P_exact": 57,
+        "both": 57,
+        "items_lost": 0,
+        "neither": 0,
+        "union_shrinks": 0,
+        "units": 57
+      },
+      "n3plus": {
+        "M_exact": 2,
+        "P_exact": 28,
+        "both": 0,
+        "items_lost": 0,
+        "neither": 11,
+        "union_shrinks": 0,
+        "units": 41
+      }
+    },
+    "subsets_exhausted": 740,
+    "units_exhausted": 98
+  }
+}

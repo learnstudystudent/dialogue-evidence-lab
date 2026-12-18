@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "independent.py": "143c44c200d6482757f979bfa3a7c6a9e97380742be8fb715a9a5987e3fae0af",
+    "verify.py": "08817f23977f73ca24fda6d76e45eb65e5c18a512e54844ba62037e3d425429c",
+    "span_counts.py": "62877a52ef1bb87fd7830a37586ff2789a911ebfcbe8679b76d30eff4af04c26"
+  },
+  "quac": {
+    "contexts": 22216,
+    "windows": 22234,
+    "legal_spans": 273274617,
+    "distinct_span_slots": 273239064,
+    "duplicated_by_overlap": 35553,
+    "long_context": 18
+  },
+  "coqa": {
+    "contexts": 27851,
+    "windows": 27853,
+    "legal_spans": 173911247,
+    "distinct_span_slots": 173907215,
+    "duplicated_by_overlap": 4032,
+    "long_context": 2
+  }
+}

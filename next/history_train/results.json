@@ -1,0 +1,1164 @@
+{
+  "saved_inputs": {
+    "train": [
+      {
+        "name": "dmv",
+        "split": "train",
+        "fold": 0,
+        "user_rows": 19571,
+        "O": {
+          "n": 5527,
+          "modeled": 3193,
+          "in_pool": 3295,
+          "candidate_items": 623691,
+          "candidate_groups": 1691550,
+          "x_hash": "0e3d984fcd9ca64d1dd810aebfe711f633318cede7b5e71b4a1bd4f3957c7955",
+          "y_hash": "f68b41beb7e7cb92139ffd43319384f1c969f226e11c46af64bc34221ecfae90",
+          "rows": 213965
+        },
+        "X": {
+          "n": 5527,
+          "modeled": 3616,
+          "in_pool": 3737,
+          "candidate_items": 768378,
+          "candidate_groups": 2081589,
+          "x_hash": "9e736af5599cfd3961851271b3dc303057b84df439da2df85a0e40d9fda6d1f0",
+          "y_hash": "0a97229bcdecd1c2540ddda03c94b7f4206487e03bfc9caeed1bb1606fdeff52",
+          "rows": 263050
+        }
+      },
+      {
+        "name": "ssa",
+        "split": "train",
+        "fold": 1,
+        "user_rows": 19571,
+        "O": {
+          "n": 4514,
+          "modeled": 1669,
+          "in_pool": 1752,
+          "candidate_items": 546045,
+          "candidate_groups": 1471809,
+          "x_hash": "c47ad12349d69668bf6aaf02b28bf277495f26eb6b962f8c053eb8c2defe8345",
+          "y_hash": "364be3aefb890131d9ec7fdaa8f6b645cbc78de980c60b67695db8648270a520",
+          "rows": 185542
+        },
+        "X": {
+          "n": 4514,
+          "modeled": 2006,
+          "in_pool": 2096,
+          "candidate_items": 685676,
+          "candidate_groups": 1844898,
+          "x_hash": "b1f89f7ee7e6bacf2e5e1545a92b9b39908efb2a20fcf04e770cfa584d72a2eb",
+          "y_hash": "a7245aaa15313279970e83c758c73c560b528a22533944c820d777e884f2e59a",
+          "rows": 232609
+        }
+      },
+      {
+        "name": "studentaid",
+        "split": "train",
+        "fold": 2,
+        "user_rows": 19571,
+        "O": {
+          "n": 3665,
+          "modeled": 1934,
+          "in_pool": 2068,
+          "candidate_items": 415370,
+          "candidate_groups": 1124427,
+          "x_hash": "10a370355924ccffe7683f08178a6ab27963b57535710a0cabdf72e9f42396f7",
+          "y_hash": "f0253ea33a8a4f663e6ec0af616f582f970a0596c76c56e778c4a49e64d83e71",
+          "rows": 142204
+        },
+        "X": {
+          "n": 3665,
+          "modeled": 2209,
+          "in_pool": 2366,
+          "candidate_items": 513988,
+          "candidate_groups": 1389627,
+          "x_hash": "6a4a04716cb393762635bf6d0c4919ba66a58989226c7cd12c60c2a443f34eab",
+          "y_hash": "efe1c869dd087883caae713b1bd8a91eacd97dbb401106563362da58357a52e4",
+          "rows": 175611
+        }
+      },
+      {
+        "name": "va",
+        "split": "train",
+        "fold": 3,
+        "user_rows": 19571,
+        "O": {
+          "n": 5626,
+          "modeled": 2996,
+          "in_pool": 3096,
+          "candidate_items": 666102,
+          "candidate_groups": 1802826,
+          "x_hash": "2601498758b5be91576366967bf205a5663bac739db8062c60f72b2d8d6687c6",
+          "y_hash": "d730a2ce438a2480781e7710e4a29590184d0107ed360228b0d620be1c16dc3b",
+          "rows": 227323
+        },
+        "X": {
+          "n": 5626,
+          "modeled": 3315,
+          "in_pool": 3428,
+          "candidate_items": 833652,
+          "candidate_groups": 2252139,
+          "x_hash": "659295f85c2b087d9dd1f9f0f058efc99b858f0d5099e1bad1878dd7a9e755da",
+          "y_hash": "4a94c25b963b66fc78580f3f0c0922e6c3d3c2d33d8481845f8221353bff5ff1",
+          "rows": 284174
+        }
+      }
+    ],
+    "validation": [
+      {
+        "name": "dmv",
+        "split": "validation",
+        "fold": 0,
+        "user_rows": 3827,
+        "O": {
+          "n": 967,
+          "modeled": 573,
+          "in_pool": 579,
+          "candidate_items": 111971,
+          "candidate_groups": 303348,
+          "x_hash": "24b8999c25cf20e32af246131c5c9a1c3c84cc70e4b3453bae262c6482debf03",
+          "meta_hash": "435a7033a2477feadd2631a027851fd0695e85b4e95e534a07d1f7bfc2c0e3c4",
+          "grid_hash": "f09b9fc121eb032632d7d370d62e969e19c8a2a1924ae47a974f2e70e4b45900",
+          "rows": 303348
+        },
+        "X": {
+          "n": 967,
+          "modeled": 645,
+          "in_pool": 654,
+          "candidate_items": 138710,
+          "candidate_groups": 375480,
+          "x_hash": "af3e7a97da695617c0a4204e172d60ab771b2ea6e6610b426f61c24e497a7c49",
+          "meta_hash": "71180b93f72d5d2285b01255520c2febd970e6870472ef0ed876b8dbccaf82ed",
+          "grid_hash": "cc39f8256dcd191106a3ecce38728a06b2e63ff49adfaedb8db3c1d6569500f5",
+          "rows": 375480
+        }
+      },
+      {
+        "name": "ssa",
+        "split": "validation",
+        "fold": 1,
+        "user_rows": 3827,
+        "O": {
+          "n": 982,
+          "modeled": 372,
+          "in_pool": 414,
+          "candidate_items": 117219,
+          "candidate_groups": 316296,
+          "x_hash": "23957bb14c812a46ea26f176548a99805bf67e99df8d8d059c17aead3bb38b2c",
+          "meta_hash": "0851fef21f3114a4624d40f4114397f5dd7448e9dab7740b6b843998eb0ed27b",
+          "grid_hash": "9ecaab7dfa82cf867e98bb4e97260e06e655494037a6d354117ec8d719a68a3c",
+          "rows": 316296
+        },
+        "X": {
+          "n": 982,
+          "modeled": 439,
+          "in_pool": 491,
+          "candidate_items": 146690,
+          "candidate_groups": 395040,
+          "x_hash": "2949b081f3ebf82a26c6d647576cc9b47b0c89488e6618d3ef9886e3bd1fbab7",
+          "meta_hash": "d31e61312171f9af19608e537cbe58b8ac324b2562ac8448230b7b0d2ab5a5cb",
+          "grid_hash": "8c4ab0a800c4618aa9c058da1a1855f98261ff0f67d11b669c3348692047eee9",
+          "rows": 395040
+        }
+      },
+      {
+        "name": "studentaid",
+        "split": "validation",
+        "fold": 2,
+        "user_rows": 3827,
+        "O": {
+          "n": 733,
+          "modeled": 401,
+          "in_pool": 413,
+          "candidate_items": 84240,
+          "candidate_groups": 227940,
+          "x_hash": "244d79d6e1d9db5801bb2ab44333666ef118284233c8822ba51907f79adc5162",
+          "meta_hash": "a619fc3e015e7f4e2eb07ef144073c7e8f364309d70e885b548b3095046010ad",
+          "grid_hash": "3f045f14ddf199020d8ce11c22fac90169a674a5c95e7676c946c86639a59316",
+          "rows": 227940
+        },
+        "X": {
+          "n": 733,
+          "modeled": 470,
+          "in_pool": 484,
+          "candidate_items": 103660,
+          "candidate_groups": 280290,
+          "x_hash": "4e80bc71c7e9e551be52538c53cf6d5844a4693ee20e5042a039b9307137448a",
+          "meta_hash": "81903d6cee3bfec42dd8237c6e150d74cbb30d39416fdff50b5145013f3b2e6f",
+          "grid_hash": "6ce5f48c96874cd362472ddfb9942fa9ba1d428a4e89e7152c8226c806e85c71",
+          "rows": 280290
+        }
+      },
+      {
+        "name": "va",
+        "split": "validation",
+        "fold": 3,
+        "user_rows": 3827,
+        "O": {
+          "n": 1084,
+          "modeled": 533,
+          "in_pool": 552,
+          "candidate_items": 128655,
+          "candidate_groups": 348123,
+          "x_hash": "5d45435e0854b7ff7671763370ae8306d092752e44084e838d8797bd617876fb",
+          "meta_hash": "9aad11c5f2846a1981793ff18ff136bbe9e3f4dd6b19bbcf155645e11b35a7a4",
+          "grid_hash": "3843538752f8b9e395413dd8769ed08a98028af5fdf15d2aaf5c829d9d4fcf0e",
+          "rows": 348123
+        },
+        "X": {
+          "n": 1084,
+          "modeled": 591,
+          "in_pool": 613,
+          "candidate_items": 162147,
+          "candidate_groups": 438129,
+          "x_hash": "1c22999172969d327e49b92e4342c9746a6a0f911bc679ed1d54bc61d7449992",
+          "meta_hash": "42cf470552a460d4ac16ebaea46923c6fac053aaed5a3d0b580c33de9da59215",
+          "grid_hash": "b001c59d9bec8faa2cbc76ea82e4270a6396a9e9499babe9965d6f6af4f059b3",
+          "rows": 438129
+        }
+      }
+    ]
+  },
+  "refits": {
+    "O": {
+      "samples": 769034,
+      "positive": 9792,
+      "columns": 79
+    },
+    "X": {
+      "samples": 955444,
+      "positive": 11146,
+      "columns": 113
+    }
+  },
+  "signatures": {
+    "old.O": [
+      "394c98bcd296aed3bc9bf5198ceb00588a7d66400a1842341d5d4995007619b0",
+      "a6283dbd83c8b24fa63129231b00f36ada68b384b207d1874c9dc47224fb6744",
+      "958e21ce75884c1e4768f6d256633becab6812743979e3f739c226c1f92e1f46",
+      "f228ee296194618757c5618edc8d7c12a97af0e44a9ee9c22f8280bfdf7c389b"
+    ],
+    "old.X": [
+      "b1ea5a80636be984a71b99099581e2f8a3c9a72d37695e60d51cf9e528747d6e",
+      "894c8e606b10a9dfc825d43b7a1d7f62ad6aee4e54296c83fff58b6bab1d7cf3",
+      "50fae8755c13ada729e4400d1c824f78292fcc60a20b50e98bf2d600ce46c44e",
+      "62763b91f3b241358b2dbb82536e8ddac00b7e95ddd54023ca78e625d54c6a66"
+    ],
+    "new.O": [
+      "d8afd2bdac4e859ff5835db9f1514fb8045c6b83ff6ee7300237decf78338eec",
+      "032178a2822d3582217654d54361141bf50950026b876cb0e6987ddd36592267",
+      "ffb028fea23ae8bd4d1ed94ef5d38f9c1a06ef14dcd34d33fe33f30e66199f0c",
+      "148ddff4181994e196867df5aad93ed761bc20fdd8375dbdb2ad256ead3ea2d8"
+    ],
+    "new.X": [
+      "837d0dee419e0234e8e14af278f464103727426d853d250bf3d7772c190d8839",
+      "a9bb8293e11af844a72e8e0f77e8fbbe85c1a8189302bf15a58d7706c8c120aa",
+      "226c30ca04519dcd3280a292d8ec2327170df9e5dff1f9f5eaab886af2679f17",
+      "7d2dd97be1742bff5f7c33871a6481c9c050ac10c249c70843fc4d6a224a1f89"
+    ]
+  },
+  "by_budget": {
+    "ten": {
+      "all": {
+        "n": 3766,
+        "dialogs": 661,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 191,
+            "loss": 86,
+            "pp": 2.788104,
+            "net": 105,
+            "ci_dialogue": [
+              1.889752,
+              3.677293
+            ]
+          },
+          "new.O-old.O": {
+            "win": 153,
+            "loss": 99,
+            "pp": 1.433882,
+            "net": 54,
+            "ci_dialogue": [
+              0.611698,
+              2.296419
+            ]
+          },
+          "new.X-new.O": {
+            "win": 346,
+            "loss": 114,
+            "pp": 6.160382,
+            "net": 232,
+            "ci_dialogue": [
+              5.066279,
+              7.245223
+            ]
+          },
+          "old.X-old.O": {
+            "win": 310,
+            "loss": 129,
+            "pp": 4.80616,
+            "net": 181,
+            "ci_dialogue": [
+              3.779148,
+              5.865184
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 1372,
+          "old.X": 1553,
+          "new.O": 1426,
+          "new.X": 1658
+        },
+        "segments": {
+          "old.O": 37660,
+          "old.X": 37660,
+          "new.O": 37660,
+          "new.X": 37660
+        },
+        "words": {
+          "old.O": 490025,
+          "old.X": 464886,
+          "new.O": 491951,
+          "new.X": 483808
+        }
+      },
+      "same_doc": {
+        "n": 2868,
+        "dialogs": 661,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 142,
+            "loss": 64,
+            "pp": 2.719665,
+            "net": 78,
+            "ci_dialogue": [
+              1.752449,
+              3.67262
+            ]
+          },
+          "new.O-old.O": {
+            "win": 121,
+            "loss": 81,
+            "pp": 1.3947,
+            "net": 40,
+            "ci_dialogue": [
+              0.446851,
+              2.372648
+            ]
+          },
+          "new.X-new.O": {
+            "win": 229,
+            "loss": 92,
+            "pp": 4.776848,
+            "net": 137,
+            "ci_dialogue": [
+              3.524075,
+              5.99932
+            ]
+          },
+          "old.X-old.O": {
+            "win": 203,
+            "loss": 104,
+            "pp": 3.451883,
+            "net": 99,
+            "ci_dialogue": [
+              2.291647,
+              4.645537
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 1077,
+          "old.X": 1176,
+          "new.O": 1117,
+          "new.X": 1254
+        },
+        "segments": {
+          "old.O": 28680,
+          "old.X": 28680,
+          "new.O": 28680,
+          "new.X": 28680
+        },
+        "words": {
+          "old.O": 368058,
+          "old.X": 348928,
+          "new.O": 369967,
+          "new.X": 365042
+        }
+      },
+      "switched": {
+        "n": 898,
+        "dialogs": 550,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 49,
+            "loss": 22,
+            "pp": 3.006682,
+            "net": 27,
+            "ci_dialogue": [
+              1.123564,
+              4.90524
+            ]
+          },
+          "new.O-old.O": {
+            "win": 32,
+            "loss": 18,
+            "pp": 1.55902,
+            "net": 14,
+            "ci_dialogue": [
+              0.0,
+              3.103467
+            ]
+          },
+          "new.X-new.O": {
+            "win": 117,
+            "loss": 22,
+            "pp": 10.579065,
+            "net": 95,
+            "ci_dialogue": [
+              8.190994,
+              13.080216
+            ]
+          },
+          "old.X-old.O": {
+            "win": 107,
+            "loss": 25,
+            "pp": 9.131403,
+            "net": 82,
+            "ci_dialogue": [
+              6.813058,
+              11.682283
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 295,
+          "old.X": 377,
+          "new.O": 309,
+          "new.X": 404
+        },
+        "segments": {
+          "old.O": 8980,
+          "old.X": 8980,
+          "new.O": 8980,
+          "new.X": 8980
+        },
+        "words": {
+          "old.O": 121967,
+          "old.X": 115958,
+          "new.O": 121984,
+          "new.X": 118766
+        }
+      },
+      "dmv": {
+        "n": 967,
+        "dialogs": 165,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 48,
+            "loss": 23,
+            "pp": 2.585315,
+            "net": 25,
+            "ci_dialogue": [
+              0.927811,
+              4.270878
+            ]
+          },
+          "new.O-old.O": {
+            "win": 51,
+            "loss": 27,
+            "pp": 2.481903,
+            "net": 24,
+            "ci_dialogue": [
+              0.519197,
+              4.361055
+            ]
+          },
+          "new.X-new.O": {
+            "win": 94,
+            "loss": 34,
+            "pp": 6.204757,
+            "net": 60,
+            "ci_dialogue": [
+              3.950001,
+              8.421215
+            ]
+          },
+          "old.X-old.O": {
+            "win": 98,
+            "loss": 39,
+            "pp": 6.101344,
+            "net": 59,
+            "ci_dialogue": [
+              3.931407,
+              8.273749
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 399,
+          "old.X": 458,
+          "new.O": 423,
+          "new.X": 483
+        },
+        "segments": {
+          "old.O": 9670,
+          "old.X": 9670,
+          "new.O": 9670,
+          "new.X": 9670
+        },
+        "words": {
+          "old.O": 130918,
+          "old.X": 122933,
+          "new.O": 129916,
+          "new.X": 125937
+        }
+      },
+      "ssa": {
+        "n": 982,
+        "dialogs": 180,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 53,
+            "loss": 21,
+            "pp": 3.258656,
+            "net": 32,
+            "ci_dialogue": [
+              1.510536,
+              4.990145
+            ]
+          },
+          "new.O-old.O": {
+            "win": 34,
+            "loss": 26,
+            "pp": 0.814664,
+            "net": 8,
+            "ci_dialogue": [
+              -0.806472,
+              2.40481
+            ]
+          },
+          "new.X-new.O": {
+            "win": 84,
+            "loss": 26,
+            "pp": 5.906314,
+            "net": 58,
+            "ci_dialogue": [
+              3.888335,
+              7.967314
+            ]
+          },
+          "old.X-old.O": {
+            "win": 69,
+            "loss": 35,
+            "pp": 3.462322,
+            "net": 34,
+            "ci_dialogue": [
+              1.536846,
+              5.476673
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 242,
+          "old.X": 276,
+          "new.O": 250,
+          "new.X": 308
+        },
+        "segments": {
+          "old.O": 9820,
+          "old.X": 9820,
+          "new.O": 9820,
+          "new.X": 9820
+        },
+        "words": {
+          "old.O": 122538,
+          "old.X": 117467,
+          "new.O": 121956,
+          "new.X": 121255
+        }
+      },
+      "studentaid": {
+        "n": 733,
+        "dialogs": 131,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 34,
+            "loss": 20,
+            "pp": 1.909959,
+            "net": 14,
+            "ci_dialogue": [
+              -0.272489,
+              4.048676
+            ]
+          },
+          "new.O-old.O": {
+            "win": 23,
+            "loss": 19,
+            "pp": 0.545703,
+            "net": 4,
+            "ci_dialogue": [
+              -1.097394,
+              2.179837
+            ]
+          },
+          "new.X-new.O": {
+            "win": 78,
+            "loss": 22,
+            "pp": 7.639836,
+            "net": 56,
+            "ci_dialogue": [
+              5.0,
+              10.363392
+            ]
+          },
+          "old.X-old.O": {
+            "win": 66,
+            "loss": 20,
+            "pp": 6.27558,
+            "net": 46,
+            "ci_dialogue": [
+              3.929539,
+              8.736592
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 322,
+          "old.X": 368,
+          "new.O": 326,
+          "new.X": 382
+        },
+        "segments": {
+          "old.O": 7330,
+          "old.X": 7330,
+          "new.O": 7330,
+          "new.X": 7330
+        },
+        "words": {
+          "old.O": 99791,
+          "old.X": 94778,
+          "new.O": 101184,
+          "new.X": 98535
+        }
+      },
+      "va": {
+        "n": 1084,
+        "dialogs": 185,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 56,
+            "loss": 22,
+            "pp": 3.136531,
+            "net": 34,
+            "ci_dialogue": [
+              1.488372,
+              4.889299
+            ]
+          },
+          "new.O-old.O": {
+            "win": 45,
+            "loss": 27,
+            "pp": 1.660517,
+            "net": 18,
+            "ci_dialogue": [
+              0.186047,
+              3.139488
+            ]
+          },
+          "new.X-new.O": {
+            "win": 90,
+            "loss": 32,
+            "pp": 5.350554,
+            "net": 58,
+            "ci_dialogue": [
+              3.444985,
+              7.342047
+            ]
+          },
+          "old.X-old.O": {
+            "win": 77,
+            "loss": 35,
+            "pp": 3.874539,
+            "net": 42,
+            "ci_dialogue": [
+              2.09854,
+              5.733141
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 409,
+          "old.X": 451,
+          "new.O": 427,
+          "new.X": 485
+        },
+        "segments": {
+          "old.O": 10840,
+          "old.X": 10840,
+          "new.O": 10840,
+          "new.X": 10840
+        },
+        "words": {
+          "old.O": 136778,
+          "old.X": 129708,
+          "new.O": 138895,
+          "new.X": 138081
+        }
+      }
+    },
+    "shared_blank_F": {
+      "all": {
+        "n": 3766,
+        "dialogs": 661,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 203,
+            "loss": 94,
+            "pp": 2.894318,
+            "net": 109,
+            "ci_dialogue": [
+              1.980446,
+              3.813822
+            ]
+          },
+          "new.O-old.O": {
+            "win": 141,
+            "loss": 105,
+            "pp": 0.955921,
+            "net": 36,
+            "ci_dialogue": [
+              0.105959,
+              1.816806
+            ]
+          },
+          "new.X-new.O": {
+            "win": 345,
+            "loss": 115,
+            "pp": 6.107276,
+            "net": 230,
+            "ci_dialogue": [
+              5.005265,
+              7.215693
+            ]
+          },
+          "old.X-old.O": {
+            "win": 293,
+            "loss": 136,
+            "pp": 4.168879,
+            "net": 157,
+            "ci_dialogue": [
+              3.136724,
+              5.235353
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 1339,
+          "old.X": 1496,
+          "new.O": 1375,
+          "new.X": 1605
+        },
+        "segments": {
+          "old.O": 37342,
+          "old.X": 37322,
+          "new.O": 37240,
+          "new.X": 37176
+        },
+        "words": {
+          "old.O": 418144,
+          "old.X": 403314,
+          "new.O": 419809,
+          "new.X": 412625
+        }
+      },
+      "same_doc": {
+        "n": 2868,
+        "dialogs": 661,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 155,
+            "loss": 70,
+            "pp": 2.963738,
+            "net": 85,
+            "ci_dialogue": [
+              1.953355,
+              3.953416
+            ]
+          },
+          "new.O-old.O": {
+            "win": 113,
+            "loss": 80,
+            "pp": 1.150628,
+            "net": 33,
+            "ci_dialogue": [
+              0.174151,
+              2.120398
+            ]
+          },
+          "new.X-new.O": {
+            "win": 230,
+            "loss": 95,
+            "pp": 4.707113,
+            "net": 135,
+            "ci_dialogue": [
+              3.471242,
+              5.942005
+            ]
+          },
+          "old.X-old.O": {
+            "win": 191,
+            "loss": 108,
+            "pp": 2.894003,
+            "net": 83,
+            "ci_dialogue": [
+              1.74216,
+              4.061095
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 1049,
+          "old.X": 1132,
+          "new.O": 1082,
+          "new.X": 1217
+        },
+        "segments": {
+          "old.O": 28417,
+          "old.X": 28391,
+          "new.O": 28326,
+          "new.X": 28287
+        },
+        "words": {
+          "old.O": 312689,
+          "old.X": 301748,
+          "new.O": 314056,
+          "new.X": 309519
+        }
+      },
+      "switched": {
+        "n": 898,
+        "dialogs": 550,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 48,
+            "loss": 24,
+            "pp": 2.672606,
+            "net": 24,
+            "ci_dialogue": [
+              0.774336,
+              4.618976
+            ]
+          },
+          "new.O-old.O": {
+            "win": 28,
+            "loss": 25,
+            "pp": 0.334076,
+            "net": 3,
+            "ci_dialogue": [
+              -1.211454,
+              1.87029
+            ]
+          },
+          "new.X-new.O": {
+            "win": 115,
+            "loss": 20,
+            "pp": 10.579065,
+            "net": 95,
+            "ci_dialogue": [
+              8.163207,
+              13.05769
+            ]
+          },
+          "old.X-old.O": {
+            "win": 102,
+            "loss": 28,
+            "pp": 8.240535,
+            "net": 74,
+            "ci_dialogue": [
+              5.882353,
+              10.698772
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 290,
+          "old.X": 364,
+          "new.O": 293,
+          "new.X": 388
+        },
+        "segments": {
+          "old.O": 8925,
+          "old.X": 8931,
+          "new.O": 8914,
+          "new.X": 8889
+        },
+        "words": {
+          "old.O": 105455,
+          "old.X": 101566,
+          "new.O": 105753,
+          "new.X": 103106
+        }
+      },
+      "dmv": {
+        "n": 967,
+        "dialogs": 165,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 52,
+            "loss": 22,
+            "pp": 3.102378,
+            "net": 30,
+            "ci_dialogue": [
+              1.362683,
+              4.840371
+            ]
+          },
+          "new.O-old.O": {
+            "win": 54,
+            "loss": 23,
+            "pp": 3.205791,
+            "net": 31,
+            "ci_dialogue": [
+              1.333333,
+              5.083032
+            ]
+          },
+          "new.X-new.O": {
+            "win": 87,
+            "loss": 35,
+            "pp": 5.377456,
+            "net": 52,
+            "ci_dialogue": [
+              3.17623,
+              7.525828
+            ]
+          },
+          "old.X-old.O": {
+            "win": 92,
+            "loss": 39,
+            "pp": 5.480869,
+            "net": 53,
+            "ci_dialogue": [
+              3.451883,
+              7.515717
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 384,
+          "old.X": 437,
+          "new.O": 415,
+          "new.X": 467
+        },
+        "segments": {
+          "old.O": 9576,
+          "old.X": 9592,
+          "new.O": 9572,
+          "new.X": 9568
+        },
+        "words": {
+          "old.O": 111818,
+          "old.X": 107639,
+          "new.O": 111153,
+          "new.X": 109131
+        }
+      },
+      "ssa": {
+        "n": 982,
+        "dialogs": 180,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 59,
+            "loss": 23,
+            "pp": 3.665988,
+            "net": 36,
+            "ci_dialogue": [
+              1.848002,
+              5.452675
+            ]
+          },
+          "new.O-old.O": {
+            "win": 27,
+            "loss": 32,
+            "pp": -0.509165,
+            "net": -5,
+            "ci_dialogue": [
+              -2.211111,
+              1.115619
+            ]
+          },
+          "new.X-new.O": {
+            "win": 92,
+            "loss": 25,
+            "pp": 6.822811,
+            "net": 67,
+            "ci_dialogue": [
+              4.708201,
+              8.971774
+            ]
+          },
+          "old.X-old.O": {
+            "win": 64,
+            "loss": 38,
+            "pp": 2.647658,
+            "net": 26,
+            "ci_dialogue": [
+              0.708502,
+              4.653468
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 233,
+          "old.X": 259,
+          "new.O": 228,
+          "new.X": 295
+        },
+        "segments": {
+          "old.O": 9725,
+          "old.X": 9720,
+          "new.O": 9688,
+          "new.X": 9686
+        },
+        "words": {
+          "old.O": 104517,
+          "old.X": 100477,
+          "new.O": 104945,
+          "new.X": 102933
+        }
+      },
+      "studentaid": {
+        "n": 733,
+        "dialogs": 131,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 34,
+            "loss": 21,
+            "pp": 1.773533,
+            "net": 13,
+            "ci_dialogue": [
+              -0.275482,
+              3.887399
+            ]
+          },
+          "new.O-old.O": {
+            "win": 20,
+            "loss": 17,
+            "pp": 0.409277,
+            "net": 3,
+            "ci_dialogue": [
+              -1.212979,
+              1.960853
+            ]
+          },
+          "new.X-new.O": {
+            "win": 70,
+            "loss": 20,
+            "pp": 6.821282,
+            "net": 50,
+            "ci_dialogue": [
+              4.211957,
+              9.530547
+            ]
+          },
+          "old.X-old.O": {
+            "win": 60,
+            "loss": 20,
+            "pp": 5.457026,
+            "net": 40,
+            "ci_dialogue": [
+              3.181189,
+              7.776262
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 322,
+          "old.X": 362,
+          "new.O": 325,
+          "new.X": 375
+        },
+        "segments": {
+          "old.O": 7263,
+          "old.X": 7239,
+          "new.O": 7236,
+          "new.X": 7200
+        },
+        "words": {
+          "old.O": 83086,
+          "old.X": 81086,
+          "new.O": 83884,
+          "new.X": 82707
+        }
+      },
+      "va": {
+        "n": 1084,
+        "dialogs": 185,
+        "comparisons": {
+          "new.X-old.X": {
+            "win": 58,
+            "loss": 28,
+            "pp": 2.767528,
+            "net": 30,
+            "ci_dialogue": [
+              1.016636,
+              4.562479
+            ]
+          },
+          "new.O-old.O": {
+            "win": 40,
+            "loss": 33,
+            "pp": 0.645756,
+            "net": 7,
+            "ci_dialogue": [
+              -0.908369,
+              2.193784
+            ]
+          },
+          "new.X-new.O": {
+            "win": 96,
+            "loss": 35,
+            "pp": 5.627306,
+            "net": 61,
+            "ci_dialogue": [
+              3.677114,
+              7.656396
+            ]
+          },
+          "old.X-old.O": {
+            "win": 77,
+            "loss": 39,
+            "pp": 3.505535,
+            "net": 38,
+            "ci_dialogue": [
+              1.552511,
+              5.529954
+            ]
+          }
+        },
+        "hits": {
+          "old.O": 400,
+          "old.X": 438,
+          "new.O": 407,
+          "new.X": 468
+        },
+        "segments": {
+          "old.O": 10778,
+          "old.X": 10771,
+          "new.O": 10744,
+          "new.X": 10722
+        },
+        "words": {
+          "old.O": 118723,
+          "old.X": 114112,
+          "new.O": 119827,
+          "new.X": 117854
+        }
+      }
+    }
+  }
+}

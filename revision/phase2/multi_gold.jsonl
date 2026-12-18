@@ -1,0 +1,48 @@
+{"answer": 53, "edits": {"原料": 31, "费用": 2}, "group": 2, "scenario": 3, "id": "M000"}
+{"answer": 40, "edits": {"桌子": 26, "车次": 40, "展板": 14}, "group": 6, "scenario": 5, "id": "M001"}
+{"answer": 75, "edits": {"面料": 21, "工时": 22}, "group": 7, "scenario": 3, "id": "M002"}
+{"answer": 40, "edits": {"设计": 12, "排版": 15}, "group": 0, "scenario": 1, "id": "M003"}
+{"answer": 60, "edits": {"入库": 34, "结余": 60, "库存": 52}, "group": 3, "scenario": 5, "id": "M004"}
+{"answer": 54, "edits": {"原料": 29}, "group": 2, "scenario": 4, "id": "M005"}
+{"answer": 40, "edits": {"录音": 12}, "group": 1, "scenario": 0, "id": "M006"}
+{"answer": 37, "edits": {"录音": 11, "字幕": 27}, "group": 1, "scenario": 3, "id": "M007"}
+{"answer": 49, "edits": {"来宾": 39}, "group": 4, "scenario": 4, "id": "M008"}
+{"answer": 42, "edits": {"设计": 12, "排版": 15, "校对": 30}, "group": 0, "scenario": 2, "id": "M009"}
+{"answer": 40, "edits": {"排版": 19, "交付": 40, "设计": 12}, "group": 0, "scenario": 5, "id": "M010"}
+{"answer": 62, "edits": {"库存": 52, "入库": 30, "出库": 20}, "group": 3, "scenario": 2, "id": "M011"}
+{"answer": 40, "edits": {"混音": 19, "上线": 40, "录音": 12}, "group": 1, "scenario": 5, "id": "M012"}
+{"answer": 52, "edits": {"来宾": 42}, "group": 4, "scenario": 0, "id": "M013"}
+{"answer": 100, "edits": {"场次": 9}, "group": 5, "scenario": 4, "id": "M014"}
+{"answer": 62, "edits": {"库存": 52}, "group": 3, "scenario": 0, "id": "M015"}
+{"answer": 37, "edits": {"设计": 11, "校对": 27}, "group": 0, "scenario": 3, "id": "M016"}
+{"answer": 59, "edits": {"库存": 49}, "group": 3, "scenario": 4, "id": "M017"}
+{"answer": 88, "edits": {"面料": 22, "辅料": 30}, "group": 7, "scenario": 1, "id": "M018"}
+{"answer": 110, "edits": {"场次": 12, "预留": 20, "普通票": 90}, "group": 5, "scenario": 2, "id": "M019"}
+{"answer": 42, "edits": {"展板": 14}, "group": 6, "scenario": 0, "id": "M020"}
+{"answer": 40, "edits": {"设计": 12}, "group": 0, "scenario": 0, "id": "M021"}
+{"answer": 42, "edits": {"展板": 14, "桌子": 22, "箱子": 31}, "group": 6, "scenario": 2, "id": "M022"}
+{"answer": 40, "edits": {"设计": 9}, "group": 0, "scenario": 4, "id": "M023"}
+{"answer": 80, "edits": {"辅料": 34, "成本": 80, "面料": 22}, "group": 7, "scenario": 5, "id": "M024"}
+{"answer": 57, "edits": {"原料": 32}, "group": 2, "scenario": 0, "id": "M025"}
+{"answer": 40, "edits": {"录音": 9}, "group": 1, "scenario": 4, "id": "M026"}
+{"answer": 55, "edits": {"人工": 24, "合计": 55, "原料": 32}, "group": 2, "scenario": 5, "id": "M027"}
+{"answer": 64, "edits": {"库存": 51, "出库": 17}, "group": 3, "scenario": 3, "id": "M028"}
+{"answer": 39, "edits": {"展板": 11}, "group": 6, "scenario": 4, "id": "M029"}
+{"answer": 57, "edits": {"原料": 32, "人工": 20, "费用": 5}, "group": 2, "scenario": 2, "id": "M030"}
+{"answer": 47, "edits": {"来宾": 41, "座位": 45}, "group": 4, "scenario": 3, "id": "M031"}
+{"answer": 40, "edits": {"录音": 12, "混音": 15, "字幕": 30}, "group": 1, "scenario": 2, "id": "M032"}
+{"answer": 130, "edits": {"场次": 12}, "group": 5, "scenario": 0, "id": "M033"}
+{"answer": 62, "edits": {"库存": 52, "入库": 30}, "group": 3, "scenario": 1, "id": "M034"}
+{"answer": 79, "edits": {"面料": 19}, "group": 7, "scenario": 4, "id": "M035"}
+{"answer": 84, "edits": {"面料": 22, "辅料": 30, "工时": 25}, "group": 7, "scenario": 2, "id": "M036"}
+{"answer": 45, "edits": {"展板": 13, "箱子": 28}, "group": 6, "scenario": 3, "id": "M037"}
+{"answer": 52, "edits": {"来宾": 42, "工作人员": 8}, "group": 4, "scenario": 1, "id": "M038"}
+{"answer": 42, "edits": {"展板": 14, "桌子": 22}, "group": 6, "scenario": 1, "id": "M039"}
+{"answer": 50, "edits": {"来宾": 42, "工作人员": 8, "座位": 48}, "group": 4, "scenario": 2, "id": "M040"}
+{"answer": 57, "edits": {"原料": 32, "人工": 20}, "group": 2, "scenario": 1, "id": "M041"}
+{"answer": 82, "edits": {"面料": 22}, "group": 7, "scenario": 0, "id": "M042"}
+{"answer": 40, "edits": {"录音": 12, "混音": 15}, "group": 1, "scenario": 1, "id": "M043"}
+{"answer": 110, "edits": {"预留": 24, "总票": 110, "场次": 12}, "group": 5, "scenario": 5, "id": "M044"}
+{"answer": 50, "edits": {"工作人员": 12, "餐盒": 50, "来宾": 42}, "group": 4, "scenario": 5, "id": "M045"}
+{"answer": 130, "edits": {"场次": 12, "预留": 20}, "group": 5, "scenario": 1, "id": "M046"}
+{"answer": 109, "edits": {"场次": 11, "普通票": 87}, "group": 5, "scenario": 3, "id": "M047"}

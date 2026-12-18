@@ -1,0 +1,86 @@
+{
+  "exhaustive": [
+    {
+      "admissible_choice_couplings": 44,
+      "ambiguous": 0,
+      "constrained_pack_checks": 6,
+      "fixed_rival_pruned": 0,
+      "minimax_comparisons": 24,
+      "n": 1,
+      "nonzero_regrets": 0,
+      "pairs_of_margins": 6,
+      "tables": 6,
+      "visited_nodes": 0
+    },
+    {
+      "admissible_choice_couplings": 781,
+      "ambiguous": 0,
+      "constrained_pack_checks": 56,
+      "fixed_rival_pruned": 0,
+      "minimax_comparisons": 224,
+      "n": 2,
+      "nonzero_regrets": 0,
+      "pairs_of_margins": 56,
+      "tables": 56,
+      "visited_nodes": 0
+    },
+    {
+      "admissible_choice_couplings": 9238,
+      "ambiguous": 77,
+      "constrained_pack_checks": 378,
+      "fixed_rival_pruned": 2,
+      "minimax_comparisons": 1512,
+      "n": 3,
+      "nonzero_regrets": 2,
+      "pairs_of_margins": 378,
+      "tables": 462,
+      "visited_nodes": 4
+    },
+    {
+      "admissible_choice_couplings": 69305,
+      "ambiguous": 347,
+      "constrained_pack_checks": 1572,
+      "fixed_rival_pruned": 35,
+      "minimax_comparisons": 6288,
+      "n": 4,
+      "nonzero_regrets": 35,
+      "pairs_of_margins": 1572,
+      "tables": 2002,
+      "visited_nodes": 70
+    },
+    {
+      "admissible_choice_couplings": 107586,
+      "ambiguous": 238,
+      "constrained_pack_checks": 1550,
+      "fixed_rival_pruned": 18,
+      "minimax_comparisons": 6200,
+      "n": 5,
+      "nonzero_regrets": 17,
+      "pairs_of_margins": 1550,
+      "tables": 1820,
+      "visited_nodes": 36
+    },
+    {
+      "admissible_choice_couplings": 383402,
+      "ambiguous": 479,
+      "constrained_pack_checks": 3338,
+      "fixed_rival_pruned": 39,
+      "minimax_comparisons": 13352,
+      "n": 6,
+      "nonzero_regrets": 38,
+      "pairs_of_margins": 3338,
+      "tables": 3876,
+      "visited_nodes": 78
+    }
+  ],
+  "higher_mass": {
+    "admissible_choice_couplings": 2687217,
+    "budget_cases": 900,
+    "endpoint_pairs": 300,
+    "enumerated_tables": 34677,
+    "max_nodes": 6,
+    "multiple_nodes": 411,
+    "positive_regret": 411
+  },
+  "rejected": 8
+}

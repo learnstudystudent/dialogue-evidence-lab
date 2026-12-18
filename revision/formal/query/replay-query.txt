@@ -1,0 +1,54 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+FieldCriterion.lean sha256=04b8464bf6e833a84621cc728aba436324e8984edb8aa79e302afa36b006c188
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FieldCriterion
+Query.lean sha256=f5c64fa352140dccfd723ba2f8506dbdcc6fb63def1ec311311dbd37f1335b9e
+replaying Query
+Schedule.lean sha256=11a2ee65ea1e18def439f499e71d935fb31108010fb856eb83181658a87937d9
+replaying Schedule
+Star.lean sha256=ada7c92f1be2709559220ce43ee0aa9d55feb40163157d0c8019b37f1aa5fc86
+replaying Star
+Upper.lean sha256=82d2aad9c271585497bffcf7e8e3bbd4ef67a8d21ae5f892c7438cf9f49f7ccd
+'Query.one_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.two_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Upper
+Lower.lean sha256=7a0d74181760c3874a49a56a39bbf27b4213b99f4d4ddc0b00a4c96dab3bc713
+'Query.optimal_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.optimal_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Lower
+DirectTree.lean sha256=afba8ea85640095f328bf3a83fb493a6b7f371c9a9e95962c12c4c25915f10b1
+'Query.returned_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.direct_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DirectTree
+Unknown.lean sha256=fbef175b4b4ef27047384beacca0a8279a8a8cb67d98268ab08ec4a0e3ce16a0
+'Query.unknown_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.unknown_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.single_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Unknown
+Ordered.lean sha256=7ba3220b249d21f04b64ae16bdc6c051a28f8c10241a52878fd126c40e9a5880
+replaying Ordered
+OrderUpper.lean sha256=084bf0a732cd716dc72edbe388ad19eba7c370e2d85330e401cddc2d14feb211
+'Query.Ordered.upper_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrderUpper
+OrderLower.lean sha256=f83fc9532206e0cead8daecbb69519265f5a1ea7bc2c8c3e8da3ada1901a283a
+'Query.Ordered.known_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.Ordered.known_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrderLower
+Triangular.lean sha256=0f614b4fd65cea4eea05d6ccb83c0bc1915c98eae81c53b65c4cb10b7fbf7c8d
+'Query.Ordered.known_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Triangular
+RealQuery.lean sha256=158a82b2a263ab34a34c4dee710ef6ef4514cc3f42d5158be18c17a9b59be781
+'Query.RealQuery.unknown_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.unknown_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.unknown_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.ordered_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.ordered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.ordered_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RealQuery
+PASS modules=13 axiom_reports=26

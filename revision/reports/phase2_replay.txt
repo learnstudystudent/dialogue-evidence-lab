@@ -1,0 +1,441 @@
+Python 3.12.7
+
+[Lean version] exit=0
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+[Effect] exit=0
+
+
+[replay Effect] exit=0
+replaying Effect
+
+[Recover] exit=0
+
+
+[replay Recover] exit=0
+replaying Recover
+
+[Criterion] exit=0
+'Effect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay Criterion] exit=0
+replaying Criterion
+
+[Observe] exit=0
+'Effect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay Observe] exit=0
+replaying Observe
+
+[Direct] exit=0
+
+
+[replay Direct] exit=0
+replaying Direct
+
+[Structural] exit=0
+'Effect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay Structural] exit=0
+replaying Structural
+
+[Realize] exit=0
+'Effect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay Realize] exit=0
+replaying Realize
+
+[Width] exit=0
+'SharpWidth.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay Width] exit=0
+replaying Width
+
+[FinalWidth] exit=0
+'SharpWidth.direct_iff_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWidth.exact_direct_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay FinalWidth] exit=0
+replaying FinalWidth
+
+[FieldCriterion] exit=0
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay FieldCriterion] exit=0
+replaying FieldCriterion
+
+[FieldWidth] exit=0
+'FieldWidth.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldWidth.direct_iff_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldWidth.exact_direct_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay FieldWidth] exit=0
+replaying FieldWidth
+
+[RealDAG] exit=0
+'RealDAG.real_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDAG.real_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[replay RealDAG] exit=0
+replaying RealDAG
+
+[generate field version in scratch] exit=0
+
+
+[unit] exit=0
+test_explicit_target_at_block_end_wins_for_descendants (engine.test_clarification.ClarificationTests.test_explicit_target_at_block_end_wins_for_descendants) ... ok
+test_exponential_count_is_not_expanded (engine.test_clarification.ClarificationTests.test_exponential_count_is_not_expanded) ... ok
+test_fully_shielded_and_equal_shifts_never_ask (engine.test_clarification.ClarificationTests.test_fully_shielded_and_equal_shifts_never_ask) ... ok
+test_nested_blocks_independent_even_with_identical_choices (engine.test_clarification.ClarificationTests.test_nested_blocks_independent_even_with_identical_choices) ... ok
+test_reject_invalid_edits_and_selections (engine.test_clarification.ClarificationTests.test_reject_invalid_edits_and_selections) ... ok
+test_shared_shift_exactly_two_joint_outcomes (engine.test_clarification.ClarificationTests.test_shared_shift_exactly_two_joint_outcomes) ... ok
+test_single_edit_consistency_and_empty_output (engine.test_clarification.ClarificationTests.test_single_edit_consistency_and_empty_output) ... ok
+test_zero_delta_can_be_a_real_choice (engine.test_clarification.ClarificationTests.test_zero_delta_can_be_a_real_choice) ... ok
+test_all_four_node_forests_canonical_and_lossless (engine.test_plan.PlanTests.test_all_four_node_forests_canonical_and_lossless) ... ok
+test_empty_and_oversized_budget (engine.test_plan.PlanTests.test_empty_and_oversized_budget) ... ok
+test_equal_assignment_shields_an_entire_subtree (engine.test_plan.PlanTests.test_equal_assignment_shields_an_entire_subtree) ... ok
+test_identical_values_different_intents (engine.test_plan.PlanTests.test_identical_values_different_intents) ... ok
+test_immutable_and_canonical (engine.test_plan.PlanTests.test_immutable_and_canonical) ... ok
+test_irrelevant_changes_do_not_leak (engine.test_plan.PlanTests.test_irrelevant_changes_do_not_leak) ... ok
+test_long_chain_is_iterative (engine.test_plan.PlanTests.test_long_chain_is_iterative) ... ok
+test_order_matters_exactly_when_anchors_can_compete (engine.test_plan.PlanTests.test_order_matters_exactly_when_anchors_can_compete) ... ok
+test_reject_inconsistent_snapshots (engine.test_plan.PlanTests.test_reject_inconsistent_snapshots) ... ok
+test_type_and_budget_errors (engine.test_plan.PlanTests.test_type_and_budget_errors) ... ok
+test_validate_even_unobserved_components (engine.test_plan.PlanTests.test_validate_even_unobserved_components) ... ok
+test_preview (phase2.test_intent.ProposalTests.test_preview) ... ok
+test_refuse_ambiguous (phase2.test_intent.ProposalTests.test_refuse_ambiguous) ... ok
+test_stop (phase2.test_intent.ProposalTests.test_stop) ... ok
+test_inputs (phase2.test_linear.ExactTests.test_inputs) ... ok
+test_multiple_parents_and_release (phase2.test_linear.ExactTests.test_multiple_parents_and_release) ... ok
+test_predict_bridge (phase2.test_linear.ExactTests.test_predict_bridge) ... ok
+test_three_way (phase2.test_linear.ExactTests.test_three_way) ... ok
+test_all_small_indices (theory.test_wire.WireTests.test_all_small_indices) ... ok
+test_executable (theory.test_wire.WireTests.test_executable) ... ok
+test_invalid (theory.test_wire.WireTests.test_invalid) ... ok
+test_cross_day (validation.test_dialogue.DialogueTests.test_cross_day) ... ok
+test_fixed_vs_relative (validation.test_dialogue.DialogueTests.test_fixed_vs_relative) ... ok
+test_malformed_and_unsupported (validation.test_dialogue.DialogueTests.test_malformed_and_unsupported) ... ok
+test_persistent_pin_and_replacement (validation.test_dialogue.DialogueTests.test_persistent_pin_and_replacement) ... ok
+test_same_values_same_single_edits_different_second_answers (validation.test_dialogue.DialogueTests.test_same_values_same_single_edits_different_second_answers) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.396s
+
+OK
+
+[exact DAG runtime] exit=0
+{
+  "ordered_graphs": 760,
+  "plans": 6007,
+  "applications": 127980,
+  "random_rational_plans": 500
+}
+
+[oracle recovery] exit=0
+{
+  "known": 44326,
+  "unknown": 44326,
+  "dense_bound": 88,
+  "rational": 120,
+  "cancellation": 150,
+  "pulse_families": 44,
+  "adversarial_alternatives": 906
+}
+
+[fixed single parent predictions] exit=0
+PASS char source, inputs, raw predictions 48
+PASS bge_small source, inputs, raw predictions 48
+PASS bge_large source, inputs, raw predictions 48
+PASS qwen source, inputs, raw predictions 48
+
+[fixed multi parent predictions] exit=0
+PASS 48 aligned predictions and strict parses
+
+[rescored results]
+{
+  "single": {
+    "direct": {
+      "correct": 2,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 0,
+      "groups": 16,
+      "by_case": {
+        "?": 0,
+        "D": 1,
+        "F": 1
+      }
+    },
+    "frozen_values": {
+      "correct": 16,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 0,
+      "groups": 16,
+      "by_case": {
+        "?": 0,
+        "D": 0,
+        "F": 16
+      }
+    },
+    "qwen_engine": {
+      "correct": 18,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 0,
+      "groups": 16,
+      "by_case": {
+        "?": 15,
+        "D": 1,
+        "F": 2
+      },
+      "corrected": 18,
+      "regressed": 2
+    },
+    "qwen_restricted_engine": {
+      "correct": 18,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 0,
+      "groups": 16,
+      "by_case": {
+        "?": 15,
+        "D": 1,
+        "F": 2
+      },
+      "corrected": 18,
+      "regressed": 2
+    },
+    "char_engine": {
+      "correct": 25,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 4,
+      "groups": 16,
+      "by_case": {
+        "?": 11,
+        "D": 7,
+        "F": 7
+      },
+      "corrected": 23,
+      "regressed": 0
+    },
+    "bge_small_engine": {
+      "correct": 18,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 1,
+      "groups": 16,
+      "by_case": {
+        "?": 3,
+        "D": 3,
+        "F": 12
+      },
+      "corrected": 17,
+      "regressed": 1
+    },
+    "bge_large_engine": {
+      "correct": 25,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 1,
+      "groups": 16,
+      "by_case": {
+        "?": 13,
+        "D": 4,
+        "F": 8
+      },
+      "corrected": 24,
+      "regressed": 1
+    },
+    "oracle_engine": {
+      "correct": 48,
+      "n": 48,
+      "denominators": {
+        "D": 16,
+        "?": 16,
+        "F": 16
+      },
+      "invalid": 0,
+      "all_in_group": 16,
+      "groups": 16,
+      "by_case": {
+        "?": 16,
+        "D": 16,
+        "F": 16
+      },
+      "corrected": 46,
+      "regressed": 0
+    }
+  },
+  "multi": {
+    "direct": {
+      "correct": 3,
+      "n": 48,
+      "denominators": {
+        "3": 8,
+        "5": 8,
+        "1": 8,
+        "4": 8,
+        "0": 8,
+        "2": 8
+      },
+      "invalid": 0,
+      "all_in_group": 0,
+      "groups": 8,
+      "by_case": {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      }
+    },
+    "frozen_values": {
+      "correct": 17,
+      "n": 48,
+      "denominators": {
+        "3": 8,
+        "5": 8,
+        "1": 8,
+        "4": 8,
+        "0": 8,
+        "2": 8
+      },
+      "invalid": 0,
+      "all_in_group": 0,
+      "groups": 8,
+      "by_case": {
+        "0": 2,
+        "1": 2,
+        "2": 3,
+        "3": 0,
+        "4": 2,
+        "5": 8
+      }
+    },
+    "qwen_engine": {
+      "correct": 24,
+      "n": 48,
+      "denominators": {
+        "3": 8,
+        "5": 8,
+        "1": 8,
+        "4": 8,
+        "0": 8,
+        "2": 8
+      },
+      "invalid": 2,
+      "all_in_group": 2,
+      "groups": 8,
+      "by_case": {
+        "0": 4,
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 6
+      },
+      "corrected": 23,
+      "regressed": 2
+    },
+    "oracle_engine": {
+      "correct": 48,
+      "n": 48,
+      "denominators": {
+        "3": 8,
+        "5": 8,
+        "1": 8,
+        "4": 8,
+        "0": 8,
+        "2": 8
+      },
+      "invalid": 0,
+      "all_in_group": 8,
+      "groups": 8,
+      "by_case": {
+        "0": 8,
+        "1": 8,
+        "2": 8,
+        "3": 8,
+        "4": 8,
+        "5": 8
+      },
+      "corrected": 45,
+      "regressed": 0
+    },
+    "direct_equations": {
+      "correct": 24,
+      "n": 48,
+      "denominators": {
+        "3": 8,
+        "5": 8,
+        "1": 8,
+        "4": 8,
+        "0": 8,
+        "2": 8
+      },
+      "invalid": 2,
+      "all_in_group": 2,
+      "groups": 8,
+      "by_case": {
+        "0": 4,
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 6
+      }
+    },
+    "edits": {
+      "valid_format": 46,
+      "exact_dict": 21,
+      "right_output_wrong_edits": 3
+    }
+  }
+}

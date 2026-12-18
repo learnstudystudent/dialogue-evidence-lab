@@ -1,0 +1,88 @@
+{
+  "game": [
+    {
+      "m": 1,
+      "graphs": 1,
+      "max_orientation": 0,
+      "max_source_game": 1,
+      "known_singles": 0,
+      "source_lower": 1,
+      "lower": 1,
+      "upper": 1,
+      "orientation_witness": 0,
+      "source_witness": 0,
+      "dual_solver_graphs": 1
+    },
+    {
+      "m": 2,
+      "graphs": 2,
+      "max_orientation": 1,
+      "max_source_game": 2,
+      "known_singles": 2,
+      "source_lower": 3,
+      "lower": 4,
+      "upper": 4,
+      "orientation_witness": 1,
+      "source_witness": 0,
+      "dual_solver_graphs": 2
+    },
+    {
+      "m": 3,
+      "graphs": 4,
+      "max_orientation": 3,
+      "max_source_game": 4,
+      "known_singles": 6,
+      "source_lower": 7,
+      "lower": 7,
+      "upper": 9,
+      "orientation_witness": 7,
+      "source_witness": 3,
+      "dual_solver_graphs": 4
+    },
+    {
+      "m": 4,
+      "graphs": 11,
+      "max_orientation": 5,
+      "max_source_game": 6,
+      "known_singles": 11,
+      "source_lower": 12,
+      "lower": 12,
+      "upper": 15,
+      "orientation_witness": 31,
+      "source_witness": 7,
+      "dual_solver_graphs": 11
+    },
+    {
+      "m": 5,
+      "graphs": 34,
+      "max_orientation": 7,
+      "max_source_game": 9,
+      "known_singles": 17,
+      "source_lower": 19,
+      "lower": 19,
+      "upper": 22,
+      "orientation_witness": 127,
+      "source_witness": 126,
+      "dual_solver_graphs": 34
+    },
+    {
+      "m": 6,
+      "graphs": 156,
+      "max_orientation": 10,
+      "max_source_game": 12,
+      "known_singles": 25,
+      "source_lower": 27,
+      "lower": 27,
+      "upper": 31,
+      "orientation_witness": 15870,
+      "source_witness": 510,
+      "dual_solver_graphs": 3
+    }
+  ],
+  "designs_through": 150,
+  "tight_runs": 24,
+  "structural_runs": 1520,
+  "shuffled_rational_runs": 80,
+  "first_probe_scenarios": 2288,
+  "invisible_source_changes": 3364
+}

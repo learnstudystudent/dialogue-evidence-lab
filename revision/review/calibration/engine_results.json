@@ -1,0 +1,11 @@
+{
+  "examples": "ok",
+  "black_box": {
+    "graphs": 120,
+    "seed": 10281,
+    "deployments": 600,
+    "questions": 912,
+    "future_replays": 3920,
+    "robust_event_deployments": 373
+  }
+}

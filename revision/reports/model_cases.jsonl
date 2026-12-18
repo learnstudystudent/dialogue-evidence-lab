@@ -1,0 +1,96 @@
+{"id": "H001", "group": 4, "answer": 210, "predictions": {"direct": 110, "frozen_values": 230, "qwen_engine": 230, "qwen_restricted_engine": 230, "char_engine": "?", "bge_small_engine": 230, "bge_large_engine": "?", "oracle_engine": 210}}
+{"id": "H002", "group": 2, "answer": "?", "predictions": {"direct": 84, "frozen_values": 95, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 95, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H003", "group": 1, "answer": "?", "predictions": {"direct": 100, "frozen_values": 200, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 400, "bge_small_engine": "?", "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H004", "group": 7, "answer": 22, "predictions": {"direct": 22, "frozen_values": 22, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 22, "bge_small_engine": 22, "bge_large_engine": 22, "oracle_engine": 22}}
+{"id": "H005", "group": 15, "answer": 51, "predictions": {"direct": 44, "frozen_values": 51, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 60, "bge_small_engine": 60, "bge_large_engine": 51, "oracle_engine": 51}}
+{"id": "H006", "group": 0, "answer": "?", "predictions": {"direct": 830, "frozen_values": 870, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 870, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H007", "group": 8, "answer": 38, "predictions": {"direct": 78, "frozen_values": 38, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 28, "bge_small_engine": 38, "bge_large_engine": "?", "oracle_engine": 38}}
+{"id": "H008", "group": 12, "answer": "?", "predictions": {"direct": 520, "frozen_values": 600, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 600, "bge_large_engine": 600, "oracle_engine": "?"}}
+{"id": "H009", "group": 13, "answer": 145, "predictions": {"direct": 125, "frozen_values": 130, "qwen_engine": 130, "qwen_restricted_engine": 130, "char_engine": "?", "bge_small_engine": 145, "bge_large_engine": "?", "oracle_engine": 145}}
+{"id": "H010", "group": 3, "answer": 125, "predictions": {"direct": 125, "frozen_values": 145, "qwen_engine": 145, "qwen_restricted_engine": 145, "char_engine": 125, "bge_small_engine": "?", "bge_large_engine": "?", "oracle_engine": 125}}
+{"id": "H011", "group": 12, "answer": 620, "predictions": {"direct": 520, "frozen_values": 600, "qwen_engine": 600, "qwen_restricted_engine": 600, "char_engine": "?", "bge_small_engine": 600, "bge_large_engine": 600, "oracle_engine": 620}}
+{"id": "H012", "group": 2, "answer": 95, "predictions": {"direct": 84, "frozen_values": 95, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 95, "bge_large_engine": "?", "oracle_engine": 95}}
+{"id": "H013", "group": 5, "answer": "?", "predictions": {"direct": 12, "frozen_values": 9, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 9, "bge_large_engine": 7, "oracle_engine": "?"}}
+{"id": "H014", "group": 14, "answer": 59, "predictions": {"direct": 49, "frozen_values": 62, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 59, "bge_small_engine": "?", "bge_large_engine": "?", "oracle_engine": 59}}
+{"id": "H015", "group": 0, "answer": 940, "predictions": {"direct": 830, "frozen_values": 870, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 940, "bge_small_engine": 940, "bge_large_engine": "?", "oracle_engine": 940}}
+{"id": "H016", "group": 8, "answer": 28, "predictions": {"direct": 78, "frozen_values": 38, "qwen_engine": 38, "qwen_restricted_engine": 38, "char_engine": "?", "bge_small_engine": 38, "bge_large_engine": "?", "oracle_engine": 28}}
+{"id": "H017", "group": 2, "answer": 109, "predictions": {"direct": 84, "frozen_values": 95, "qwen_engine": 95, "qwen_restricted_engine": 95, "char_engine": 95, "bge_small_engine": 95, "bge_large_engine": 95, "oracle_engine": 109}}
+{"id": "H018", "group": 5, "answer": 7, "predictions": {"direct": 1, "frozen_values": 9, "qwen_engine": 9, "qwen_restricted_engine": 9, "char_engine": 7, "bge_small_engine": 9, "bge_large_engine": 7, "oracle_engine": 7}}
+{"id": "H019", "group": 4, "answer": "?", "predictions": {"direct": 140, "frozen_values": 230, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 230, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H020", "group": 14, "answer": "?", "predictions": {"direct": 49, "frozen_values": 62, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 59, "bge_small_engine": 62, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H021", "group": 7, "answer": "?", "predictions": {"direct": 22, "frozen_values": 22, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 22, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H022", "group": 3, "answer": "?", "predictions": {"direct": 100, "frozen_values": 145, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": "?", "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H023", "group": 14, "answer": 62, "predictions": {"direct": 49, "frozen_values": 62, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 59, "bge_small_engine": 62, "bge_large_engine": 62, "oracle_engine": 62}}
+{"id": "H024", "group": 15, "answer": "?", "predictions": {"direct": 44, "frozen_values": 51, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 60, "bge_small_engine": 51, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H025", "group": 9, "answer": 41, "predictions": {"direct": 43, "frozen_values": 30, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 30, "bge_large_engine": "?", "oracle_engine": 41}}
+{"id": "H026", "group": 6, "answer": 912, "predictions": {"direct": 902, "frozen_values": 812, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 812, "bge_large_engine": 812, "oracle_engine": 912}}
+{"id": "H027", "group": 15, "answer": 60, "predictions": {"direct": 44, "frozen_values": 51, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 60, "bge_small_engine": "?", "bge_large_engine": 51, "oracle_engine": 60}}
+{"id": "H028", "group": 11, "answer": 35, "predictions": {"direct": 15, "frozen_values": 35, "qwen_engine": 35, "qwen_restricted_engine": 35, "char_engine": 35, "bge_small_engine": 35, "bge_large_engine": 35, "oracle_engine": 35}}
+{"id": "H029", "group": 7, "answer": 29, "predictions": {"direct": 11, "frozen_values": 22, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 29, "bge_small_engine": "?", "bge_large_engine": 29, "oracle_engine": 29}}
+{"id": "H030", "group": 13, "answer": "?", "predictions": {"direct": 125, "frozen_values": 130, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": "?", "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H031", "group": 0, "answer": 870, "predictions": {"direct": 830, "frozen_values": 870, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 870, "bge_small_engine": 870, "bge_large_engine": "?", "oracle_engine": 870}}
+{"id": "H032", "group": 6, "answer": "?", "predictions": {"direct": 900, "frozen_values": 812, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 912, "bge_small_engine": 812, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H033", "group": 8, "answer": "?", "predictions": {"direct": 78, "frozen_values": 38, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 38, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H034", "group": 6, "answer": 812, "predictions": {"direct": 900, "frozen_values": 812, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 912, "bge_small_engine": 812, "bge_large_engine": 812, "oracle_engine": 812}}
+{"id": "H035", "group": 10, "answer": "?", "predictions": {"direct": 80, "frozen_values": 55, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 55, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H036", "group": 9, "answer": "?", "predictions": {"direct": 43, "frozen_values": 30, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 30, "bge_large_engine": "?", "oracle_engine": "?"}}
+{"id": "H037", "group": 12, "answer": 600, "predictions": {"direct": 520, "frozen_values": 600, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 620, "bge_small_engine": 620, "bge_large_engine": 600, "oracle_engine": 600}}
+{"id": "H038", "group": 1, "answer": 400, "predictions": {"direct": 1400, "frozen_values": 200, "qwen_engine": 400, "qwen_restricted_engine": 400, "char_engine": 400, "bge_small_engine": 400, "bge_large_engine": 400, "oracle_engine": 400}}
+{"id": "H039", "group": 5, "answer": 9, "predictions": {"direct": 1, "frozen_values": 9, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 9, "bge_small_engine": 9, "bge_large_engine": 9, "oracle_engine": 9}}
+{"id": "H040", "group": 3, "answer": 145, "predictions": {"direct": 100, "frozen_values": 145, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 145, "bge_small_engine": 145, "bge_large_engine": "?", "oracle_engine": 145}}
+{"id": "H041", "group": 10, "answer": 65, "predictions": {"direct": 75, "frozen_values": 55, "qwen_engine": 55, "qwen_restricted_engine": 55, "char_engine": "?", "bge_small_engine": 55, "bge_large_engine": 65, "oracle_engine": 65}}
+{"id": "H042", "group": 10, "answer": 55, "predictions": {"direct": 80, "frozen_values": 55, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 65, "bge_large_engine": "?", "oracle_engine": 55}}
+{"id": "H043", "group": 13, "answer": 130, "predictions": {"direct": 125, "frozen_values": 130, "qwen_engine": 130, "qwen_restricted_engine": 130, "char_engine": 130, "bge_small_engine": 145, "bge_large_engine": 130, "oracle_engine": 130}}
+{"id": "H044", "group": 11, "answer": 37, "predictions": {"direct": 15, "frozen_values": 35, "qwen_engine": 35, "qwen_restricted_engine": 35, "char_engine": 35, "bge_small_engine": 35, "bge_large_engine": "?", "oracle_engine": 37}}
+{"id": "H045", "group": 11, "answer": "?", "predictions": {"direct": 15, "frozen_values": 35, "qwen_engine": 35, "qwen_restricted_engine": 35, "char_engine": 35, "bge_small_engine": 35, "bge_large_engine": 37, "oracle_engine": "?"}}
+{"id": "H046", "group": 4, "answer": 230, "predictions": {"direct": 140, "frozen_values": 230, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 210, "bge_small_engine": 230, "bge_large_engine": "?", "oracle_engine": 230}}
+{"id": "H047", "group": 9, "answer": 30, "predictions": {"direct": 43, "frozen_values": 30, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": "?", "bge_small_engine": 30, "bge_large_engine": "?", "oracle_engine": 30}}
+{"id": "H048", "group": 1, "answer": 200, "predictions": {"direct": 1400, "frozen_values": 200, "qwen_engine": "?", "qwen_restricted_engine": "?", "char_engine": 200, "bge_small_engine": 200, "bge_large_engine": "?", "oracle_engine": 200}}
+{"id": "M000", "group": 2, "answer": 53, "predictions": {"direct": 23, "frozen_values": 55, "qwen_engine": "INVALID", "oracle_engine": 53, "direct_equations": "INVALID"}}
+{"id": "M001", "group": 6, "answer": 40, "predictions": {"direct": 13, "frozen_values": 40, "qwen_engine": 40, "oracle_engine": 40, "direct_equations": 40}}
+{"id": "M002", "group": 7, "answer": 75, "predictions": {"direct": 103, "frozen_values": 80, "qwen_engine": 22, "oracle_engine": 75, "direct_equations": 22}}
+{"id": "M003", "group": 0, "answer": 40, "predictions": {"direct": 37, "frozen_values": 40, "qwen_engine": 12, "oracle_engine": 40, "direct_equations": 12}}
+{"id": "M004", "group": 3, "answer": 60, "predictions": {"direct": 10, "frozen_values": 60, "qwen_engine": 60, "oracle_engine": 60, "direct_equations": 60}}
+{"id": "M005", "group": 2, "answer": 54, "predictions": {"direct": 44, "frozen_values": 55, "qwen_engine": 29, "oracle_engine": 54, "direct_equations": 29}}
+{"id": "M006", "group": 1, "answer": 40, "predictions": {"direct": 42, "frozen_values": 40, "qwen_engine": 12, "oracle_engine": 40, "direct_equations": 12}}
+{"id": "M007", "group": 1, "answer": 37, "predictions": {"direct": 48, "frozen_values": 40, "qwen_engine": 27, "oracle_engine": 37, "direct_equations": 27}}
+{"id": "M008", "group": 4, "answer": 49, "predictions": {"direct": 34, "frozen_values": 50, "qwen_engine": 49, "oracle_engine": 49, "direct_equations": 49}}
+{"id": "M009", "group": 0, "answer": 42, "predictions": {"direct": 45, "frozen_values": 40, "qwen_engine": 12, "oracle_engine": 42, "direct_equations": 12}}
+{"id": "M010", "group": 0, "answer": 40, "predictions": {"direct": 59, "frozen_values": 40, "qwen_engine": 40, "oracle_engine": 40, "direct_equations": 40}}
+{"id": "M011", "group": 3, "answer": 62, "predictions": {"direct": 62, "frozen_values": 60, "qwen_engine": 62, "oracle_engine": 62, "direct_equations": 62}}
+{"id": "M012", "group": 1, "answer": 40, "predictions": {"direct": 51, "frozen_values": 40, "qwen_engine": 19, "oracle_engine": 40, "direct_equations": 19}}
+{"id": "M013", "group": 4, "answer": 52, "predictions": {"direct": 44, "frozen_values": 50, "qwen_engine": 52, "oracle_engine": 52, "direct_equations": 52}}
+{"id": "M014", "group": 5, "answer": 100, "predictions": {"direct": 10, "frozen_values": 110, "qwen_engine": 100, "oracle_engine": 100, "direct_equations": 100}}
+{"id": "M015", "group": 3, "answer": 62, "predictions": {"direct": 51, "frozen_values": 60, "qwen_engine": 62, "oracle_engine": 62, "direct_equations": 62}}
+{"id": "M016", "group": 0, "answer": 37, "predictions": {"direct": 48, "frozen_values": 40, "qwen_engine": 27, "oracle_engine": 37, "direct_equations": 27}}
+{"id": "M017", "group": 3, "answer": 59, "predictions": {"direct": 10, "frozen_values": 60, "qwen_engine": 59, "oracle_engine": 59, "direct_equations": 59}}
+{"id": "M018", "group": 7, "answer": 88, "predictions": {"direct": 100, "frozen_values": 80, "qwen_engine": 88, "oracle_engine": 88, "direct_equations": 88}}
+{"id": "M019", "group": 5, "answer": 110, "predictions": {"direct": 111, "frozen_values": 110, "qwen_engine": 110, "oracle_engine": 110, "direct_equations": 110}}
+{"id": "M020", "group": 6, "answer": 42, "predictions": {"direct": 13, "frozen_values": 40, "qwen_engine": 14, "oracle_engine": 42, "direct_equations": 14}}
+{"id": "M021", "group": 0, "answer": 40, "predictions": {"direct": 40, "frozen_values": 40, "qwen_engine": 12, "oracle_engine": 40, "direct_equations": 12}}
+{"id": "M022", "group": 6, "answer": 42, "predictions": {"direct": 100, "frozen_values": 40, "qwen_engine": 14, "oracle_engine": 42, "direct_equations": 14}}
+{"id": "M023", "group": 0, "answer": 40, "predictions": {"direct": 10, "frozen_values": 40, "qwen_engine": 40, "oracle_engine": 40, "direct_equations": 40}}
+{"id": "M024", "group": 7, "answer": 80, "predictions": {"direct": 100, "frozen_values": 80, "qwen_engine": 80, "oracle_engine": 80, "direct_equations": 80}}
+{"id": "M025", "group": 2, "answer": 57, "predictions": {"direct": 34, "frozen_values": 55, "qwen_engine": 32, "oracle_engine": 57, "direct_equations": 32}}
+{"id": "M026", "group": 1, "answer": 40, "predictions": {"direct": 10, "frozen_values": 40, "qwen_engine": 9, "oracle_engine": 40, "direct_equations": 9}}
+{"id": "M027", "group": 2, "answer": 55, "predictions": {"direct": 55, "frozen_values": 55, "qwen_engine": 32, "oracle_engine": 55, "direct_equations": 32}}
+{"id": "M028", "group": 3, "answer": 64, "predictions": {"direct": 100, "frozen_values": 60, "qwen_engine": 64, "oracle_engine": 64, "direct_equations": 64}}
+{"id": "M029", "group": 6, "answer": 39, "predictions": {"direct": 13, "frozen_values": 40, "qwen_engine": 11, "oracle_engine": 39, "direct_equations": 11}}
+{"id": "M030", "group": 2, "answer": 57, "predictions": {"direct": 47, "frozen_values": 55, "qwen_engine": 32, "oracle_engine": 57, "direct_equations": 32}}
+{"id": "M031", "group": 4, "answer": 47, "predictions": {"direct": 46, "frozen_values": 50, "qwen_engine": 47, "oracle_engine": 47, "direct_equations": 47}}
+{"id": "M032", "group": 1, "answer": 40, "predictions": {"direct": 12, "frozen_values": 40, "qwen_engine": 12, "oracle_engine": 40, "direct_equations": 12}}
+{"id": "M033", "group": 5, "answer": 130, "predictions": {"direct": 110, "frozen_values": 110, "qwen_engine": 130, "oracle_engine": 130, "direct_equations": 130}}
+{"id": "M034", "group": 3, "answer": 62, "predictions": {"direct": 40, "frozen_values": 60, "qwen_engine": 62, "oracle_engine": 62, "direct_equations": 62}}
+{"id": "M035", "group": 7, "answer": 79, "predictions": {"direct": 109, "frozen_values": 80, "qwen_engine": 79, "oracle_engine": 79, "direct_equations": 79}}
+{"id": "M036", "group": 7, "answer": 84, "predictions": {"direct": 100, "frozen_values": 80, "qwen_engine": 22, "oracle_engine": 84, "direct_equations": 22}}
+{"id": "M037", "group": 6, "answer": 45, "predictions": {"direct": 13, "frozen_values": 40, "qwen_engine": 28, "oracle_engine": 45, "direct_equations": 28}}
+{"id": "M038", "group": 4, "answer": 52, "predictions": {"direct": 40, "frozen_values": 50, "qwen_engine": 50, "oracle_engine": 52, "direct_equations": 50}}
+{"id": "M039", "group": 6, "answer": 42, "predictions": {"direct": 36, "frozen_values": 40, "qwen_engine": 14, "oracle_engine": 42, "direct_equations": 14}}
+{"id": "M040", "group": 4, "answer": 50, "predictions": {"direct": 48, "frozen_values": 50, "qwen_engine": 50, "oracle_engine": 50, "direct_equations": 50}}
+{"id": "M041", "group": 2, "answer": 57, "predictions": {"direct": 42, "frozen_values": 55, "qwen_engine": "INVALID", "oracle_engine": 57, "direct_equations": "INVALID"}}
+{"id": "M042", "group": 7, "answer": 82, "predictions": {"direct": 104, "frozen_values": 80, "qwen_engine": 82, "oracle_engine": 82, "direct_equations": 82}}
+{"id": "M043", "group": 1, "answer": 40, "predictions": {"direct": 37, "frozen_values": 40, "qwen_engine": 12, "oracle_engine": 40, "direct_equations": 12}}
+{"id": "M044", "group": 5, "answer": 110, "predictions": {"direct": 118, "frozen_values": 110, "qwen_engine": 110, "oracle_engine": 110, "direct_equations": 110}}
+{"id": "M045", "group": 4, "answer": 50, "predictions": {"direct": 55, "frozen_values": 50, "qwen_engine": 50, "oracle_engine": 50, "direct_equations": 50}}
+{"id": "M046", "group": 5, "answer": 130, "predictions": {"direct": 102, "frozen_values": 110, "qwen_engine": 130, "oracle_engine": 130, "direct_equations": 130}}
+{"id": "M047", "group": 5, "answer": 109, "predictions": {"direct": 108, "frozen_values": 110, "qwen_engine": 109, "oracle_engine": 109, "direct_equations": 109}}

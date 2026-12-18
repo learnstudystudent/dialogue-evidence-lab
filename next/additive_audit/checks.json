@@ -1,0 +1,57 @@
+{
+  "game": {
+    "projection_candidates": 192003,
+    "multiple_tables": 12,
+    "pure_defenses": 885,
+    "pure_attacks": 1803,
+    "checked_rounds": 919,
+    "parameter_plans": 243,
+    "games": 81,
+    "mixed_defenders": 17,
+    "positive_gaps": 7,
+    "nontrivial_projection": 55,
+    "large_integer_inputs": 19,
+    "exact_width_five_value": "1/9",
+    "width_five_interval": [
+      "25/243",
+      "61/486"
+    ],
+    "detected_tampering": 4
+  },
+  "local": {
+    "rounding": {
+      "columns": 29140,
+      "max_G_error_z": "2/3",
+      "max_G_error_s": "8/15"
+    },
+    "histories": [
+      {
+        "d": 1,
+        "histories": 16,
+        "z_max": "0",
+        "s_max": "0",
+        "joint_max": "0",
+        "z_bound": "5/8",
+        "s_bound": "1/2"
+      },
+      {
+        "d": 2,
+        "histories": 6561,
+        "z_max": "13/32",
+        "s_max": "21/64",
+        "joint_max": "11/16",
+        "z_bound": "7/8",
+        "s_bound": "3/4"
+      },
+      {
+        "d": 3,
+        "histories": 331776,
+        "z_max": "15/32",
+        "s_max": "7/16",
+        "joint_max": "7/8",
+        "z_bound": "15/16",
+        "s_bound": "23/24"
+      }
+    ]
+  }
+}

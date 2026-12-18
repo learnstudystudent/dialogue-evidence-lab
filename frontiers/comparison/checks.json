@@ -1,0 +1,8 @@
+{
+  "degree_classes": 198,
+  "distinct_covering_families": 32412,
+  "exact_binary_or_size_checks": 3197,
+  "exact_margins_checks": 124614,
+  "loose_intervals": 220,
+  "strict_two_page_example": 1
+}

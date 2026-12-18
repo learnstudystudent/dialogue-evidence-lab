@@ -1,0 +1,46 @@
+PASS streaming/verify.py
+PASS judging/verify.py
+PASS review_judge/independent.py
+PASS evidence/check.py + checks.json
+PASS comparison/verify.py
+PASS comparison/cli_check.py
+PASS stream_check/run.py --test-only
+PASS comparison/marker_check.py
+PASS comparison/marker_check.py --principal
+PASS comparison/sidecar_cli.py
+PASS comparison/sidecar_test.py --test-only
+PASS review_rank/stress.py
+PASS antichain/verify.py
+PASS dialogue_history/guard.py
+PASS dialogue_history/expand.py check
+PASS window_review/verify.py
+PASS streaming/experiment.py --check
+PASS judging/replay.py + results.json
+PASS judging/verify.py
+PASS evidence/audit.py --cache + summary.json
+PASS comparison/fetch_rank.py --fetch
+PASS comparison/compare.py
+PASS stream_check/run.py --check
+PASS transfer/recheck.py --cache + summary.json
+PASS comparison/sensitivity.py
+PASS comparison/marker_eval.py
+PASS comparison/marker_eval.py --principal
+PASS comparison/sidecar_test.py
+PASS review_rank/public.py
+PASS review_rank/marker_check.py
+PASS review_rank/principal_check.py
+PASS marker_transfer/check.py
+PASS comparison/validity.py
+PASS dialogue_check/check.py --public
+PASS dialogue_history/source.py --fetch
+PASS dialogue_history/experiment.py
+PASS dialogue_history/windows_eval.py
+PASS dialogue_history/controls.py
+PASS dialogue_history/recheck.py --public
+PASS dialogue_diagnostic/check.py
+PASS history_review/independent.py
+PASS history_review/neighbors.py
+PASS history_review/direction.py
+PASS history_review/matched.py
+PASS build_overview.py
+PASS 45 checks including public replay=True

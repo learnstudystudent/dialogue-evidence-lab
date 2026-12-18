@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+ZeroMask.lean sha256=f78679061d623e5d09e2774899ac3890abb593b7ff9dfc361eb87e06d6fd4d47
+'ZeroMask.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMask.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMask.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMask.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ZeroMask
+PASS modules=1 axiom_reports=4

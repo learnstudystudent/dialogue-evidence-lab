@@ -1,0 +1,48 @@
+{"id": "M000", "direct_raw": "23", "direct": 23, "edits_raw": "{\"合计\":{\"原料\":31,\"人工\":20,\"费用\":2,\"合计\":53}}", "edits": "INVALID"}
+{"id": "M001", "direct_raw": "13", "direct": 13, "edits_raw": "{\"车次\":40,\"展板\":14}", "edits": {"车次": 40, "展板": 14}}
+{"id": "M002", "direct_raw": "103", "direct": 103, "edits_raw": "{\"成本\":22,\"面料\":21}", "edits": {"成本": 22, "面料": 21}}
+{"id": "M003", "direct_raw": "37", "direct": 37, "edits_raw": "{\"交付\":12}", "edits": {"交付": 12}}
+{"id": "M004", "direct_raw": "10", "direct": 10, "edits_raw": "{\"库存\":52,\"入库\":34,\"出库\":20,\"结余\":60}", "edits": {"库存": 52, "入库": 34, "出库": 20, "结余": 60}}
+{"id": "M005", "direct_raw": "44", "direct": 44, "edits_raw": "{\"合计\":29}", "edits": {"合计": 29}}
+{"id": "M006", "direct_raw": "42", "direct": 42, "edits_raw": "{\"上线\":12}", "edits": {"上线": 12}}
+{"id": "M007", "direct_raw": "48", "direct": 48, "edits_raw": "{\"上线\":27,\"录音\":11}", "edits": {"上线": 27, "录音": 11}}
+{"id": "M008", "direct_raw": "34", "direct": 34, "edits_raw": "{\"来宾\":39}", "edits": {"来宾": 39}}
+{"id": "M009", "direct_raw": "45", "direct": 45, "edits_raw": "{\"交付\":12,\"排版\":15,\"校对\":30}", "edits": {"交付": 12, "排版": 15, "校对": 30}}
+{"id": "M010", "direct_raw": "59", "direct": 59, "edits_raw": "{\"设计\":12,\"排版\":19,\"交付\":40}", "edits": {"设计": 12, "排版": 19, "交付": 40}}
+{"id": "M011", "direct_raw": "62", "direct": 62, "edits_raw": "{\"库存\":52,\"入库\":30,\"出库\":20}", "edits": {"库存": 52, "入库": 30, "出库": 20}}
+{"id": "M012", "direct_raw": "51", "direct": 51, "edits_raw": "{\"上线\":19,\"混音\":19,\"字幕\":40,\"录音\":12}", "edits": {"上线": 19, "混音": 19, "字幕": 40, "录音": 12}}
+{"id": "M013", "direct_raw": "44", "direct": 44, "edits_raw": "{\"来宾\":42}", "edits": {"来宾": 42}}
+{"id": "M014", "direct_raw": "10", "direct": 10, "edits_raw": "{\"场次\":9}", "edits": {"场次": 9}}
+{"id": "M015", "direct_raw": "51", "direct": 51, "edits_raw": "{\"库存\":52}", "edits": {"库存": 52}}
+{"id": "M016", "direct_raw": "48", "direct": 48, "edits_raw": "{\"设计\":11,\"交付\":27}", "edits": {"设计": 11, "交付": 27}}
+{"id": "M017", "direct_raw": "10", "direct": 10, "edits_raw": "{\"库存\":49}", "edits": {"库存": 49}}
+{"id": "M018", "direct_raw": "100", "direct": 100, "edits_raw": "{\"面料\":22,\"辅料\":30}", "edits": {"面料": 22, "辅料": 30}}
+{"id": "M019", "direct_raw": "111", "direct": 111, "edits_raw": "{\"场次\":12,\"预留\":20,\"普通票\":90}", "edits": {"场次": 12, "预留": 20, "普通票": 90}}
+{"id": "M020", "direct_raw": "13", "direct": 13, "edits_raw": "{\"车次\":14}", "edits": {"车次": 14}}
+{"id": "M021", "direct_raw": "40", "direct": 40, "edits_raw": "{\"交付\":12}", "edits": {"交付": 12}}
+{"id": "M022", "direct_raw": "100", "direct": 100, "edits_raw": "{\"车次\":14}", "edits": {"车次": 14}}
+{"id": "M023", "direct_raw": "10", "direct": 10, "edits_raw": "{\"设计\":9}", "edits": {"设计": 9}}
+{"id": "M024", "direct_raw": "100", "direct": 100, "edits_raw": "{\"面料\":22,\"辅料\":34,\"成本\":80}", "edits": {"面料": 22, "辅料": 34, "成本": 80}}
+{"id": "M025", "direct_raw": "34", "direct": 34, "edits_raw": "{\"合计\":32}", "edits": {"合计": 32}}
+{"id": "M026", "direct_raw": "10", "direct": 10, "edits_raw": "{\"上线\":9}", "edits": {"上线": 9}}
+{"id": "M027", "direct_raw": "55", "direct": 55, "edits_raw": "{\"合计\":32}", "edits": {"合计": 32}}
+{"id": "M028", "direct_raw": "100", "direct": 100, "edits_raw": "{\"出库\":17,\"库存\":51}", "edits": {"出库": 17, "库存": 51}}
+{"id": "M029", "direct_raw": "13", "direct": 13, "edits_raw": "{\"车次\":11}", "edits": {"车次": 11}}
+{"id": "M030", "direct_raw": "47", "direct": 47, "edits_raw": "{\"合计\":32}", "edits": {"合计": 32}}
+{"id": "M031", "direct_raw": "46", "direct": 46, "edits_raw": "{\"座位\":45,\"来宾\":41}", "edits": {"座位": 45, "来宾": 41}}
+{"id": "M032", "direct_raw": "12", "direct": 12, "edits_raw": "{\"上线\":12,\"混音\":15,\"字幕\":30}", "edits": {"上线": 12, "混音": 15, "字幕": 30}}
+{"id": "M033", "direct_raw": "110", "direct": 110, "edits_raw": "{\"场次\":12}", "edits": {"场次": 12}}
+{"id": "M034", "direct_raw": "40", "direct": 40, "edits_raw": "{\"库存\":52,\"入库\":30}", "edits": {"库存": 52, "入库": 30}}
+{"id": "M035", "direct_raw": "109", "direct": 109, "edits_raw": "{\"面料\":19}", "edits": {"面料": 19}}
+{"id": "M036", "direct_raw": "100", "direct": 100, "edits_raw": "{\"成本\":22}", "edits": {"成本": 22}}
+{"id": "M037", "direct_raw": "13", "direct": 13, "edits_raw": "{\"车次\":28,\"展板\":13}", "edits": {"车次": 28, "展板": 13}}
+{"id": "M038", "direct_raw": "40", "direct": 40, "edits_raw": "{\"工作人员\":8}", "edits": {"工作人员": 8}}
+{"id": "M039", "direct_raw": "36", "direct": 36, "edits_raw": "{\"车次\":14}", "edits": {"车次": 14}}
+{"id": "M040", "direct_raw": "48", "direct": 48, "edits_raw": "{\"来宾\":42,\"工作人员\":8,\"座位\":48}", "edits": {"来宾": 42, "工作人员": 8, "座位": 48}}
+{"id": "M041", "direct_raw": "42", "direct": 42, "edits_raw": "{\"合计\":{\"原料\":32,\"人工\":20}}", "edits": "INVALID"}
+{"id": "M042", "direct_raw": "104", "direct": 104, "edits_raw": "{\"面料\":22}", "edits": {"面料": 22}}
+{"id": "M043", "direct_raw": "37", "direct": 37, "edits_raw": "{\"上线\":12}", "edits": {"上线": 12}}
+{"id": "M044", "direct_raw": "118", "direct": 118, "edits_raw": "{\"场次\":12,\"预留\":24,\"总票\":110}", "edits": {"场次": 12, "预留": 24, "总票": 110}}
+{"id": "M045", "direct_raw": "55", "direct": 55, "edits_raw": "{\"工作人员\":12,\"餐盒\":50}", "edits": {"工作人员": 12, "餐盒": 50}}
+{"id": "M046", "direct_raw": "102", "direct": 102, "edits_raw": "{\"场次\":12,\"预留\":20}", "edits": {"场次": 12, "预留": 20}}
+{"id": "M047", "direct_raw": "108", "direct": 108, "edits_raw": "{\"场次\":11,\"普通票\":87}", "edits": {"场次": 11, "普通票": 87}}

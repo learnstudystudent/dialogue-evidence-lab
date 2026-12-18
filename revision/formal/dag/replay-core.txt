@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Effect.lean C0279DF9F58A9E8298A9E630E3F56EC79603072DF9AA147E7E6985671AEDEAB8
+replaying Effect
+Recover.lean 5F48EA037A5DDAD5C9D1B2398D42154CB8C503403512475930011B4F7B03CD1F
+replaying Recover
+Criterion.lean 7893A0A3276ACB3E4EB1DEC5F259E6D433640360F6D5F59F3F6B20544041BBB4
+'Effect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Criterion
+Observe.lean 50F3C51D78250720DD6E38C8508C3D1913F6CF35B4C3659BD4B76F32F4E0CC48
+'Effect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Observe
+Direct.lean DFCF0087A0EAEDA4DDB4FA4AB0CE202716D9E8B2D3CAC17CF9E634124E3B125A
+replaying Direct
+Structural.lean A339EB6920C7F599A1CC6C81AB7C4B8D2C96770321940BE6F17D608EC0939106
+'Effect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Structural
+Realize.lean 5BDFC2031F9E5F406374E3204AB421BF1164705FAFB55C8729BCF325EA474503
+'Effect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Realize
+PASS

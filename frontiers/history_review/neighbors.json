@@ -1,0 +1,332 @@
+{
+  "disjoint": {
+    "capped_by_B_words": {
+      "B": {
+        "all": 66,
+        "any": 145,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 8980,
+        "words": 145803
+      },
+      "P": {
+        "all": 133,
+        "any": 229,
+        "gain_over_B": 86,
+        "loss_to_B": 19,
+        "spans": 8646,
+        "words": 114942
+      },
+      "W": {
+        "all": 132,
+        "any": 228,
+        "gain_over_B": 86,
+        "loss_to_B": 20,
+        "spans": 8628,
+        "words": 114946
+      }
+    },
+    "ten_spans": {
+      "B": {
+        "all": 66,
+        "any": 145,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 8980,
+        "words": 145803
+      },
+      "P": {
+        "all": 137,
+        "any": 235,
+        "gain_over_B": 90,
+        "loss_to_B": 19,
+        "spans": 8980,
+        "words": 120802
+      },
+      "W": {
+        "all": 137,
+        "any": 235,
+        "gain_over_B": 90,
+        "loss_to_B": 19,
+        "spans": 8980,
+        "words": 120802
+      }
+    },
+    "turns": 898
+  },
+  "intersect": {
+    "capped_by_B_words": {
+      "B": {
+        "all": 244,
+        "any": 502,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 28680,
+        "words": 427263
+      },
+      "P": {
+        "all": 655,
+        "any": 995,
+        "gain_over_B": 467,
+        "loss_to_B": 56,
+        "spans": 27112,
+        "words": 345508
+      },
+      "W": {
+        "all": 653,
+        "any": 993,
+        "gain_over_B": 465,
+        "loss_to_B": 56,
+        "spans": 27035,
+        "words": 345598
+      }
+    },
+    "ten_spans": {
+      "B": {
+        "all": 244,
+        "any": 502,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 28680,
+        "words": 427263
+      },
+      "P": {
+        "all": 673,
+        "any": 1026,
+        "gain_over_B": 485,
+        "loss_to_B": 56,
+        "spans": 28680,
+        "words": 371466
+      },
+      "W": {
+        "all": 673,
+        "any": 1026,
+        "gain_over_B": 485,
+        "loss_to_B": 56,
+        "spans": 28680,
+        "words": 371466
+      }
+    },
+    "turns": 2868
+  },
+  "main": {
+    "capped_by_B_words": {
+      "B": {
+        "all": 310,
+        "any": 647,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 37660,
+        "words": 573066
+      },
+      "P": {
+        "all": 788,
+        "any": 1224,
+        "gain_over_B": 553,
+        "loss_to_B": 75,
+        "spans": 35758,
+        "words": 460450
+      },
+      "W": {
+        "all": 785,
+        "any": 1221,
+        "gain_over_B": 551,
+        "loss_to_B": 76,
+        "spans": 35663,
+        "words": 460544
+      }
+    },
+    "ten_spans": {
+      "B": {
+        "all": 310,
+        "any": 647,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 37660,
+        "words": 573066
+      },
+      "P": {
+        "all": 810,
+        "any": 1261,
+        "gain_over_B": 575,
+        "loss_to_B": 75,
+        "spans": 37660,
+        "words": 492268
+      },
+      "W": {
+        "all": 810,
+        "any": 1261,
+        "gain_over_B": 575,
+        "loss_to_B": 75,
+        "spans": 37660,
+        "words": 492268
+      }
+    },
+    "turns": 3766
+  },
+  "multi": {
+    "capped_by_B_words": {
+      "B": {
+        "all": 28,
+        "any": 365,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 16030,
+        "words": 242070
+      },
+      "P": {
+        "all": 123,
+        "any": 559,
+        "gain_over_B": 99,
+        "loss_to_B": 4,
+        "spans": 15231,
+        "words": 196097
+      },
+      "W": {
+        "all": 122,
+        "any": 558,
+        "gain_over_B": 99,
+        "loss_to_B": 5,
+        "spans": 15185,
+        "words": 196124
+      }
+    },
+    "ten_spans": {
+      "B": {
+        "all": 28,
+        "any": 365,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 16030,
+        "words": 242070
+      },
+      "P": {
+        "all": 125,
+        "any": 576,
+        "gain_over_B": 101,
+        "loss_to_B": 4,
+        "spans": 16030,
+        "words": 209477
+      },
+      "W": {
+        "all": 125,
+        "any": 576,
+        "gain_over_B": 101,
+        "loss_to_B": 4,
+        "spans": 16030,
+        "words": 209477
+      }
+    },
+    "turns": 1603
+  },
+  "no_previous_source": {
+    "capped_by_B_words": {
+      "B": {
+        "all": 0,
+        "any": 0,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 0,
+        "words": 0
+      },
+      "P": {
+        "all": 0,
+        "any": 0,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 0,
+        "words": 0
+      },
+      "W": {
+        "all": 0,
+        "any": 0,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 0,
+        "words": 0
+      }
+    },
+    "ten_spans": {
+      "B": {
+        "all": 0,
+        "any": 0,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 0,
+        "words": 0
+      },
+      "P": {
+        "all": 0,
+        "any": 0,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 0,
+        "words": 0
+      },
+      "W": {
+        "all": 0,
+        "any": 0,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 0,
+        "words": 0
+      }
+    },
+    "turns": 0
+  },
+  "single": {
+    "capped_by_B_words": {
+      "B": {
+        "all": 282,
+        "any": 282,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 21630,
+        "words": 330996
+      },
+      "P": {
+        "all": 665,
+        "any": 665,
+        "gain_over_B": 454,
+        "loss_to_B": 71,
+        "spans": 20527,
+        "words": 264353
+      },
+      "W": {
+        "all": 663,
+        "any": 663,
+        "gain_over_B": 452,
+        "loss_to_B": 71,
+        "spans": 20478,
+        "words": 264420
+      }
+    },
+    "ten_spans": {
+      "B": {
+        "all": 282,
+        "any": 282,
+        "gain_over_B": 0,
+        "loss_to_B": 0,
+        "spans": 21630,
+        "words": 330996
+      },
+      "P": {
+        "all": 685,
+        "any": 685,
+        "gain_over_B": 474,
+        "loss_to_B": 71,
+        "spans": 21630,
+        "words": 282791
+      },
+      "W": {
+        "all": 685,
+        "any": 685,
+        "gain_over_B": 474,
+        "loss_to_B": 71,
+        "spans": 21630,
+        "words": 282791
+      }
+    },
+    "turns": 2163
+  }
+}

@@ -1,0 +1,50 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+FieldCriterion.lean sha256=04b8464bf6e833a84621cc728aba436324e8984edb8aa79e302afa36b006c188
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FieldCriterion
+Model.lean sha256=45f663201c70cd9970be34bb624a9a651a73081f1950e4d2ff70b82a95f44364
+replaying Model
+Orders.lean sha256=adc90d3405b42781dd0f541248b7bb2b434823e737a6dfc3ee9374cc35f23b5b
+replaying Orders
+Extension.lean sha256=a66f586d3a1749efd227f05ef01e291d5cfacc255c6235413bdc464e7926b25d
+replaying Extension
+Singles.lean sha256=4c5931b4d42d4efa27130fb967f40569778a5eb7baa0d7484281b5e04a427c70
+'Batch.singleton_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Singles
+Pairs.lean sha256=4cc44390e6864653ff86cd7cbff20aa989666e3090e1d9968853d85200799942
+'Batch.rank_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pairs
+Count.lean sha256=ccc732875dc3991c41ce23905cc1adeb0af6e2fd3ed24aa094145ce839458da4
+'Batch.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Count
+Exact.lean sha256=3b86aaad54e026dd9c7a0d43e0c0075e5866700f506852c37c388a6b39a8891d
+'Batch.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exact
+Structure.lean sha256=0035e456a391928f1ab79bc41a579f7bf6ef83bf82817cc00829547124a6594b
+'Batch.Structural.project_valid' depends on axioms: [propext, Quot.sound]
+'Batch.Structural.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.expand_acyclic' depends on axioms: [propext, Quot.sound]
+replaying Structure
+Answers.lean sha256=a829cc1d9155ebd1e184c109a639233e52d3677e77babefb8742d75756f5cbc7
+'Batch.Structural.raw_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Answers
+TwoBatch.lean sha256=70bd4066a8607be156c3170d3e213fe27026f02933f76c6b7f97ed5c2a027010
+'Batch.Structural.two_batch_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.one_batch_cost' depends on axioms: [propext, Quot.sound]
+'Batch.Structural.one_batch_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.exact_two_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwoBatch
+RealBatch.lean sha256=060b36e4b6d4b5ed86cf4ff8e4de34088181e9f2d002487d905568e601e75f29
+'Batch.RealBatch.two_batch_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.RealBatch.one_batch_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.RealBatch.exact_two_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RealBatch
+PASS modules=12 axiom_reports=24

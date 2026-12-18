@@ -1,0 +1,116 @@
+{
+  "examples": "pass",
+  "affine": {
+    "systems": 400,
+    "evaluated_sets": 8518,
+    "marked_products": 6631,
+    "minimal_sets": 348
+  },
+  "reduction": [
+    {
+      "clauses": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "equations": 34,
+      "actions": 11,
+      "conflicts": 3,
+      "checked_legal_sets": 864,
+      "satisfying_assignments": 1,
+      "distinguishing_sets": 19,
+      "min_actions": 6,
+      "cheapest_witnesses": 3
+    },
+    {
+      "clauses": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "equations": 64,
+      "actions": 20,
+      "conflicts": 6,
+      "checked_legal_sets": 186624,
+      "satisfying_assignments": 0,
+      "distinguishing_sets": 0,
+      "min_actions": null,
+      "cheapest_witnesses": 0
+    },
+    {
+      "clauses": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "equations": 64,
+      "actions": 20,
+      "conflicts": 6,
+      "checked_legal_sets": 186624,
+      "satisfying_assignments": 2,
+      "distinguishing_sets": 80,
+      "min_actions": 10,
+      "cheapest_witnesses": 4
+    },
+    {
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ]
+      ],
+      "equations": 64,
+      "actions": 20,
+      "conflicts": 6,
+      "checked_legal_sets": 186624,
+      "satisfying_assignments": 6,
+      "distinguishing_sets": 216,
+      "min_actions": 10,
+      "cheapest_witnesses": 12
+    },
+    {
+      "clauses": [
+        [
+          1,
+          -1,
+          2
+        ],
+        [
+          1,
+          2,
+          -2
+        ]
+      ],
+      "equations": 64,
+      "actions": 20,
+      "conflicts": 6,
+      "checked_legal_sets": 186624,
+      "satisfying_assignments": 4,
+      "distinguishing_sets": 192,
+      "min_actions": 10,
+      "cheapest_witnesses": 9
+    }
+  ]
+}

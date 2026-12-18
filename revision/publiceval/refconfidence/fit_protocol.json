@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-15T19:52:31.191557+00:00",
+  "protocol": {
+    "plan_sha256": "8c7cc4126e0dfd46e2e40c6134933f95b1ac620415895a9073999bce58deab10",
+    "code_sha256": "f9bd763236bea80b1b06ef41c3939a55acaf4b5d8d578515bcfef3b39b25b346",
+    "categorical": [
+      "slot",
+      "winner",
+      "runner",
+      "previous",
+      "past_action"
+    ],
+    "target": "binary exact action match against the OOF prefix argmax",
+    "rows": "all actions, including all NONE; no subsampling",
+    "saved_decimals": 12
+  }
+}

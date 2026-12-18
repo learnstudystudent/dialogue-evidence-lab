@@ -1,0 +1,11 @@
+{
+  "tables": 2780,
+  "fibers": 2373,
+  "cases": 7119,
+  "nonzero": 22,
+  "all_rival_comparisons": 1712020,
+  "sharp_examples": 4,
+  "random_cases": 400,
+  "max_nodes": 5,
+  "midpoint_improvements": 13
+}

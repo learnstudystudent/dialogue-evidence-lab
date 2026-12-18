@@ -1,0 +1,40 @@
+PASS experiments/phase3/audit.py
+PASS -m experiments.strong.infer --verify-only
+PASS experiments/crosswoz/audit.py
+PASS -m experiments.strong.requests4 --verify-only
+PASS -m publiceval.slots.audit
+PASS -m publiceval.baselines.audit
+PASS -m phase3.score
+PASS -m phase3.confirm_experiment
+PASS -m phase3.direction
+PASS -m phase3.build_audit
+PASS -m phase3.risk_experiment
+PASS -m phase3.validate_history --full
+PASS -m phase3.suite --full
+PASS verify_phase2.py
+PASS research/probes/check.py
+PASS research/probes/check_batches.py
+PASS review/batch-audit/audit.py
+PASS review/affine-prior/check.py
+PASS review/antichain/check.py
+PASS review/antichain/check_engine.py
+PASS review/calibration/check.py
+PASS review/calibration/check_engine.py
+PASS review/marked/check_confirm.py
+PASS review/marked/check_examples.py
+PASS review/marked/check_exceptions.py
+PASS review/marked/check_projection.py
+PASS -m phase3.coverage
+PASS -m publiceval.score
+PASS -m publiceval.tolerance
+PASS -m publiceval.slot_score
+PASS -m publiceval.replicate
+PASS -m publiceval.compare
+PASS -m publiceval.referral_score
+PASS -m publiceval.referral_groups
+PASS -m publiceval.refcompare
+PASS -m publiceval.fragility
+PASS -m publiceval.referrals.audit
+PASS -m publiceval.refconfidence.audit
+PASS -m publiceval.multiwoz.audit
+PASS 39 checks. full=True independent=True public=True

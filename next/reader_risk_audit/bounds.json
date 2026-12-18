@@ -1,0 +1,33 @@
+{
+  "result_sha256": "80a20e577e849bac8dabfcf8e4c5c5d44cd0aba3c5b32552ff870f7dc54ef718",
+  "source_sha256": "b237779980916e712901350a16c821bfbc6e5ec01fc0b2275775a90338eeed45",
+  "tree_sha256": "daab8950b225210f84ea2b41c53abaca431f3153ba7370b1c8ac88a574516dcf",
+  "datasets": {
+    "quac": {
+      "turns": 6354,
+      "nonzero_mass": 6354,
+      "checked_exact_bounds": 6354,
+      "checked_joint_optimality": 6354,
+      "checked_pure_regret": 6354,
+      "certified_by_integer_rounding": 3645,
+      "positive_mixed_risk": 2711,
+      "nontrivial_support": 2710,
+      "defender_masks": 10348,
+      "opponent_masks": 10354,
+      "value_programs": 22405
+    },
+    "coqa": {
+      "turns": 7483,
+      "nonzero_mass": 7483,
+      "checked_exact_bounds": 7483,
+      "checked_joint_optimality": 7483,
+      "checked_pure_regret": 7483,
+      "certified_by_integer_rounding": 2583,
+      "positive_mixed_risk": 4904,
+      "nontrivial_support": 4903,
+      "defender_masks": 17131,
+      "opponent_masks": 17134,
+      "value_programs": 28761
+    }
+  }
+}

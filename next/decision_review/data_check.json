@@ -1,0 +1,186 @@
+{
+  "heldout_as_candidate_negatives": {
+    "dmv": {
+      "groups": 91123,
+      "items": 68505
+    },
+    "ssa": {
+      "groups": 30418,
+      "items": 22884
+    },
+    "studentaid": {
+      "groups": 41704,
+      "items": 31186
+    },
+    "va": {
+      "groups": 52182,
+      "items": 39168
+    }
+  },
+  "index": {
+    "documents": 488,
+    "positions": 35659,
+    "positions_without_regex_words": 74
+  },
+  "shared_unique": {
+    "chat_ids": {
+      "common": 0,
+      "train": 3474,
+      "validation": 661
+    },
+    "chats": {
+      "common": 0,
+      "train": 3474,
+      "validation": 661
+    },
+    "current_users": {
+      "common": 152,
+      "train": 15662,
+      "validation": 3108
+    },
+    "doc_contents": {
+      "common": 236,
+      "train": 402,
+      "validation": 272
+    },
+    "full_prefixes": {
+      "common": 2,
+      "train": 19307,
+      "validation": 3764
+    },
+    "gold_contents": {
+      "common": 1768,
+      "train": 8880,
+      "validation": 2659
+    },
+    "gold_docs": {
+      "common": 237,
+      "train": 415,
+      "validation": 273
+    },
+    "gold_positions": {
+      "common": 1736,
+      "train": 11022,
+      "validation": 3012
+    }
+  },
+  "train": {
+    "dmv": {
+      "close_only_features": 0,
+      "feature_cells_checked": 30480254,
+      "group_candidates": 1729215,
+      "group_positive": 3962,
+      "item_candidates": 641272,
+      "item_positive": 7356,
+      "kept_group_negative": 215825,
+      "kept_item_negative": 158683,
+      "questions": 5527
+    },
+    "ssa": {
+      "close_only_features": 0,
+      "feature_cells_checked": 27349800,
+      "group_candidates": 1560765,
+      "group_positive": 2464,
+      "item_candidates": 583877,
+      "item_positive": 4275,
+      "kept_group_negative": 194745,
+      "kept_item_negative": 144716,
+      "questions": 4514
+    },
+    "studentaid": {
+      "close_only_features": 0,
+      "feature_cells_checked": 20530204,
+      "group_candidates": 1166745,
+      "group_positive": 2515,
+      "item_candidates": 434034,
+      "item_positive": 3863,
+      "kept_group_negative": 145828,
+      "kept_item_negative": 107670,
+      "questions": 3665
+    },
+    "total": {
+      "close_only_features": 0,
+      "feature_cells_checked": 110790785,
+      "group_candidates": 6302286,
+      "group_negative_rate": 0.12499445,
+      "group_positive": 12839,
+      "item_candidates": 2345766,
+      "item_negative_rate": 0.25014471,
+      "item_positive": 22203,
+      "kept_group_negative": 786146,
+      "kept_item_negative": 581227,
+      "questions": 19332
+    },
+    "va": {
+      "close_only_features": 0,
+      "feature_cells_checked": 32430527,
+      "group_candidates": 1845561,
+      "group_positive": 3898,
+      "item_candidates": 686583,
+      "item_positive": 6709,
+      "kept_group_negative": 229748,
+      "kept_item_negative": 170158,
+      "questions": 5626
+    }
+  },
+  "validation": {
+    "dmv": {
+      "close_only_features": 0,
+      "feature_cells_checked": 24706302,
+      "group_candidates": 312738,
+      "group_positive": 667,
+      "item_candidates": 116117,
+      "item_positive": 1271,
+      "questions": 967
+    },
+    "ssa": {
+      "close_only_features": 1,
+      "direct_sum_roundoff_column_65": 1,
+      "feature_cells_checked": 25904574,
+      "group_candidates": 327906,
+      "group_positive": 540,
+      "item_candidates": 122503,
+      "item_positive": 971,
+      "questions": 982
+    },
+    "studentaid": {
+      "close_only_features": 2,
+      "direct_sum_roundoff_column_31": 2,
+      "feature_cells_checked": 18870414,
+      "group_candidates": 238866,
+      "group_positive": 530,
+      "item_candidates": 88919,
+      "item_positive": 761,
+      "questions": 733
+    },
+    "total": {
+      "close_only_features": 3,
+      "direct_sum_roundoff_column_31": 2,
+      "direct_sum_roundoff_column_65": 1,
+      "feature_cells_checked": 98001633,
+      "group_candidates": 1240527,
+      "group_positive": 2410,
+      "item_candidates": 461979,
+      "item_positive": 4094,
+      "questions": 3766
+    },
+    "va": {
+      "close_only_features": 0,
+      "feature_cells_checked": 28520343,
+      "group_candidates": 361017,
+      "group_positive": 673,
+      "item_candidates": 134440,
+      "item_positive": 1091,
+      "questions": 1084
+    }
+  },
+  "validation_rows": {
+    "all_spans_seen": 1619,
+    "exact_doc_id_seen": 1948,
+    "other_domain_same_document_text": 0,
+    "other_domain_some_equal_span_text": 128,
+    "same_current_user_text": 506,
+    "same_entire_prefix": 2,
+    "some_span_seen": 1627
+  }
+}

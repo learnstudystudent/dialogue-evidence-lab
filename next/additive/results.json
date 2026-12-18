@@ -1,0 +1,18 @@
+{
+  "seed": 142312,
+  "cases": 125,
+  "original_rational_checks": 83,
+  "very_large_scores": 42,
+  "improved_on_reweighting": 8,
+  "projected_gap_zero_after": 124,
+  "negative_raw_lower_bounds": 0,
+  "rejected_mutations": 12,
+  "stress": {
+    "n": 44,
+    "K": 14,
+    "largest_cost_bits": 210,
+    "max_pareto_entries": 57,
+    "spend_scaling": "10^50",
+    "common_loss": "0"
+  }
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the release and the original data and model sources that you use."
+title: "Dialogue Evidence Lab: Revision, clarification and budgeted evidence selection"
+type: software
+authors:
+  - name: "Dialogue Evidence Lab contributors"
+repository-code: "https://github.com/learnstudystudent/dialogue-evidence-lab"
+url: "https://github.com/learnstudystudent/dialogue-evidence-lab/releases/tag/v1.0.0"
+version: "1.0.0"
+date-released: 2026-12-18
+license: MIT
+keywords:
+  - natural language processing
+  - dialogue systems
+  - retrieval
+  - minimax regret
+  - formal verification

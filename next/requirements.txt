@@ -1,0 +1,16 @@
+# Windows x86-64, CPython 3.12.7. The default verify.py uses only the stdlib.
+# For CUDA 12.8 install torch==2.9.0 from the cu128 index FIRST (REPRODUCE.md).
+# The unqualified version below also accepts the installed 2.9.0+cu128 build.
+# Do not use this file for the separate 3.14.0 historical QuAC/CoQA environment.
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.5.1
+joblib==1.4.2
+threadpoolctl==3.5.0
+numba==0.60.0
+llvmlite==0.43.0
+torch==2.9.0
+transformers==5.4.0
+tokenizers==0.22.2
+safetensors==0.7.0
+huggingface-hub==1.8.0

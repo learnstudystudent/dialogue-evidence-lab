@@ -1,0 +1,216 @@
+{
+  "main_sha256_lf": "9e73e4169ce12d9fc1fbb729b4786101ef585d065259b135a2c2da2c4ecd3abc",
+  "decision_sha256_lf": "bdb2b8775ea78cafa5f5d4bc083763b64843e5438f57d6c606e61f26064888c9",
+  "audit_sha256_lf": "e43c731dd02401ffb893d51404e5525b7cd741eda7f9fb47b1fdcdbfd41002f8",
+  "encoder": {
+    "passages": {
+      "checked": 31,
+      "max_absolute_error": 1.73225998878479e-07
+    },
+    "utterances": {
+      "checked": 31,
+      "max_absolute_error": 1.6763806343078613e-07
+    }
+  },
+  "ranking": {
+    "prefixes": 63,
+    "centers_each": 8,
+    "max_absolute_score_error": 1.4210854715202004e-14
+  },
+  "ten": {
+    "complete": {
+      "BM.B.raw": 310,
+      "BM.B.W": 810,
+      "BM.B.F3": 963,
+      "BM.B.L3": 458,
+      "BM.B.F10": 995,
+      "BM.B.F5": 1157,
+      "H.B.F3": 1075,
+      "H.B.F5": 1203,
+      "held_out.D": 1801,
+      "held_out.I": 1747,
+      "pooled.D": 1852,
+      "pooled.I": 1798
+    },
+    "contrasts": {
+      "H.B.F3_vs_BM.B.F3": {
+        "win": 293,
+        "loss": 181,
+        "net": 112,
+        "difference_pp": 2.973978,
+        "ci95_pp": [
+          1.802517,
+          4.133339
+        ]
+      },
+      "H.B.F3_vs_BM.B.F5": {
+        "win": 353,
+        "loss": 435,
+        "net": -82,
+        "difference_pp": -2.177377,
+        "ci95_pp": [
+          -3.670954,
+          -0.684332
+        ]
+      },
+      "H.B.F5_vs_BM.B.F5": {
+        "win": 331,
+        "loss": 285,
+        "net": 46,
+        "difference_pp": 1.221455,
+        "ci95_pp": [
+          -0.105543,
+          2.527965
+        ]
+      },
+      "H.B.F5_vs_H.B.F3": {
+        "win": 300,
+        "loss": 172,
+        "net": 128,
+        "difference_pp": 3.398832,
+        "ci95_pp": [
+          2.230471,
+          4.561242
+        ]
+      },
+      "held_out.D_vs_H.B.F5": {
+        "win": 791,
+        "loss": 193,
+        "net": 598,
+        "difference_pp": 15.878917,
+        "ci95_pp": [
+          14.228279,
+          17.539705
+        ]
+      },
+      "held_out.I_vs_H.B.F5": {
+        "win": 743,
+        "loss": 199,
+        "net": 544,
+        "difference_pp": 14.445035,
+        "ci95_pp": [
+          12.833493,
+          16.026713
+        ]
+      },
+      "pooled.D_vs_H.B.F5": {
+        "win": 828,
+        "loss": 179,
+        "net": 649,
+        "difference_pp": 17.233139,
+        "ci95_pp": [
+          15.569154,
+          18.905214
+        ]
+      },
+      "pooled.I_vs_H.B.F5": {
+        "win": 780,
+        "loss": 185,
+        "net": 595,
+        "difference_pp": 15.799257,
+        "ci95_pp": [
+          14.14893,
+          17.418716
+        ]
+      }
+    }
+  },
+  "cap_F_words": {
+    "complete": {
+      "BM.B.raw": 288,
+      "BM.B.W": 779,
+      "BM.B.F3": 963,
+      "BM.B.L3": 431,
+      "BM.B.F10": 975,
+      "BM.B.F5": 1110,
+      "H.B.F3": 1041,
+      "H.B.F5": 1160,
+      "held_out.D": 1776,
+      "held_out.I": 1723,
+      "pooled.D": 1817,
+      "pooled.I": 1770
+    },
+    "contrasts": {
+      "H.B.F3_vs_BM.B.F3": {
+        "win": 269,
+        "loss": 191,
+        "net": 78,
+        "difference_pp": 2.071163,
+        "ci95_pp": [
+          0.95111,
+          3.183881
+        ]
+      },
+      "H.B.F3_vs_BM.B.F5": {
+        "win": 351,
+        "loss": 420,
+        "net": -69,
+        "difference_pp": -1.832183,
+        "ci95_pp": [
+          -3.273018,
+          -0.375121
+        ]
+      },
+      "H.B.F5_vs_BM.B.F5": {
+        "win": 334,
+        "loss": 284,
+        "net": 50,
+        "difference_pp": 1.327669,
+        "ci95_pp": [
+          0.0,
+          2.628156
+        ]
+      },
+      "H.B.F5_vs_H.B.F3": {
+        "win": 285,
+        "loss": 166,
+        "net": 119,
+        "difference_pp": 3.159851,
+        "ci95_pp": [
+          2.035958,
+          4.251352
+        ]
+      },
+      "held_out.D_vs_H.B.F5": {
+        "win": 801,
+        "loss": 185,
+        "net": 616,
+        "difference_pp": 16.356877,
+        "ci95_pp": [
+          14.715196,
+          18.005264
+        ]
+      },
+      "held_out.I_vs_H.B.F5": {
+        "win": 756,
+        "loss": 193,
+        "net": 563,
+        "difference_pp": 14.949549,
+        "ci95_pp": [
+          13.36146,
+          16.480095
+        ]
+      },
+      "pooled.D_vs_H.B.F5": {
+        "win": 828,
+        "loss": 171,
+        "net": 657,
+        "difference_pp": 17.445566,
+        "ci95_pp": [
+          15.805056,
+          19.074398
+        ]
+      },
+      "pooled.I_vs_H.B.F5": {
+        "win": 789,
+        "loss": 179,
+        "net": 610,
+        "difference_pp": 16.197557,
+        "ci95_pp": [
+          14.539183,
+          17.824377
+        ]
+      }
+    }
+  }
+}

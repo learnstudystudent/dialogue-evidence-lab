@@ -1,0 +1,191 @@
+{
+  "history": {
+    "all_low": {
+      "asked": 2393,
+      "corrections": 143,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 137,
+      "positive_asked": 1472,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1360,
+      "wrong": 9
+    },
+    "calibration": {
+      "active": {
+        "n": 209,
+        "q": 2.6872482299804688,
+        "rank": 199
+      },
+      "other": {
+        "n": 791,
+        "q": "-inf",
+        "rank": 732
+      }
+    },
+    "stop": {
+      "asked": 2393,
+      "corrections": 143,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 137,
+      "positive_asked": 1472,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1360,
+      "wrong": 9
+    },
+    "threshold": 2.6872482299804688,
+    "window": {
+      "asked": 2393,
+      "corrections": 143,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 137,
+      "positive_asked": 1472,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1360,
+      "wrong": 9
+    }
+  },
+  "last": {
+    "all_low": {
+      "asked": 2393,
+      "corrections": 143,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 137,
+      "positive_asked": 1472,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1360,
+      "wrong": 9
+    },
+    "calibration": {
+      "active": {
+        "n": 209,
+        "q": 2.6636219024658203,
+        "rank": 199
+      },
+      "other": {
+        "n": 791,
+        "q": "-inf",
+        "rank": 732
+      }
+    },
+    "stop": {
+      "asked": 2059,
+      "corrections": 139,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 81,
+      "positive_asked": 1138,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1259,
+      "wrong": 9
+    },
+    "stop_delta": {
+      "asked": {
+        "observed": -334,
+        "p025": -400,
+        "p975": -273
+      },
+      "wrong": {
+        "observed": 0,
+        "p025": 0,
+        "p975": 0
+      }
+    },
+    "threshold": 2.6636219024658203,
+    "window": {
+      "asked": 1993,
+      "corrections": 139,
+      "no_action_asked": 871,
+      "no_action_wrong": 0,
+      "over_three": 79,
+      "positive_asked": 1122,
+      "positive_wrong": 9,
+      "sessions_asked": 673,
+      "turns": 1212,
+      "wrong": 9
+    },
+    "window_delta": {
+      "asked": {
+        "observed": -400,
+        "p025": -470,
+        "p975": -336
+      },
+      "wrong": {
+        "observed": 0,
+        "p025": 0,
+        "p975": 0
+      }
+    }
+  },
+  "original_fixed_threshold": {
+    "asked": {
+      "observed": -53,
+      "p025": -72,
+      "p975": -36
+    },
+    "wrong": {
+      "observed": 0,
+      "p025": 0,
+      "p975": 0
+    }
+  },
+  "undo": {
+    "all_low": {
+      "asked": 2393,
+      "corrections": 143,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 137,
+      "positive_asked": 1472,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1360,
+      "wrong": 9
+    },
+    "calibration": {
+      "active": {
+        "n": 209,
+        "q": 2.6872482299804688,
+        "rank": 199
+      },
+      "other": {
+        "n": 791,
+        "q": "-inf",
+        "rank": 732
+      }
+    },
+    "stop": {
+      "asked": 2389,
+      "corrections": 143,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 137,
+      "positive_asked": 1468,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1358,
+      "wrong": 9
+    },
+    "threshold": 2.6872482299804688,
+    "window": {
+      "asked": 2389,
+      "corrections": 143,
+      "no_action_asked": 921,
+      "no_action_wrong": 0,
+      "over_three": 137,
+      "positive_asked": 1468,
+      "positive_wrong": 9,
+      "sessions_asked": 688,
+      "turns": 1358,
+      "wrong": 9
+    }
+  }
+}

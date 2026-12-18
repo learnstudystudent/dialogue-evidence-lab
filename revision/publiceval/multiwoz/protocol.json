@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-15T19:19:19.691152+00:00",
+  "protocol": {
+    "archives": "4284dced663173320aaafb1fc762ba7e85ae567132743459fc89fa21c1e748f5",
+    "svm_protocol_sha256": "1e5f081834f16c7b93fc52cf26474ca966eff2960ba9e52d7d635fb7b8a17b05",
+    "classifier_sha256": "344d13a6aac334cace44ba3694883ec4a5b38d8b91460c75429e58775533ca81",
+    "original_params_sha256": "4bd99d6074faab2c52efc2f609f3ae49c84c759c26978bc01ad79cb4663b5692",
+    "target": "current-user request union over frames.state.requested_slots",
+    "label_order": "sorted train vocabulary, including singleton labels",
+    "blind_inputs": "dialogue_id and turn index, current utterance and last system utterance",
+    "sampling": "retain any true positive, rank <= 2, or score >= -0.80; 1/20 others with weight 20",
+    "domain": "prefix of train label before first hyphen",
+    "seed": 97231,
+    "params": {
+      "loss": "log_loss",
+      "learning_rate": 0.065,
+      "max_iter": 135,
+      "max_leaf_nodes": 10,
+      "l2_regularization": 12.0,
+      "min_samples_leaf": 55,
+      "early_stopping": false,
+      "max_bins": 255,
+      "random_state": 97231
+    },
+    "categorical": [
+      "slot",
+      "family",
+      "top_slot",
+      "uncertain_slot"
+    ],
+    "easy_denom": 20,
+    "baseline": "absolute SVM score",
+    "confidence_decimals": 12,
+    "margin_decimals": 9
+  }
+}

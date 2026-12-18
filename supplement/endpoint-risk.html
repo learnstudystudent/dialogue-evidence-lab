@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三段只能选一段 · 对话证据实验</title>
+<style>
+:root{color-scheme:light dark;--viz-series-1:#28ac97;--rule:#70809066}
+*{box-sizing:border-box}
+body{font:1rem/1.65 system-ui,sans-serif;margin:6vh auto;max-width:48rem;padding:0 1rem}
+h1{letter-spacing:.03em;font-size:clamp(1.45rem,5vw,2rem);margin:.4em 0}
+.viz-row,.viz-grid{display:flex;gap:.6rem;margin:1.1rem 0;flex-wrap:wrap}
+button,.card{flex:auto;font:inherit;border:1px solid var(--rule);border-radius:.65rem;padding:.6rem;background:transparent;color:inherit}
+button{cursor:pointer}
+button[aria-pressed=true]{color:#fff;background:#006858;border-color:#006858}
+input{display:block;width:100%;margin:1rem auto 1.5rem;accent-color:#007466}
+output{font-weight:bold}
+table{width:100%;text-align:center;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:.6rem .15rem;border-bottom:1px solid var(--rule)}
+th{font-size:clamp(.78rem,2.9vw,1rem);font-weight:600}
+.viz-stat-value{font-size:1.65rem;font-weight:600}
+p{margin:1rem 0}
+a{color:inherit}
+</style>
+<body>
+<a href="../next/index.html">← 对话证据研究</a>
+<p>从三段中选一段，再拖动滑块。行和与列和保持不变，每个格子代表从行到列的一整块证据。只选一段时，只有它自己的对角格能得分。</p>
+<div id="endpoint-choice-731" lang="zh-CN">
+  <h1>三段只能选一段</h1>
+  <div class="text-small">固定两端总分 · 共 7 分</div>
+  <div class="viz-row">
+    <button type="button" class="btn" data-i="1" aria-pressed="false">第 1 段</button>
+    <button type="button" class="btn" data-i="2" aria-pressed="true">第 2 段</button>
+    <button type="button" class="btn" data-i="3" aria-pressed="false">第 3 段</button>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">第二段单独构成完整证据的分数
+      <output class="tabular-nums" id="endpoint-value-731">2 分</output>
+      <input type="range" class="form-range" min="0" max="3" step="0.25" value="2" aria-label="第二段单独构成证据的分数"/>
+    </label>
+  </div>
+  <table class="table table-sm tabular-nums">
+    <thead><tr><th scope="col">起点</th><th class="text-end" scope="col">止于 1</th><th class="text-end" scope="col">止于 2</th><th class="text-end" scope="col">止于 3</th><th class="text-end" scope="col">合计</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">第 1 段</th><td class="text-end" data-cell>1</td><td class="text-end" data-cell>1</td><td class="text-end" data-cell>2</td><th class="text-end">4</th></tr>
+      <tr><th scope="row">第 2 段</th><td class="text-end">—</td><td class="text-end" data-cell>2</td><td class="text-end" data-cell>1</td><th class="text-end">3</th></tr>
+      <tr><th scope="row">第 3 段</th><td class="text-end">—</td><td class="text-end">—</td><td class="text-end" data-cell>0</td><th class="text-end">0</th></tr>
+    </tbody>
+    <tfoot><tr><th scope="row">合计</th><th class="text-end">1</th><th class="text-end">3</th><th class="text-end">3</th><th class="text-end">7</th></tr></tfoot>
+  </table>
+  <div class="viz-grid" aria-live="polite">
+    <div class="card viz-stat"><div class="text-small">选中段得分</div><div class="viz-stat-value tabular-nums" data-now></div></div>
+    <div class="card viz-stat"><div class="text-small">与当前最好相差</div><div class="viz-stat-value tabular-nums" data-gap></div></div>
+    <div class="card viz-stat"><div class="text-small">所有配对中的最大差距</div><div class="viz-stat-value tabular-nums" data-risk></div></div>
+  </div>
+</div>
+<script>
+(()=>{
+  const root=document.getElementById('endpoint-choice-731');
+  const range=root.querySelector('input');
+  const buttons=root.querySelectorAll('[data-i]');
+  let pick=2;
+  function draw(){
+    const t=Number(range.value);
+    const values=[1,3-t,t,t,3-t,0];
+    const chosen=[0,3,5][pick-1];
+    root.querySelector('output').textContent=t+' 分';
+    buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(Number(btn.dataset.i)===pick)));
+    root.querySelectorAll('[data-cell]').forEach((cell,i)=>{
+      cell.textContent=String(values[i]);
+      cell.style.backgroundColor=i===chosen?'color-mix(in srgb, var(--viz-series-1) 24%, transparent)':'';
+      cell.style.fontWeight=i===chosen?'600':'400';
+      cell.setAttribute('aria-label',(i===chosen?'已选，':'')+values[i]+' 分');
+    });
+    root.querySelector('[data-now]').textContent=values[chosen]+' 分';
+    root.querySelector('[data-gap]').textContent=(Math.max(1,t)-values[chosen])+' 分';
+    root.querySelector('[data-risk]').textContent=[2,1,3][pick-1]+' 分';
+  }
+  buttons.forEach(btn=>btn.addEventListener('click',()=>{pick=Number(btn.dataset.i);draw()}));
+  range.addEventListener('input',draw);
+  draw();
+})();
+</script>
+<p>最后一项遍历所有允许的配对，显示固定选择比同条件下最佳选择最多少得几分。三个指标都按总分 7 计算。这个例子说明配对信息的作用，不能用来估计回答错误率。</p>
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "offline_review_sha256": "17f8eecf950c25bea0a2a5dc323d2bc24945596aba5401a1bfead7ea0d8ed880",
+  "inputs": {
+    "reader_risk/results.json": "80a20e577e849bac8dabfcf8e4c5c5d44cd0aba3c5b32552ff870f7dc54ef718",
+    "reader_risk/lock.json": "765296e7051138f56fd9034f37e03ce0ab3f889367ec2a205e8c32e92597ef5a",
+    "reader_risk_audit/bounds.json": "dcf0999e76cfabfd0f3e707beb109269ded4cec8814154379d4d6e52ac97f8d1",
+    "reader_risk_audit/fixed.py": "68964bcf21780f5a9174e70b56a73586cbc75b0774435bab7b2a86a657194f59",
+    "reader_risk_audit/bounds.py": "b237779980916e712901350a16c821bfbc6e5ec01fc0b2275775a90338eeed45",
+    "reader_risk_audit/verify_risk.py": "7b2f4822a928c2f6903d5b57064bfc3d631c38da308db3a8094909f384cd74dd",
+    "minimax/minimax.py": "88591e9ce8dcfdd9f8d656223d2578412a74cfab666cb0b0339bd1351ba57c01",
+    "robust/endpoints.py": "45ada6e67ba1cbfbe1035051fc2749dc603e48ded460f59cd0840201ee455661",
+    "decision/packing.py": "e72df71a042cf0de82406c5bc231a937ac9cb45721731dbc3bff43ac6aeca31a",
+    "robust_review/disjoint.py": "8c3dc9ce04beb6ab46e0f52b1572733107606ed2d8f92ebd2d99869a1a8238cc"
+  },
+  "datasets": {
+    "quac": {
+      "total": 6354,
+      "alternative_search": 2709,
+      "closed_equal_optimum": 2709,
+      "rechecked_witness": 2709,
+      "same_selection": 2709,
+      "different_selection": 0,
+      "nodes": 9811,
+      "branched": 2709,
+      "initial_bound_closed": 0,
+      "examined": 6717,
+      "integral_lower_bound": 3645,
+      "maximum_nodes": 68
+    },
+    "coqa": {
+      "total": 7483,
+      "alternative_search": 4900,
+      "closed_equal_optimum": 4900,
+      "rechecked_witness": 4900,
+      "same_selection": 4900,
+      "different_selection": 0,
+      "nodes": 45647,
+      "branched": 4900,
+      "initial_bound_closed": 0,
+      "examined": 26243,
+      "integral_lower_bound": 2583,
+      "maximum_nodes": 848
+    }
+  }
+}

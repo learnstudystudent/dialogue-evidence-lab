@@ -1,0 +1,31 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+FieldCriterion.lean sha256=04b8464bf6e833a84621cc728aba436324e8984edb8aa79e302afa36b006c188
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FieldCriterion
+Fixed.lean sha256=f86de7abe03b5d8ac661ca671e1a311a0216992042d465e0dbd7f8e4e552a8e6
+'Provenance.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Fixed
+Identify.lean sha256=3d08ab7427124aa13c308525ef2cde1afc0cd202e51f5ef18a9dbc6e5c2ac626
+'Provenance.one_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.nonroot_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.root_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Identify
+Propagation.lean sha256=813f83749bfe809b3d65dc93bce9053972aa4d96067fe242988a7cfad67dd9bf
+'Provenance.parent_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.trace_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.two_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Propagation
+RealProvenance.lean sha256=27ac214ae1f3777d1e59aab29a12aff7287b8f7b10d14f054e8c98680e933522
+'Provenance.RealProvenance.two_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.RealProvenance.all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RealProvenance
+PASS modules=5 axiom_reports=19

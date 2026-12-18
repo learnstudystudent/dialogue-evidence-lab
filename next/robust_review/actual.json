@@ -1,0 +1,81 @@
+{
+  "candidate_pair_bounds": 352,
+  "cap_F_words": {
+    "rules": {
+      "D": {
+        "hits": 1776,
+        "mean_nominal": 0.60380174,
+        "mean_worst": 0.602463948,
+        "total_cost": 435060
+      },
+      "I": {
+        "hits": 1723,
+        "mean_nominal": 0.567435542,
+        "mean_worst": 0.56340841,
+        "total_cost": 435318
+      },
+      "L": {
+        "hits": 1778,
+        "mean_nominal": 0.603517961,
+        "mean_worst": 0.602863327,
+        "total_cost": 434235
+      },
+      "M": {
+        "hits": 1738,
+        "mean_nominal": 0.59468247,
+        "mean_worst": 0.591406044,
+        "total_cost": 439287
+      }
+    },
+    "same_L_D": 3016,
+    "turns": 3766
+  },
+  "independent_mip_regret": 48,
+  "minimax_summary": {
+    "lower_regret_than": {
+      "D": 4,
+      "I": 11,
+      "L": 6,
+      "M": 11
+    },
+    "matches": 12,
+    "max_nodes": 15,
+    "max_positions": 127,
+    "max_rounds": 4,
+    "min_positions": 20,
+    "nodes_seen": 49,
+    "sha256_total_regret": "d4fbf5021ae66966f4367dd5bd48360994bf29ab9c06cff4c96417447e2fabd2",
+    "sum_rounds": 28
+  },
+  "regret_conditional_lp": 352,
+  "ten": {
+    "rules": {
+      "D": {
+        "hits": 1801,
+        "mean_nominal": 0.61607947,
+        "mean_worst": 0.615016733,
+        "total_cost": 483079
+      },
+      "I": {
+        "hits": 1747,
+        "mean_nominal": 0.578350094,
+        "mean_worst": 0.574447716,
+        "total_cost": 485619
+      },
+      "L": {
+        "hits": 1805,
+        "mean_nominal": 0.615873326,
+        "mean_worst": 0.61532415,
+        "total_cost": 481626
+      },
+      "M": {
+        "hits": 1777,
+        "mean_nominal": 0.60747327,
+        "mean_worst": 0.604706641,
+        "total_cost": 489765
+      }
+    },
+    "same_L_D": 3263,
+    "turns": 3766
+  }
+}

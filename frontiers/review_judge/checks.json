@@ -1,0 +1,11 @@
+{
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1"
+  },
+  "checks": {
+    "continuous_lp_orientation_symbol": 192,
+    "complete_verdict_posterior_dp": 586
+  }
+}

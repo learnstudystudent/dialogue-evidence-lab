@@ -1,0 +1,634 @@
+{
+  "ambiguous": 24,
+  "bootstrap": {
+    "q05": {
+      "evidence_minus_double_detection": {
+        "p025": -0.057143,
+        "p975": 0.027397,
+        "resamples": 10000
+      },
+      "evidence_minus_double_false_alarm": {
+        "p025": -0.862069,
+        "p975": -0.419355,
+        "resamples": 10000
+      },
+      "source_minus_model": {
+        "p025": 0.441667,
+        "p975": 0.625,
+        "resamples": 10000
+      }
+    },
+    "q15": {
+      "evidence_minus_double_detection": {
+        "p025": 0.33945,
+        "p975": 0.535088,
+        "resamples": 10000
+      },
+      "evidence_minus_double_false_alarm": {
+        "p025": -1.0,
+        "p975": -0.222222,
+        "resamples": 9987
+      },
+      "source_minus_model": {
+        "p025": 0.608333,
+        "p975": 0.816667,
+        "resamples": 10000
+      }
+    },
+    "q40": {
+      "evidence_minus_double_detection": {
+        "p025": -0.2,
+        "p975": 0.222222,
+        "resamples": 10000
+      },
+      "evidence_minus_double_false_alarm": {
+        "p025": -0.710843,
+        "p975": -0.44186,
+        "resamples": 10000
+      },
+      "source_minus_model": {
+        "p025": -0.166667,
+        "p975": 0.033333,
+        "resamples": 10000
+      }
+    }
+  },
+  "exact_all": {
+    "empty": 5,
+    "nearest": 59,
+    "q05": 29,
+    "q05_check": 3,
+    "q05_compact": 31,
+    "q05_compact_gate": 45,
+    "q05_gate": 44,
+    "q15": 7,
+    "q15_check": 3,
+    "q15_compact": 81,
+    "q15_compact_gate": 75,
+    "q15_gate": 27,
+    "q40": 101,
+    "q40_check": 23,
+    "q40_compact": 107,
+    "q40_compact_gate": 83,
+    "q40_gate": 81,
+    "source": 93
+  },
+  "groups": 24,
+  "models": {
+    "q05": {
+      "asked": 0,
+      "bad_tables": 79,
+      "exact": 29,
+      "good_tables": 29,
+      "hidden": 26,
+      "hidden_extra": 24,
+      "hidden_future": 10,
+      "hidden_invisible": 16,
+      "hidden_missing": 6,
+      "hidden_value": 2,
+      "invalid": 12,
+      "n": 120,
+      "policies": {
+        "discrepancy": {
+          "clean": 21,
+          "fp": 8,
+          "hidden_detected": 25,
+          "miss": 2,
+          "passed": 23,
+          "reviewed": 85,
+          "tp": 77
+        },
+        "double": {
+          "clean": 1,
+          "fp": 28,
+          "hidden_detected": 26,
+          "miss": 1,
+          "passed": 2,
+          "reviewed": 106,
+          "tp": 78
+        },
+        "either": {
+          "clean": 1,
+          "fp": 28,
+          "hidden_detected": 26,
+          "miss": 0,
+          "passed": 1,
+          "reviewed": 107,
+          "tp": 79
+        },
+        "evidence": {
+          "clean": 20,
+          "fp": 9,
+          "hidden_detected": 25,
+          "miss": 2,
+          "passed": 22,
+          "reviewed": 86,
+          "tp": 77
+        },
+        "mentions": {
+          "clean": 27,
+          "fp": 2,
+          "hidden_detected": 24,
+          "miss": 13,
+          "passed": 40,
+          "reviewed": 68,
+          "tp": 66
+        },
+        "pass_all": {
+          "clean": 29,
+          "fp": 0,
+          "hidden_detected": 0,
+          "miss": 79,
+          "passed": 108,
+          "reviewed": 0,
+          "tp": 0
+        },
+        "review_all": {
+          "clean": 0,
+          "fp": 29,
+          "hidden_detected": 26,
+          "miss": 0,
+          "passed": 0,
+          "reviewed": 108,
+          "tp": 79
+        }
+      },
+      "source_diagnoses": {
+        "future": 9,
+        "invisible": 14,
+        "not_pair": 37,
+        "now": 37,
+        "same_table": 23
+      },
+      "tables": 108,
+      "target_correct": 55,
+      "true_ask": 0
+    },
+    "q05_compact": {
+      "asked": 0,
+      "bad_tables": 74,
+      "exact": 31,
+      "good_tables": 31,
+      "hidden": 10,
+      "hidden_extra": 6,
+      "hidden_future": 2,
+      "hidden_invisible": 8,
+      "hidden_missing": 7,
+      "hidden_value": 0,
+      "invalid": 15,
+      "n": 120,
+      "policies": {
+        "discrepancy": {
+          "clean": 24,
+          "fp": 7,
+          "hidden_detected": 10,
+          "miss": 3,
+          "passed": 27,
+          "reviewed": 78,
+          "tp": 71
+        },
+        "double": {
+          "clean": 17,
+          "fp": 14,
+          "hidden_detected": 9,
+          "miss": 3,
+          "passed": 20,
+          "reviewed": 85,
+          "tp": 71
+        },
+        "either": {
+          "clean": 13,
+          "fp": 18,
+          "hidden_detected": 10,
+          "miss": 0,
+          "passed": 13,
+          "reviewed": 92,
+          "tp": 74
+        },
+        "evidence": {
+          "clean": 22,
+          "fp": 9,
+          "hidden_detected": 10,
+          "miss": 2,
+          "passed": 24,
+          "reviewed": 81,
+          "tp": 72
+        },
+        "mentions": {
+          "clean": 26,
+          "fp": 5,
+          "hidden_detected": 9,
+          "miss": 5,
+          "passed": 31,
+          "reviewed": 74,
+          "tp": 69
+        },
+        "pass_all": {
+          "clean": 31,
+          "fp": 0,
+          "hidden_detected": 0,
+          "miss": 74,
+          "passed": 105,
+          "reviewed": 0,
+          "tp": 0
+        },
+        "review_all": {
+          "clean": 0,
+          "fp": 31,
+          "hidden_detected": 10,
+          "miss": 0,
+          "passed": 0,
+          "reviewed": 105,
+          "tp": 74
+        }
+      },
+      "source_diagnoses": {
+        "future": 3,
+        "invisible": 9,
+        "not_pair": 40,
+        "now": 41,
+        "same_table": 27
+      },
+      "tables": 105,
+      "target_correct": 41,
+      "true_ask": 0
+    },
+    "q15": {
+      "asked": 0,
+      "bad_tables": 112,
+      "exact": 7,
+      "good_tables": 7,
+      "hidden": 48,
+      "hidden_extra": 48,
+      "hidden_future": 36,
+      "hidden_invisible": 12,
+      "hidden_missing": 0,
+      "hidden_value": 0,
+      "invalid": 1,
+      "n": 120,
+      "policies": {
+        "discrepancy": {
+          "clean": 4,
+          "fp": 3,
+          "hidden_detected": 48,
+          "miss": 1,
+          "passed": 5,
+          "reviewed": 114,
+          "tp": 111
+        },
+        "double": {
+          "clean": 0,
+          "fp": 7,
+          "hidden_detected": 26,
+          "miss": 50,
+          "passed": 50,
+          "reviewed": 69,
+          "tp": 62
+        },
+        "either": {
+          "clean": 0,
+          "fp": 7,
+          "hidden_detected": 48,
+          "miss": 0,
+          "passed": 0,
+          "reviewed": 119,
+          "tp": 112
+        },
+        "evidence": {
+          "clean": 4,
+          "fp": 3,
+          "hidden_detected": 48,
+          "miss": 1,
+          "passed": 5,
+          "reviewed": 114,
+          "tp": 111
+        },
+        "mentions": {
+          "clean": 7,
+          "fp": 0,
+          "hidden_detected": 48,
+          "miss": 8,
+          "passed": 15,
+          "reviewed": 104,
+          "tp": 104
+        },
+        "pass_all": {
+          "clean": 7,
+          "fp": 0,
+          "hidden_detected": 0,
+          "miss": 112,
+          "passed": 119,
+          "reviewed": 0,
+          "tp": 0
+        },
+        "review_all": {
+          "clean": 0,
+          "fp": 7,
+          "hidden_detected": 48,
+          "miss": 0,
+          "passed": 0,
+          "reviewed": 119,
+          "tp": 112
+        }
+      },
+      "source_diagnoses": {
+        "future": 33,
+        "invisible": 10,
+        "not_pair": 29,
+        "now": 43,
+        "same_table": 5
+      },
+      "tables": 119,
+      "target_correct": 55,
+      "true_ask": 0
+    },
+    "q15_compact": {
+      "asked": 4,
+      "bad_tables": 34,
+      "exact": 81,
+      "good_tables": 77,
+      "hidden": 4,
+      "hidden_extra": 3,
+      "hidden_future": 1,
+      "hidden_invisible": 3,
+      "hidden_missing": 1,
+      "hidden_value": 0,
+      "invalid": 5,
+      "n": 120,
+      "policies": {
+        "discrepancy": {
+          "clean": 56,
+          "fp": 21,
+          "hidden_detected": 4,
+          "miss": 1,
+          "passed": 57,
+          "reviewed": 54,
+          "tp": 33
+        },
+        "double": {
+          "clean": 7,
+          "fp": 70,
+          "hidden_detected": 3,
+          "miss": 5,
+          "passed": 12,
+          "reviewed": 99,
+          "tp": 29
+        },
+        "either": {
+          "clean": 4,
+          "fp": 73,
+          "hidden_detected": 4,
+          "miss": 0,
+          "passed": 4,
+          "reviewed": 107,
+          "tp": 34
+        },
+        "evidence": {
+          "clean": 51,
+          "fp": 26,
+          "hidden_detected": 4,
+          "miss": 1,
+          "passed": 52,
+          "reviewed": 59,
+          "tp": 33
+        },
+        "mentions": {
+          "clean": 65,
+          "fp": 12,
+          "hidden_detected": 3,
+          "miss": 16,
+          "passed": 81,
+          "reviewed": 30,
+          "tp": 18
+        },
+        "pass_all": {
+          "clean": 77,
+          "fp": 0,
+          "hidden_detected": 0,
+          "miss": 34,
+          "passed": 111,
+          "reviewed": 0,
+          "tp": 0
+        },
+        "review_all": {
+          "clean": 0,
+          "fp": 77,
+          "hidden_detected": 4,
+          "miss": 0,
+          "passed": 0,
+          "reviewed": 111,
+          "tp": 34
+        }
+      },
+      "source_diagnoses": {
+        "future": 1,
+        "invisible": 8,
+        "not_pair": 32,
+        "now": 22,
+        "same_table": 57
+      },
+      "tables": 111,
+      "target_correct": 85,
+      "true_ask": 4
+    },
+    "q40": {
+      "asked": 16,
+      "bad_tables": 19,
+      "exact": 101,
+      "good_tables": 85,
+      "hidden": 8,
+      "hidden_extra": 3,
+      "hidden_future": 0,
+      "hidden_invisible": 8,
+      "hidden_missing": 5,
+      "hidden_value": 0,
+      "invalid": 0,
+      "n": 120,
+      "policies": {
+        "discrepancy": {
+          "clean": 63,
+          "fp": 22,
+          "hidden_detected": 7,
+          "miss": 3,
+          "passed": 66,
+          "reviewed": 38,
+          "tp": 16
+        },
+        "double": {
+          "clean": 8,
+          "fp": 77,
+          "hidden_detected": 8,
+          "miss": 2,
+          "passed": 10,
+          "reviewed": 94,
+          "tp": 17
+        },
+        "either": {
+          "clean": 4,
+          "fp": 81,
+          "hidden_detected": 8,
+          "miss": 0,
+          "passed": 4,
+          "reviewed": 100,
+          "tp": 19
+        },
+        "evidence": {
+          "clean": 57,
+          "fp": 28,
+          "hidden_detected": 7,
+          "miss": 2,
+          "passed": 59,
+          "reviewed": 45,
+          "tp": 17
+        },
+        "mentions": {
+          "clean": 71,
+          "fp": 14,
+          "hidden_detected": 7,
+          "miss": 3,
+          "passed": 74,
+          "reviewed": 30,
+          "tp": 16
+        },
+        "pass_all": {
+          "clean": 85,
+          "fp": 0,
+          "hidden_detected": 0,
+          "miss": 19,
+          "passed": 104,
+          "reviewed": 0,
+          "tp": 0
+        },
+        "review_all": {
+          "clean": 0,
+          "fp": 85,
+          "hidden_detected": 8,
+          "miss": 0,
+          "passed": 0,
+          "reviewed": 104,
+          "tp": 19
+        }
+      },
+      "source_diagnoses": {
+        "future": 1,
+        "invisible": 12,
+        "not_pair": 29,
+        "now": 12,
+        "same_table": 66
+      },
+      "tables": 104,
+      "target_correct": 109,
+      "true_ask": 16
+    },
+    "q40_compact": {
+      "asked": 17,
+      "bad_tables": 13,
+      "exact": 107,
+      "good_tables": 90,
+      "hidden": 6,
+      "hidden_extra": 0,
+      "hidden_future": 0,
+      "hidden_invisible": 6,
+      "hidden_missing": 6,
+      "hidden_value": 0,
+      "invalid": 0,
+      "n": 120,
+      "policies": {
+        "discrepancy": {
+          "clean": 64,
+          "fp": 26,
+          "hidden_detected": 6,
+          "miss": 0,
+          "passed": 64,
+          "reviewed": 39,
+          "tp": 13
+        },
+        "double": {
+          "clean": 82,
+          "fp": 8,
+          "hidden_detected": 3,
+          "miss": 6,
+          "passed": 88,
+          "reviewed": 15,
+          "tp": 7
+        },
+        "either": {
+          "clean": 55,
+          "fp": 35,
+          "hidden_detected": 6,
+          "miss": 0,
+          "passed": 55,
+          "reviewed": 48,
+          "tp": 13
+        },
+        "evidence": {
+          "clean": 59,
+          "fp": 31,
+          "hidden_detected": 6,
+          "miss": 0,
+          "passed": 59,
+          "reviewed": 44,
+          "tp": 13
+        },
+        "mentions": {
+          "clean": 74,
+          "fp": 16,
+          "hidden_detected": 6,
+          "miss": 2,
+          "passed": 76,
+          "reviewed": 27,
+          "tp": 11
+        },
+        "pass_all": {
+          "clean": 90,
+          "fp": 0,
+          "hidden_detected": 0,
+          "miss": 13,
+          "passed": 103,
+          "reviewed": 0,
+          "tp": 0
+        },
+        "review_all": {
+          "clean": 0,
+          "fp": 90,
+          "hidden_detected": 6,
+          "miss": 0,
+          "passed": 0,
+          "reviewed": 103,
+          "tp": 13
+        }
+      },
+      "source_diagnoses": {
+        "future": 2,
+        "invisible": 12,
+        "not_pair": 29,
+        "now": 13,
+        "same_table": 64
+      },
+      "tables": 103,
+      "target_correct": 113,
+      "true_ask": 17
+    }
+  },
+  "n": 120,
+  "target_all": {
+    "empty": 55,
+    "nearest": 69,
+    "q05": 55,
+    "q05_check": 39,
+    "q05_compact": 41,
+    "q05_compact_gate": 45,
+    "q05_gate": 45,
+    "q15": 55,
+    "q15_check": 47,
+    "q15_compact": 85,
+    "q15_compact_gate": 75,
+    "q15_gate": 27,
+    "q40": 109,
+    "q40_check": 77,
+    "q40_compact": 113,
+    "q40_compact_gate": 83,
+    "q40_gate": 82,
+    "source": 101
+  }
+}

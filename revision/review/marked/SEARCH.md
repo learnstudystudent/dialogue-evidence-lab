@@ -1,0 +1,101 @@
+# 检索清单
+
+北京时间 2026 年 12 月 16 日。以下为本轮实际使用的英文查询。检索命中仅供筛选，证据以[对照记录](LITERATURE.md)所列原文位置为准。搜索引擎索引与预印本版本会变化。
+
+- `linear fractional transformation strictly triangular uncertainty LFT multi affine polynomials directed acyclic graph path product coefficient robust control monomials real uncertain parameters`
+- `multiaffine polynomial upper triangular LFT factorization path sum structured uncertainty strictly upper triangular linear fractional representation robust control`
+- `partial differential transfer function graph sensitivity multiple parameter changes linear circuits parametric fault diagnosis symbolic determinant multilinear transfer function products`
+- `fault detection discrete event system distinguishing test shortest costs paths observer controllable residual structural fault diagnosis directed acyclic linear system residual test shortest paths input design`
+- `linear switched systems realization formal power series word effect reachability observability Markov parameters fault distinguishability finite test shortest sequence order inputs`
+- `linear parameter-varying systems affine dependence Markov parameters perturbation decomposition fault diagnosis paths minimal distinguishability polytopic model`
+- `read-once algebraic branching program one edge per variable Jansen Qiao Sarma variable path product coefficients monomial dependence partial derivative PIT read once ABP`
+- `read once variable disjoint ABP read-once algebraic branching program RO-ABP single variable edge partial derivatives variable order canonical form path constant edges coefficient support monomial`
+- `'read-once' branching program 'monomial' coefficient unique path/read-once ABP read once determinantal representation Valiant diagonal matrix`
+- `DAG forbidden pairs path NP-complete pairs disjoint Kolman Koutecky path avoiding forbidden pairs or clauses NP-hard transitive ordered pdf`
+- `minimal nonzero sets Mobius transform support coalition games minimal winning coalition Harsanyi dividends nonzero monotonicity`
+- `multilinear polynomial minimal path sets minimal nonzero coefficients reliability structure function Mobius representation Marichal path sets`
+- `regular language constrained shortest path weighted DFA product graph one marked vertex at least one red edge Barrett formal language constrained path 2000 pdf`
+- `joint intervention replacement mechanisms linear structural equation soft intervention target coefficient perturbation change total effect graph propagation matrix causal anomalies shifts root cause DAG multiple interventions`
+- `causal model root cause decomposition mechanism shifts path specific effects causal contribution target change linear SEM modules signed contributions Shapley interventions`
+- `linear causal models mechanism change interventions difference matrix Sherman Morrison resolvent local mechanism coefficient changes additive direct indirect DAG total effect`
+- `fault detection graph edges transfer matrix multiple simultaneous link failure detection isolability structural detectability switching network topological perturbation difference walks`
+- `directed acyclic network multiple fault sensitivity linear algebra perturbed transfer matrix alternate paths structural fault detectability shortest path coefficients sum simultaneous edge failures`
+- `'fault' 'shortest path' active diagnosis distinguishing sequence discrete event systems sufficient input observability automaton minimum cost`
+- `Maurice Jansen Youming Qiao Sarma Deterministic Identity Testing of Read-Once Algebraic Branching Programs FSTTCS 2010 pdf site:arxiv.org OR site:drops.dagstuhl.de`
+- `path-constrained shortest path regular language automata product graph dynamic programming 2000 Barrett Jacob Marathe theorem 4 positively weighted proof graph pdf`
+- `Structural detectability of faults Ghosh Kara Ozay 'faulty walk' T detectability equivalent nonlinear networks follow-on studies 2026`
+- `site:arxiv.org fault detection causal link distinguishability paths multiple link failures structural distinguishability transfer function shortest path graph network perturbations`
+- `site:arxiv.org causal mechanism intervention distribution change comparisons Shapley causal mechanisms modified root cause distribution shifts Janzing Budhathoki`
+- `Petr Kolman Pangrac proof error revisited forbidden pairs halving path NP-complete correction disjoint Kovac DAG NP matching`
+- `path avoiding forbidden pairs revisited 2013 disjoint forbidden pairs matching DAG separated halving proof exact theorem arxiv`
+- `Path with forbidden pairs DAG pairwise disjoint pairs NP complete 3SAT proof variable assignment literature separated forbidden pairs`
+- `shortest regular-language constrained exact labels Barrett graph product paths theorem algorithm SIAM 2000 page 816 1`
+- `'read-once algebraic branching program' shortest path monomial minimum support nonzero edge field black-box partial variable product RO-ABP decomposition Jansen`
+- `'read-once algebraic branching programs' 'coefficient' 'path' unique constant monomial read variable once minimum degree identity test polynomial`
+- `minimum cost nonzero monomial polynomial algebraic branching programs sparse identity testing directed graph paths multilinear coefficients variable co-occurrence`
+- `'faulty walk' 'structured' finite dynamics edges fault minimum detection affine perturbations detectability active fault diagnosis shortest weighted walks causal DAG switchable systems`
+- `'minimal nonzero' 'Möbius transform' support multilinear polynomial Boolean function minimal true vectors monomials`
+- `site:arxiv.org causal effect decomposition path sum mechanism shift attribution change terms polynomial expansion SCM linear network perturbations interventions behavior change node mechanism`
+- `identity testing 'read-2' 'read-once' algebraic branching programs Jansen ordered variable edge appear sum multiple read-k ABP constant matrix rank read once representation`
+- `read-once algebraic branching programs closure under difference variable occurrence read-1 closure addition product subtraction identity testing counterexample coefficient partial derivative Hessian`
+- `'read-once' 'ABP' 'separation' sum of two read once algebraic branching programs closure properties variables read k Jansen Qiao Sarma alignment`
+- `On Closure Properties of Read Once Oblivious Algebraic Branching Programs 2026 read once matrix product definition ITCS coefficient matrix rank`
+- `minimum cost abductive explanation contrastive explanation hitting set duality prime implicants decisions Ignatiev Marques Silva shortest cut sufficient reason`
+- `'minimum cut' explanation XAI minimum sufficient reason decision diagrams graph classifiers variables cuts contrastive explanation`
+- `'minimum cut' abductive explanations minimum sufficient reasons branching programs read once variables graph prime implicant weighted path fixed inputs boolean circuit`
+- `minimum label cut star occurrence graph minimum color s t cut polynomial labels outgoing same vertex shared edge weighted paths label connected instances`
+- `network structural controllability observability minimum cut vertex blocking all paths target sensors structural security detectability minimum protection actuators min-cut vertices linear graph`
+- `minimum structural fault diagnostics test selection ambiguity minimum cut set distinguishability active diagnosis sensor allocation root cause graph diagnosis path coverage flow certificates`
+- `linear conjunctive queries resilience minimum s-t cut endogenous tuples capacity exogenous selection paths flow lemma Freire Gatterbauer Immerman Meliou 2015 arxiv`
+- `causality databases responsibility actual causes min cut flow linear queries endogenous tuples min contingency witness graph 2010 PDF`
+- `diagnosis minimal cut sets Boolean fault tree reachability minimum cuts diagnosis failure cause selection mincut structural network paths`
+- `site:arxiv.org structured linear systems generic security index 'minimum vertex cut' over sensors actuators perfectly undetectable minimum weighted vertex cut structural observability`
+- `site:arxiv.org 'minimum cut' 'fault detection' isolability sensor placement structural systems graph reachable links pairs diagnosis`
+- `read once branching programs certificates min weighted certificate zero polynomial kill variables shortest cut read-once algebraic branching program restrictions min-cut identity`
+- `sensor selection structural observability path min-cut input output decoupling structural rank maximum vertex disjoint paths linear system structured systems minimum separator structured transfer matrix proof pdf Dion Commault`
+- `site:arxiv.org max-flow min-cut 'structured' transfer matrix rank 'vertex-disjoint paths' dynamic network sensor placement network identifiability separators graphical`
+- `minimum test collection fault diagnosis distinguishability test cover minimum test cover approximation NP-hard faulty pairs separating pairs diagnostic testing Katona minimum test set`
+- `'minimum cost' 'fault diagnosis' observation selection minimum sensor mask discrete event systems NP-complete minimal test subset diagnosability distinguishability Yoo Lafortune sensor selection theorem pdf`
+- `'minimum hitting set' 'diagnosis' Reiter conflict set model-based diagnoses theory of diagnosis first principles 1987 theorem 4.4 pdf`
+- `minimum cut regular language reachability database resilience regular path query cut costs labels deleting all paths exogenous linear mincut SODA`
+- `site:arxiv.org "Resilience" "Regular Path Queries" regular language local four-legged min-cut Amarilli Gatterbauer path RPQs cuts`
+- `"resilience of regular path queries" local languages minimum weighted cut letter disjoint automata 2025 database`
+- `minimum label cut single occurrence automaton star labels weighted mincut resilience RPQ deletion flow cost correlated input labels`
+- `minimum vertex cover tripartite graph subdivision edge twice vertex cover plus m NP complete reduction pdf`
+- `length bounded minimum cut directed acyclic DAG minimum vertex cut 0 1 shortest path interdiction vertex cover Kolman Nebel shortest flow lengths hard`
+- `'length bounded cut' 2-budget 0/1 lengths directed vertex cut DAG short paths NP-hard tricolored graph Vertex Cover FPT parameters`
+- `minimum labelled cut directed automaton only two labels repeated once regular constrained shortest cut one occurrence of shared action 0 length reduction 3 partite vertex cover`
+- `site:arxiv.org resilience regular path queries one neutral symbol a epsilon cost path 0 or 1 four legged nonlocal edge deletion length bounded regular path query NPC`
+- `'Length-Bounded Cuts and Flows' 'vertex cover' tripartite 3-partite reduction five Baier node cut 5-length NP-hard DAG theorem 3.11`
+- `"length-bounded" "vertex cover" "tripartite" paths node cuts 5 terminal graph NP-hard 5 cuts`
+- `"vertex cover" "3-partite" 'length-bounded' 5-node-cut directed online cover DAG node cut NP-hard construction`
+- `"length-bounded" "tripartite" vertex cover 'source' path node cut hardness 5 DAG Kolman Baier Skutella`
+- `"length-bounded cut" "non-negative" "DAG" length 0 or 1 interdiction flow distances vertex path NP-hard short edges zero budget`
+- `'skew separator' 'NP-hard' two sources two sinks directed acyclic graph vertex cover tripartite terminals directed ordered multicut complexity`
+- `directed multicut directed acyclic graph vertex tripartite vertex cover 3 terminals two pairs directed vertex multicut reduction DAG linear cut NP-hard fixed terminals`
+- `Acyclic directed graph NP-hard 'Skew Multicut' 2 terminal pairs NP-hard adapted skew separator DAG linear cut two source sinks minimum cut proof`
+- `minimum vertex cover 3-partite graph reduction biclique directed three terminal linear cut NPR DAG vertex multicut in DAG 3 pairs NP hard directed acyclic tripartite Vertex Cover`
+- `site:arxiv.org NP-completeness minimum sufficient reason boolean monotone classifier decision circuit CNF vertex cover minimum abductive explanation contrastive reason branching programs`
+- `'length bounded cut' '0' '1' zero length edges constrained shortest path DAG min vertex deletion two arcs unit length hop constrained shared budget NP-hard`
+- `minimum certificate complexity monotone Boolean 2-DNF minimum sufficient reason graph Vertex Cover NP-hard 'explanations' formal feature 2 DNF monotone classifier`
+- `'minimum' 'monotone classifiers' 'vertex cover' AXp minimum hitting set monotone DNF graph classifier minimum sufficient reason NP-hard graphs`
+- `'minimum sufficient reason' vertex cover monotone DNF 'classifier' SAT abductive cardinality minimum explanation boolean circuit graph complexity`
+- `'label cuts' 'minimum label' paired edges shared head automata read once network interdiction length bound 'minimum cut' DAG resilience local`
+- `'minimum' 'certificate' 'monotone' 'vertex cover' 2-DNF positive shortest certificate Boolean function NP-hard monotone DNF singly switching variables`
+
+## 例外前驱与零长度路径补充查询
+
+- `"length-bounded cut" "zero" lengths parameterized complexity FPT directed graphs arcs 0 1 costs node`
+- `"length bounded cut" "zero-length" graph L-cut interdiction weighted FPT parameterized by number of length zero edges`
+- `"zero-length edges" parameterized complexity shortest path interdiction directed DAG FPT edge costs length-bounded cut`
+- `length bounded cuts weighted graph parameterized '0' weight length shortest path most vital edge FPT parameter edges DAG W[1] hardness Kolman`
+- `minimum length-bounded cut distance shortest paths number of exceptional vertices tractable 0-length edges weighted vertex cut parameterized by distance shortest path margin shared resources`
+- `label cut graph FPT number of shared edges labels multiple occurrences tractable shared variables zero cost DAG length limits`
+- `site:arxiv.org "length-bounded cut" "parameterized" distance to shortest path additive slack directed graph DAG Kolman cuts bounded excess weighted lengths`
+- `site:arxiv.org "shortest path most vital edges" parameterized additive shortest path length increase directed weighted DAG lengths vertices 0 1`
+- `site:arxiv.org "parameterized complexity" length-bounded cut zero-length edges costs graph interdiction DCNP length vertex cover directed FPT`
+- `"Zero-length" "length-bounded cut" vertex edges FPT path transversal slack DAG minimum zero-length vertex costs vertex cut`
+- `site:arxiv.org "shortest path interdiction" nonnegative arc lengths interdiction cuts FPT treewidth path length zero graph`
+- `parameterized complexity shortest path interdiction directed graph vertex costs increase d + 1 new shortest path restricted nodes edges minimum hops zero bounded cut problem`
+- `"Length-bounded cuts and flows" "shortest" length bounded cut equals distance edges shortest max flow 'shortest paths' Baier theorem distance site:page.math.tu-berlin.de`
+- `"minimum shortest path cut" "shortest paths" minimum cut shortest subgraph all shortest path edges blocker Dijkstra theorem node directed shortest distance +1 site:arxiv.org`

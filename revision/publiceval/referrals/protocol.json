@@ -1,0 +1,105 @@
+{
+  "utc": "2026-12-15T19:42:42.208998+00:00",
+  "protocol": {
+    "source": {
+      "data.py": "0d7c16ce57caed9400aae5bc1478a923f427494419fbcba56483f84f20730554",
+      "fit.py": "033d1ff8163b40c73cb2b34a3a9d404ea51b7520a0dbca662d6a6d88096a0675"
+    },
+    "evaluation_protocol": "428b38b6f0ccc65e6ddf6de981dd4333f74134590c721615b10af91d9760039f",
+    "archives": "4284dced663173320aaafb1fc762ba7e85ae567132743459fc89fa21c1e748f5",
+    "slots": [
+      "taxi-departure",
+      "taxi-destination",
+      "taxi-arriveby",
+      "taxi-leaveat"
+    ],
+    "seed": 60284,
+    "svm": {
+      "C": 4.0,
+      "dual": true,
+      "tol": 0.0001,
+      "max_iter": 6000,
+      "multi_class": "ovr"
+    },
+    "target": "frames.slots on every USER. NONE / LITERAL / COPY:source",
+    "vocabulary": "per slot [NONE, LITERAL, sorted training COPY strings]",
+    "local": [
+      [
+        "current",
+        "char",
+        2,
+        5,
+        3,
+        1.0
+      ],
+      [
+        "current",
+        "word",
+        1,
+        2,
+        2,
+        1.0
+      ]
+    ],
+    "prefix": [
+      [
+        "current",
+        "char",
+        2,
+        5,
+        3,
+        1.0
+      ],
+      [
+        "current",
+        "word",
+        1,
+        2,
+        2,
+        1.0
+      ],
+      [
+        "system",
+        "char",
+        2,
+        4,
+        4,
+        0.42
+      ],
+      [
+        "system",
+        "word",
+        1,
+        2,
+        3,
+        0.52
+      ],
+      [
+        "earlier_user",
+        "word",
+        1,
+        2,
+        4,
+        0.47
+      ],
+      [
+        "earlier_system",
+        "word",
+        1,
+        1,
+        4,
+        0.3
+      ],
+      [
+        "context",
+        "word",
+        1,
+        1,
+        3,
+        0.75
+      ]
+    ],
+    "confidence": "float32 difference between top two scores; argmax chooses first maximum",
+    "malformed_train": "stop on collision or malformed span; collapse duplicate actions"
+  }
+}

@@ -1,0 +1,28 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+IntervalCode.lean sha256=6fca3b1c06001e111284e70caf0e56453bbfb845204039962c29c0888ea611ce
+'IntervalCode.same_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.left_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.right_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.image_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.same_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.before_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.decode_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.marks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.count_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.minima_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.minima_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.minima_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.minima_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.encoded_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.block_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.extend_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.complete_iff_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.complete_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.complete_iff_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.hit_iff_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.minima_subset_of_same_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalCode.encode_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying IntervalCode
+PASS modules=1 axiom_reports=24

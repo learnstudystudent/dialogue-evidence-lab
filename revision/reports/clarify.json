@@ -1,0 +1,11 @@
+{
+  "fields": 4,
+  "edits": 256,
+  "forecasts": 171520,
+  "counts_by_number_of_possible_vectors": {
+    "1": 169948,
+    "2": 1548,
+    "3": 24
+  },
+  "seven_field_shared_outputs_and_independent_blocks": "PASS"
+}

@@ -1,0 +1,165 @@
+Python 3.12.7
+
+[unit] exit=0
+test_explicit_target_at_block_end_wins_for_descendants (engine.test_clarification.ClarificationTests.test_explicit_target_at_block_end_wins_for_descendants) ... ok
+test_exponential_count_is_not_expanded (engine.test_clarification.ClarificationTests.test_exponential_count_is_not_expanded) ... ok
+test_fully_shielded_and_equal_shifts_never_ask (engine.test_clarification.ClarificationTests.test_fully_shielded_and_equal_shifts_never_ask) ... ok
+test_nested_blocks_independent_even_with_identical_choices (engine.test_clarification.ClarificationTests.test_nested_blocks_independent_even_with_identical_choices) ... ok
+test_reject_invalid_edits_and_selections (engine.test_clarification.ClarificationTests.test_reject_invalid_edits_and_selections) ... ok
+test_shared_shift_exactly_two_joint_outcomes (engine.test_clarification.ClarificationTests.test_shared_shift_exactly_two_joint_outcomes) ... ok
+test_single_edit_consistency_and_empty_output (engine.test_clarification.ClarificationTests.test_single_edit_consistency_and_empty_output) ... ok
+test_zero_delta_can_be_a_real_choice (engine.test_clarification.ClarificationTests.test_zero_delta_can_be_a_real_choice) ... ok
+test_all_four_node_forests_canonical_and_lossless (engine.test_plan.PlanTests.test_all_four_node_forests_canonical_and_lossless) ... ok
+test_empty_and_oversized_budget (engine.test_plan.PlanTests.test_empty_and_oversized_budget) ... ok
+test_equal_assignment_shields_an_entire_subtree (engine.test_plan.PlanTests.test_equal_assignment_shields_an_entire_subtree) ... ok
+test_identical_values_different_intents (engine.test_plan.PlanTests.test_identical_values_different_intents) ... ok
+test_immutable_and_canonical (engine.test_plan.PlanTests.test_immutable_and_canonical) ... ok
+test_irrelevant_changes_do_not_leak (engine.test_plan.PlanTests.test_irrelevant_changes_do_not_leak) ... ok
+test_long_chain_is_iterative (engine.test_plan.PlanTests.test_long_chain_is_iterative) ... ok
+test_order_matters_exactly_when_anchors_can_compete (engine.test_plan.PlanTests.test_order_matters_exactly_when_anchors_can_compete) ... ok
+test_reject_inconsistent_snapshots (engine.test_plan.PlanTests.test_reject_inconsistent_snapshots) ... ok
+test_type_and_budget_errors (engine.test_plan.PlanTests.test_type_and_budget_errors) ... ok
+test_validate_even_unobserved_components (engine.test_plan.PlanTests.test_validate_even_unobserved_components) ... ok
+test_all_small_indices (theory.test_wire.WireTests.test_all_small_indices) ... ok
+test_executable (theory.test_wire.WireTests.test_executable) ... ok
+test_invalid (theory.test_wire.WireTests.test_invalid) ... ok
+test_cross_day (validation.test_dialogue.DialogueTests.test_cross_day) ... ok
+test_fixed_vs_relative (validation.test_dialogue.DialogueTests.test_fixed_vs_relative) ... ok
+test_malformed_and_unsupported (validation.test_dialogue.DialogueTests.test_malformed_and_unsupported) ... ok
+test_persistent_pin_and_replacement (validation.test_dialogue.DialogueTests.test_persistent_pin_and_replacement) ... ok
+test_same_values_same_single_edits_different_second_answers (validation.test_dialogue.DialogueTests.test_same_values_same_single_edits_different_second_answers) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.288s
+
+OK
+
+[demo] exit=0
+保留依赖顺序
+会议定在15:00，预备会始终比会议早30分钟，提醒始终比预备会早30分钟 → 提醒 14:00
+会议改到17:00 → 提醒 16:00
+预备会保持在14:30 → 提醒 14:00
+提醒固定在14:00 → 提醒 14:00
+
+仅保留单改写信息
+会议定在15:00，预备会始终比会议早30分钟，提醒始终比预备会早30分钟 → 提醒 14:00
+会议改到17:00 → 提醒 16:00
+预备会保持在14:30 → 请确认希望的结果（提醒 14:00 或 提醒 16:00）
+提醒固定在14:00 → 提醒 14:00
+
+[count and codec] exit=0
+{
+  "count_pairs": 561,
+  "exhaustive_indices": 78112,
+  "sampled_indices": 1640,
+  "invalid_inputs": 8
+}
+
+[validation.exhaustive] exit=0
+{'max_fields': 5, 'codec': True, 'forests': 1441, 'plans': 87228, 'applications': 1800116, 'encoded_distinct_states': 23924}
+
+[validation.clarify_audit] exit=0
+{
+  "fields": 4,
+  "edits": 256,
+  "forecasts": 171520,
+  "counts_by_number_of_possible_vectors": {
+    "1": 169948,
+    "2": 1548,
+    "3": 24
+  },
+  "seven_field_shared_outputs_and_independent_blocks": "PASS"
+}
+
+[validation.sequence] exit=0
+{
+  "three_turn_sequences": 41802,
+  "max_fields_sequence": 4,
+  "worst_case_bounds": 70,
+  "max_fields_bounds": 5
+}
+
+[linear DAG] exit=0
+n=1 q=2 DAGs_per_family=1 target_budget_pairs=1 OK
+n=1 q=3 DAGs_per_family=1 target_budget_pairs=1 OK
+n=2 q=2 DAGs_per_family=3 target_budget_pairs=6 OK
+n=2 q=3 DAGs_per_family=5 target_budget_pairs=6 OK
+n=3 q=2 DAGs_per_family=25 target_budget_pairs=21 OK
+n=3 q=3 DAGs_per_family=109 target_budget_pairs=21 OK
+n=4 q=2 DAGs_per_family=543 target_budget_pairs=60 OK
+n=4 q=3 DAGs_per_family=9449 target_budget_pairs=60 OK
+PASS: 176 target/budget/alphabet cases, two families, separation n=3..10
+q=3 n=3 t=1 arbitrary order counts=[9, 33, 33]
+q=3 n=4 t=1 arbitrary order counts=[27, 1467, 1899, 1899]
+q=3 n=5 t=1 arbitrary order counts=[81, 255297, 466113, 476481, 476481]
+q=3 n=6 t=1 arbitrary order counts=[243, 165918003, 440965203, 458798163, 459109203, 459109203]
+
+[version] exit=0
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+[Lean] exit=0
+'Revision.single_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revision.two_iff' depends on axioms: [propext]
+'Revision.saturation' depends on axioms: [propext]
+'Revision.strict_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[kernel replay] exit=0
+replaying Revision
+
+[SMCalFlow] exit=0
+{
+  "task": "classify SMCalFlow start expression, NOT enduring dependency",
+  "source": "https://raw.githubusercontent.com/microsoft/task_oriented_dialogue_as_dataflow_synthesis/bbd16fe69687b1052a7b5937ee7d20b641f2e642/datasets/SMCalFlow-2.0/",
+  "sha256": {
+    "train": "2beb5fd51056999051081300aea33fdf228378fa214f915f6167cb4924e23d28",
+    "valid": "934630242caadae80a0702e940f09ccec9f9f94422a842df06e2c5b46cfbd0d8"
+  },
+  "sklearn": "1.5.1",
+  "train": {
+    "dialogues": 32593,
+    "all_turns": 133584,
+    "selected": 4732,
+    "offset": 482
+  },
+  "valid": {
+    "dialogues": 3646,
+    "all_turns": 14751,
+    "selected": 548,
+    "offset": 56
+  },
+  "excluded_exact_overlap": 55,
+  "scored": 493,
+  "positives": 56,
+  "metrics": {
+    "always_clock": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 437,
+      "fn": 56,
+      "accuracy": 0.8864,
+      "offset_recall": 0.0,
+      "offset_f1": 0.0,
+      "macro_f1": 0.4699
+    },
+    "time_words": {
+      "tp": 55,
+      "fp": 9,
+      "tn": 428,
+      "fn": 1,
+      "accuracy": 0.9797,
+      "offset_recall": 0.9821,
+      "offset_f1": 0.9167,
+      "macro_f1": 0.9526
+    },
+    "char_svm": {
+      "tp": 55,
+      "fp": 5,
+      "tn": 432,
+      "fn": 1,
+      "accuracy": 0.9878,
+      "offset_recall": 0.9821,
+      "offset_f1": 0.9483,
+      "macro_f1": 0.9707
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-15T19:17:06.533180+00:00",
+  "protocol": {
+    "source": {
+      "svm.py": "afaa2213f2a81ec9d89f3a09f1605dcb70f0042fbbb9604ec72bf86ba5ce4018",
+      "inputs.py": "fad2e7c72014f701da316f844763f48e448914170afafd068aed822eb40230d9",
+      "fetch.py": "839ab395aed7718d457c9de2eff6b7f7abec0d4cc5288f562e1400396c3f0eb6",
+      "train.py": "1f11106f04165b5fec015a2b5e54c67c0941024b83017c2ac0b515e94983decb",
+      "data.py": "349aeec0eda0ad6be57edc05658366b3c3a1dc2042d39ff63084f8126b426df5"
+    },
+    "archives": "4284dced663173320aaafb1fc762ba7e85ae567132743459fc89fa21c1e748f5",
+    "fold": "GroupKFold(4) by dialogue_id",
+    "seed": 2487,
+    "workers": 4,
+    "linear_svc": {
+      "C": 4,
+      "dual": true,
+      "max_iter": 4000,
+      "tol": 0.0001
+    },
+    "constant": "without positives return -1, without negatives +1"
+  }
+}

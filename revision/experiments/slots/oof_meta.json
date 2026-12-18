@@ -1,0 +1,16 @@
+{
+  "oof_sha256": "666dee56f312f1e888a9b30325370fa22dea5f74d0294d0510295aff72dd6e96",
+  "oof_correct": 39753,
+  "workers": 3,
+  "seed": 2487,
+  "folds": [
+    10587,
+    10587,
+    10586,
+    10586
+  ],
+  "train_sha256": "b81f6a0845011bb4593d21dd58e2d76af4dd5d52e300ecc68cb8dee17ccc3cf8",
+  "script_sha256": "9b7862364dc00492df3f8a8a3023e4ea345081d21a2a9dd0e16f9b3251d82453",
+  "train_source": "1f11106f04165b5fec015a2b5e54c67c0941024b83017c2ac0b515e94983decb",
+  "data_source": "349aeec0eda0ad6be57edc05658366b3c3a1dc2042d39ff63084f8126b426df5"
+}

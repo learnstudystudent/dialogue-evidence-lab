@@ -1,0 +1,70 @@
+{
+  "at10": {
+    "disjoint": {
+      "A_all": 79,
+      "A_any": 163,
+      "B_all": 66,
+      "B_any": 145,
+      "B_gain_over_A": 9,
+      "B_loss_to_A": 22,
+      "H_all": 24,
+      "H_any": 56,
+      "turns": 898
+    },
+    "intersect": {
+      "A_all": 148,
+      "A_any": 343,
+      "B_all": 244,
+      "B_any": 502,
+      "B_gain_over_A": 126,
+      "B_loss_to_A": 30,
+      "H_all": 286,
+      "H_any": 473,
+      "turns": 2868
+    },
+    "main": {
+      "A_all": 227,
+      "A_any": 506,
+      "B_all": 310,
+      "B_any": 647,
+      "B_gain_over_A": 135,
+      "B_loss_to_A": 52,
+      "H_all": 310,
+      "H_any": 529,
+      "turns": 3766
+    },
+    "no_previous_source": {
+      "A_all": 0,
+      "A_any": 0,
+      "B_all": 0,
+      "B_any": 0,
+      "B_gain_over_A": 0,
+      "B_loss_to_A": 0,
+      "H_all": 0,
+      "H_any": 0,
+      "turns": 0
+    },
+    "two_to_ten": {
+      "A_all": 12,
+      "A_any": 291,
+      "B_all": 28,
+      "B_any": 365,
+      "B_gain_over_A": 18,
+      "B_loss_to_A": 2,
+      "H_all": 21,
+      "H_any": 240,
+      "turns": 1603
+    }
+  },
+  "counts": {
+    "agents": 4699,
+    "dialogues": 661,
+    "documents": 488,
+    "excluded_empty": 0,
+    "excluded_first_agent": 661,
+    "excluded_not_after_user": 272,
+    "over_ten": 0,
+    "spans": 35659,
+    "user_prefixes": 4496
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "result_sha256": "80a20e577e849bac8dabfcf8e4c5c5d44cd0aba3c5b32552ff870f7dc54ef718",
+  "audit_sha256": "7b2f4822a928c2f6903d5b57064bfc3d631c38da308db3a8094909f384cd74dd",
+  "datasets": {
+    "quac": {
+      "actions": {
+        "reused_reader": 18796,
+        "choices": 23056,
+        "empty": 0,
+        "new": 3791,
+        "nonfirst": 6354,
+        "zero_mass": 0,
+        "reused_same_question": 469
+      },
+      "unseen": {
+        "contexts": 3791,
+        "windows": 3794,
+        "legal_spans": 46016602,
+        "distinct_span_slots": 46011353,
+        "duplicated_by_overlap": 5249,
+        "long_context": 3
+      },
+      "largest_support": 7,
+      "most_rounds": 14,
+      "n": 4935,
+      "dialogs": 993,
+      "matched_statistics": true
+    },
+    "coqa": {
+      "actions": {
+        "reused_reader": 21289,
+        "choices": 32097,
+        "empty": 0,
+        "new": 9708,
+        "nonfirst": 7483,
+        "zero_mass": 0,
+        "reused_same_question": 1100
+      },
+      "unseen": {
+        "contexts": 9708,
+        "windows": 9708,
+        "legal_spans": 62962641,
+        "distinct_span_slots": 62962641,
+        "duplicated_by_overlap": 0,
+        "long_context": 0
+      },
+      "largest_support": 11,
+      "most_rounds": 25,
+      "n": 2588,
+      "dialogs": 487,
+      "matched_statistics": true
+    }
+  }
+}

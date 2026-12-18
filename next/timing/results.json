@@ -1,0 +1,383 @@
+{
+  "environment": {
+    "os": "Windows",
+    "machine": "AMD64",
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "numba": "0.60.0",
+    "threadpoolctl": "3.5.0",
+    "threadpools": [
+      {
+        "internal_api": "mkl",
+        "num_threads": 1,
+        "version": "2023.1-Product"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.30"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null
+      }
+    ],
+    "numba_threads": 1,
+    "highs_threads_requested": 1
+  },
+  "input_sha256_lf": {
+    "benchmark.py": "46837c9b168a5b97b677302f2e47830ba1df027996ffd17c0d47d5ebc68878bb",
+    "PROTOCOL.md": "5a60f654099fd6c487ce87b3009cbf0857d4eacf66d20e50a71bc20b6d849919",
+    "endpoints.py": "45ada6e67ba1cbfbe1035051fc2749dc603e48ded460f59cd0840201ee455661",
+    "packing.py": "e72df71a042cf0de82406c5bc231a937ac9cb45721731dbc3bff43ac6aeca31a"
+  },
+  "seed": 20261216,
+  "first_call_us": {
+    "model_init": 317.1,
+    "lp_matrix": 1750.9,
+    "bounds": 125.0,
+    "bounds_both_witnesses": 546.0,
+    "lp_both": 13384.0,
+    "regret_including_jit": 1377826.2
+  },
+  "measurement_loop_wall_ms": 13180.6,
+  "measurement_loop_process_ms": 12843.8,
+  "timings": [
+    {
+      "n": 32,
+      "k": 10,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "bounds": {
+          "count": 63,
+          "p50_us": 89.7,
+          "p90_us": 102.8
+        },
+        "bounds_both_witnesses": {
+          "count": 63,
+          "p50_us": 516.3,
+          "p90_us": 553.8
+        },
+        "lp_both": {
+          "count": 63,
+          "p50_us": 6002.1,
+          "p90_us": 6238.4
+        },
+        "lp_matrix": {
+          "count": 63,
+          "p50_us": 292.4,
+          "p90_us": 320.7
+        },
+        "model_init": {
+          "count": 63,
+          "p50_us": 169.4,
+          "p90_us": 184.8
+        },
+        "regret": {
+          "count": 63,
+          "p50_us": 559.3,
+          "p90_us": 587.3
+        }
+      }
+    },
+    {
+      "n": 64,
+      "k": 10,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "bounds": {
+          "count": 63,
+          "p50_us": 95.2,
+          "p90_us": 110.8
+        },
+        "bounds_both_witnesses": {
+          "count": 63,
+          "p50_us": 532.7,
+          "p90_us": 596.7
+        },
+        "lp_both": {
+          "count": 63,
+          "p50_us": 8255.4,
+          "p90_us": 9004.5
+        },
+        "lp_matrix": {
+          "count": 63,
+          "p50_us": 452.3,
+          "p90_us": 515.9
+        },
+        "model_init": {
+          "count": 63,
+          "p50_us": 186.9,
+          "p90_us": 218.9
+        },
+        "regret": {
+          "count": 63,
+          "p50_us": 814.6,
+          "p90_us": 973.0
+        }
+      }
+    },
+    {
+      "n": 128,
+      "k": 5,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "regret": {
+          "count": 63,
+          "p50_us": 1003.6,
+          "p90_us": 1178.9
+        }
+      }
+    },
+    {
+      "n": 128,
+      "k": 10,
+      "cap": 65,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "regret": {
+          "count": 63,
+          "p50_us": 825.3,
+          "p90_us": 885.5
+        }
+      }
+    },
+    {
+      "n": 128,
+      "k": 10,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "bounds": {
+          "count": 63,
+          "p50_us": 112.5,
+          "p90_us": 135.9
+        },
+        "bounds_both_witnesses": {
+          "count": 63,
+          "p50_us": 622.6,
+          "p90_us": 682.7
+        },
+        "lp_both": {
+          "count": 63,
+          "p50_us": 14025.9,
+          "p90_us": 14811.1
+        },
+        "lp_matrix": {
+          "count": 63,
+          "p50_us": 816.1,
+          "p90_us": 888.3
+        },
+        "model_init": {
+          "count": 63,
+          "p50_us": 235.4,
+          "p90_us": 266.3
+        },
+        "regret": {
+          "count": 63,
+          "p50_us": 1423.5,
+          "p90_us": 1586.7
+        }
+      }
+    },
+    {
+      "n": 128,
+      "k": 10,
+      "cap": 260,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "regret": {
+          "count": 63,
+          "p50_us": 2619.2,
+          "p90_us": 2931.7
+        }
+      }
+    },
+    {
+      "n": 128,
+      "k": 10,
+      "cap": null,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 0,
+      "times": {
+        "regret": {
+          "count": 63,
+          "p50_us": 487.2,
+          "p90_us": 529.1
+        }
+      }
+    },
+    {
+      "n": 128,
+      "k": 20,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "regret": {
+          "count": 63,
+          "p50_us": 2241.9,
+          "p90_us": 2341.6
+        }
+      }
+    },
+    {
+      "n": 160,
+      "k": 10,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "bounds": {
+          "count": 63,
+          "p50_us": 94.6,
+          "p90_us": 119.2
+        },
+        "bounds_both_witnesses": {
+          "count": 63,
+          "p50_us": 533.8,
+          "p90_us": 581.1
+        },
+        "lp_both": {
+          "count": 63,
+          "p50_us": 13981.7,
+          "p90_us": 15075.7
+        },
+        "lp_matrix": {
+          "count": 63,
+          "p50_us": 852.1,
+          "p90_us": 952.8
+        },
+        "model_init": {
+          "count": 63,
+          "p50_us": 207.1,
+          "p90_us": 238.6
+        },
+        "regret": {
+          "count": 63,
+          "p50_us": 1406.7,
+          "p90_us": 1524.1
+        }
+      }
+    },
+    {
+      "n": 256,
+      "k": 10,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "bounds": {
+          "count": 63,
+          "p50_us": 111.2,
+          "p90_us": 139.9
+        },
+        "bounds_both_witnesses": {
+          "count": 63,
+          "p50_us": 614.5,
+          "p90_us": 708.3
+        },
+        "lp_both": {
+          "count": 63,
+          "p50_us": 23290.3,
+          "p90_us": 24700.6
+        },
+        "lp_matrix": {
+          "count": 63,
+          "p50_us": 1428.8,
+          "p90_us": 1643.9
+        },
+        "model_init": {
+          "count": 63,
+          "p50_us": 251.3,
+          "p90_us": 287.3
+        },
+        "regret": {
+          "count": 63,
+          "p50_us": 2495.5,
+          "p90_us": 2869.0
+        }
+      }
+    },
+    {
+      "n": 512,
+      "k": 10,
+      "cap": 130,
+      "unique_cases": 7,
+      "replicates": 9,
+      "active_cost_limits": 7,
+      "times": {
+        "bounds": {
+          "count": 63,
+          "p50_us": 133.9,
+          "p90_us": 172.5
+        },
+        "bounds_both_witnesses": {
+          "count": 63,
+          "p50_us": 767.1,
+          "p90_us": 919.5
+        },
+        "lp_both": {
+          "count": 63,
+          "p50_us": 53000.8,
+          "p90_us": 55721.9
+        },
+        "lp_matrix": {
+          "count": 63,
+          "p50_us": 2877.3,
+          "p90_us": 3127.7
+        },
+        "model_init": {
+          "count": 63,
+          "p50_us": 354.9,
+          "p90_us": 402.1
+        },
+        "regret": {
+          "count": 63,
+          "p50_us": 5224.5,
+          "p90_us": 5539.3
+        }
+      }
+    }
+  ],
+  "checks": {
+    "dp_witnesses": 782,
+    "exhaustive_lp_witnesses": 436,
+    "exhaustive_cases": 12,
+    "closed_witnesses": 840,
+    "lp_witnesses": 840,
+    "paired_cases": 420,
+    "nonpoint_ranges": 420,
+    "rival_lp_witnesses": 77
+  },
+  "max_abs_errors": {
+    "negative_mass": 0.0,
+    "endpoint": 0.0,
+    "witness_score": 0.0,
+    "exhaustive_regret": 0.0,
+    "lp_bound": 0.0,
+    "returned_rival_lp": 0.0
+  },
+  "tolerance": 1e-07
+}

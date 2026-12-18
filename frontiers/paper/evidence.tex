@@ -1,0 +1,216 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=16pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,amssymb,booktabs,tabularx,xcolor,tikz,hyperref,fancyhdr}
+\setCJKmainfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\setsansfont{Arial}
+\definecolor{ink}{HTML}{152F3D}
+\definecolor{tint}{HTML}{E5F4EE}
+\definecolor{pine}{HTML}{046959}
+\definecolor{sea}{HTML}{318D82}
+\definecolor{slate}{HTML}{466171}
+\definecolor{clay}{HTML}{A14821}
+\definecolor{linegray}{HTML}{DFE8E9}
+\hypersetup{unicode=true,colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={证据分组丢失后，还能证明谁领先吗？},pdfsubject={证据检索、可达差值界与固定长度标记}}
+\renewcommand{\headrulewidth}{0.4pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{pine}\bfseries 对话系统研究\quad / \quad 证据检索}
+\fancyhead[R]{\small\sffamily\color{slate}研究札记\quad 2026.12.16}
+\fancyfoot[L]{\small\sffamily\color{slate}公开数据回放\quad\textbullet\quad 未经同行评议}
+\fancyfoot[R]{\small\sffamily\color{pine}\bfseries \thepage\quad / \quad 6}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6.5pt}
+\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.27}
+\linespread{1.20}
+\setlength{\emergencystretch}{2em}
+\newcommand{\topic}[2]{{\sffamily\bfseries\color{pine}#1}\par\vspace{1mm}{\fontsize{20}{26}\selectfont\bfseries\color{ink}#2\par}\vspace{1mm}}
+\newcommand{\sub}[1]{\par\vspace{2mm}{\bfseries\large\color{pine}#1}\par\nobreak}
+\newcommand{\band}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\tinyref}[1]{{\small\color{slate}#1\par}}
+\newcommand{\tcol}[1]{\textcolor{pine}{\textbf{#1}}}
+\newcommand{\mymodel}{Multilingual-E5}
+\newcommand{\pair}[3]{\(\left[#1,#2\right]\)\hspace{0.4em}#3}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{pine}01\quad 问题与主要结果}\par
+\vspace{1mm}
+{\fontsize{23}{33}\selectfont\bfseries 证据分组丢失后，\\还能证明哪套检索系统领先吗？\par}
+\vspace{1.5mm}
+问答系统找到了一页相关资料，是否已经足够作答？如果原标注要求甲乙一起出现，或丙单独出现，只保存“甲、乙、丙相关”就会丢掉这个区别。对两套系统做比较时，即使各自的分数无法还原，\textbf{分差的最低可能值仍有机会证明谁领先}。
+
+\band{\textbf{一项可复核的发现}\quad 在 BEIR 的 FEVER 测试划分中，针对 847 道多页题，取前十名，\mymodel{} 找齐至少一组标注页面的题数为 401，BM25 为 315，净差为 86。仅看相关页，兼容分组可以让任一方领先。导出时给每张相关页增加一位，采用第 3 页的编码，最坏情况下前者仍领先 78 题。}
+
+\sub{同一对排序，保留什么信息会改变判断？}
+\begin{center}
+\begin{tikzpicture}[x=0.020cm,y=0.84cm,font=\small]
+\foreach \y/\l/\h/\name/\v/\c in {4/-158/262/只知相关页/{[$-158$, 262]}/slate,3/-54/133/最短组长度/{[$-54$, 133]}/slate,2/25/110/必需页标记/{[25, 110]}/sea,1/71/98/充分页标记/{[71, 98]}/sea,0/78/102/唯一极小组码/{[78, 102]}/pine}{
+\draw[linegray,line width=5.6pt,line cap=round] (-164,\y)--(268,\y);
+\draw[\c,line width=5.6pt,line cap=round] (\l,\y)--(\h,\y);
+\node[anchor=east,text=ink] at(-176,\y){\name};
+\node[anchor=west,text=ink] at(280,\y){\v};
+}
+\draw[clay,line width=.8pt] (0,-.4)--(0,4.42);
+\draw[ink,line width=1pt] (86,-.4)--(86,4.42);
+\node[below,text=clay] at(0,-.42){平局};
+\node[below,text=ink] at(86,-.42){实际 $+86$};
+\end{tikzpicture}
+\end{center}
+\tinyref{横条给出两套系统共用同一份分组时的可达上下界。正值表示前者多通过多少题。区间描述可能丢失的信息，与统计抽样误差无关。}
+
+\sub{从结论到实际选择}
+有原始标注时，优先保留完整命中规则。用已有题目和页面清单作索引，这一批数据上，每页一位的文件占 334 字节。另存 33 道题的极小组，文件为 464 字节，就能对任意候选精确判分。若分组早已丢失，仍可以直接算第 2 页的界。
+
+\tinyref{这里的通过只指找齐某一标注组对应的页面。没有测试生成答案、读者满意度或模型能否抽取正确句子。多页子集与文件编码属于事后研究。}
+
+\newpage
+\topic{02\quad 排名定理}{两个系统必须使用同一份证据分组}
+
+设 \(U\) 是一题出现过的相关页并集，\(n=|U|\ge1\)。合法组族 \(F\) 非空，每组是 \(U\) 的非空子集，并集为 \(U\)，允许冗余超集。排名 A、B 给页面 \(i\) 的名次为 \(a_i,b_i\)。名次越小越靠前，可并列。A 最早找齐任一组的深度为
+\[
+ h_a(F)=\min_{G\in F}\ \max_{i\in G} a_i .
+\]
+令 \(w\) 是非增效用。例如 \(w(r)=\mathbf 1[r\le k]\) 衡量前 \(k\) 命中，\(w(r)=1/r\) 衡量首次完整的倒数名次。截断外可统一给较大名次及零效用。
+
+\band{\textbf{命题 1}\quad 设每组至少有 \(s\) 页，\(1\le s\le n\)，用 \(a_{(s)}\) 表示 A 的第 \(s\) 小名次。则
+\[
+\max_F\{w(h_a(F))-w(h_b(F))\}
+=\max_{i\in U}\{w(\max(a_i,a_{(s)}))-w(b_i)\}.
+\]
+已知最短组恰有 \(s\) 页时同式成立。只知道并集时取 \(s=1\)。交换 A、B 再取负即得下界。}
+
+\sub{证明}
+\textbf{上界。} 在 F 中选 A 最早完成的组 G，再选 G 中 B 排得最靠后的页 \(i\)。由于 G 含 \(i\) 且至少有 \(s\) 页，\(h_a(F)\ge\max(a_i,a_{(s)})\)。B 到 \(b_i\) 时已经收齐 G，故 \(h_b(F)\le b_i\)。对两项应用 \(w\) 的单调性即得上界。
+
+\textbf{达到。} 取右侧最大化的 \(i\)，将它和去掉它后 A 的前 \(s-1\) 页组成 S。选 \(F=\{S,U\}\)。此时 A 的完成深度恰为 \(\max(a_i,a_{(s)})\)。两组都含 \(i\)，故 B 的完成深度不小于 \(b_i\)。所得差值达到上界。构造同时保留了原始并集和最短组长度。\hfill\(\square\)
+
+\sub{一个不能逐个深度取极值的例子}
+四页名次分别为 \(a=(1,2,3,4)\)、\(b=(1,3,4,5)\)。另知恰有两组，每组两页，每页只出现一次。三种划分 \(12|34,\ 13|24,\ 14|23\) 的倒数名次差依次为 \(1/6,1/12,1/12\)。用一份固定分组得 \([1/12,1/6]\)，足以证明 A 胜。逐深度分别取最坏分组再加权，只给出 \([0,1/4]\)。
+
+\tinyref{达到性允许冗余组。若要求每个组都不可再删，见随附的覆盖反链补充证明。实现按名次排序后扫描，时间为 \(O(n\log n)\)。不同题的分组互相独立时，固定配对与深度的逐题上下界可直接相加。}
+
+\sub{禁止冗余组会改变答案}
+两页的 \(a=(1,2)\)、\(b=(4,1)\)，取 \(w(r)=-r\)。若允许 \(\{\{1\},\{1,2\}\}\)，A 的优势达到 3。若两组间不许包含，完整覆盖只剩两种可能。只取两页组成的大组，优势为 2。取两个单页组，双方在第一名都已命中，优势为 0。
+
+\newpage
+\topic{03\quad 定长编码}{一页只增加一位，怎样利用它？}
+
+原标注中，若一个组不包含其他组作为真子集，就称为\textbf{极小组}。例如 \(\{\{a\},\{b,c\}\}\) 中只有一个最短组，却有两个极小组。去掉严格包含其他组的冗余组，任意候选集合的命中结果不变，但原始相关页并集可能变小，必须单独保留。
+
+\band{\textbf{唯一极小组编码 C}\quad 设 \(n\ge2\)。若仅有一个极小组 G，写出它的 \(n\) 位非空掩码。若有多个极小组，写全零。单页题无需另存。非零码下，候选集 X 命中恰好等价于 \(G\subseteq X\)。}
+
+\sub{全零时，什么时候仍能严格胜出？}
+记 \(X,Y\subseteq U\) 为两套系统前 \(k\) 名与 U 的交集。用 \(H_F(X)\) 表示 X 含有任意完整组时取 1，否则取 0。零码表示没有一个组被所有组包含。在有限组族中这与有多于一个极小组等价。
+
+\textbf{命题 2}\quad 存在相同零码的组族 F 让 \(H_F(X)=1\)、\(H_F(Y)=0\)，当且仅当
+\[
+ X\setminus Y\ne\varnothing\quad\text{且}\quad
+ \bigl(|U\setminus Y|\ge2\ \text{或}\ (|X|\ge2\ \text{且}\ n\ge3)\bigr).
+\]
+\textbf{必要性。} X 内总有 Y 缺少的页。若 Y 只缺 \(i\)，所有组都必须含 \(i\)。若单页 \(\{i\}\) 就够，将出现唯一极小组，违反零码。因此 X 至少两页。要有两个不同且不可比的含 \(i\) 组，还要求 \(n\ge3\)。
+
+\textbf{充分性。} 选 \(i\in X\setminus Y\)。若 Y 还缺 \(j\)，取 \(\{i\},\{j\},U\)。若 Y 仅缺 \(i\)，取 \(a\in X\setminus\{i\}\) 以及 \(b\in U\setminus\{i,a\}\)，用 \(\{i,a\},\{i,b\},U\)。两种构造都覆盖 U、保留零码，且仅 X 命中。\hfill\(\square\)
+
+\sub{为什么必然留下一个特殊码字？}
+只要允许补入 U，任何非空子集都可以是唯一极小组，共有 \(2^n-1\) 个不同的命中函数。若定长编码须对这类输入的所有候选精确判分，就得逐个区分，还须为所有其他输入保留码字。\(n\) 位恰好只剩一个码字。这在上述约束下确定了分区，允许重新编号。
+
+当 \(n=2\)，全零只能表示任一页足够。当 \(n\ge3\)，全零对应多种不同命中函数，\(n\) 位无法普遍无损。若只需回答任意两者胜负，令 \(Y=\varnothing\) 也给出相同的限制。此论证不约束变长、跨题联合编码或限定候选的情形。
+
+\sub{同一个零码可以隐藏相反的胜者}
+取 \(U=\{a,b,c\}\)，两系统分别取到 \(X=\{a\}\) 与 \(Y=\{b\}\)。若标注是 \(\{\{a\},\{b,c\}\}\)，仅 X 通过。换成 \(\{\{b\},\{a,c\}\}\)，仅 Y 通过。两者的相关页并集与零码完全相同。此时需要补存组的细节。
+
+\newpage
+\topic{04\quad 交叉检查}{标记能恢复哪些信息？}
+
+两种直观的替代方案各使用相同的位数。必需标记 \(M=\bigcap F\) 指出所有组都要求的页。充分标记 \(P=\{i\mid\{i\}\in F\}\) 指出单独即可命中的页。这里每次只固定其中一种标记，原始并集 U 始终已知。
+
+\sub{两种语义的严格胜出判据}
+两者都要求 \(X\setminus Y\ne\varnothing\)。在此前提下，以下同一行的两个条件同时成立，当且仅当存在同一组族使 X 命中且 Y 未命中。
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+信息 & X 可以命中 & Y 可以未命中\\
+\midrule
+必需标记 & \(M\subseteq X\) & \(M\nsubseteq Y\) 或 \(|U\setminus Y|\ge2\)\\
+充分标记 & \(X\cap P\ne\varnothing\) 或 \(|X|\ge2\) & \(Y\ne U\) 且 \(Y\cap P=\varnothing\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+若 Y 只缺一页却未命中，则该页必在 M 中。要构造符合 M 的组族，取 U、X 和所有 \(U\setminus\{j\}\) 且 \(j\notin M\) 的组。若固定 P，则取 U、X 和 P 中每一页的单元素组。条件保证构造不改变标记，且 Y 不包含任何完整组。
+
+\band{\textbf{如何由判据得到区间}\quad 若 X 能严格胜出，逐题差值上界为 1。若 X 不可能命中且 Y 必然命中，上界为 $-1$。其余情形上界为 0。交换后取负得到下界。对于零码且 \(n\ge3\)，非空 X 才有可能命中，只有 \(X=U\) 才必然命中。}
+
+\sub{没有一种标记在所有情形下都胜出}
+简写 \(ab=\{a,b\}\)。若 \(F=\{ab,ac\}\)，\(X=ab,Y=bc\)，必需标记可以锁定差值 \(+1\)，充分标记允许正负两种。若 \(F=\{\{a\},\{b\},abc\}\)，\(X=\{a\},Y=\{c\}\)，充分标记锁定 \(+1\)，必需标记允许正负两种。
+
+对于任一标记 \(B\in\{M,P\}\)，当 \(n\ge2\) 时，对每个候选的命中都能给出唯一答案，当且仅当 \(n=2\) 或 \(|B|\ge n-1\)。例如三项以上且至少有两项未被标记时，必需标记下取 \(X=M\) 就有歧义，若 M 为空改取任意单项。充分标记下取两项未标记项即可产生歧义。
+
+\tinyref{这些是数学上相容的组族。仅凭页面标记，无法保证重新组合的组都合乎具体文本的语义。更严格的语义约束可能进一步缩小区间。}
+
+\newpage
+\topic{05\quad 对照与解释}{为什么要把单页、两页和三页以上分开？}
+
+\textbf{原设计。} 将原始 FEVER 开发标注投影到 BEIR 的 FEVER 测试划分，逐一核对 6,666 个题号和 7,937 个题页对。E5-Mistral、\mymodel{} 和 BM25 的前十完整通过题数依次为 6,378、5,183、4,604。原定七个深度、三对系统共 21 项比较，只凭逐页相关性就已确定胜负。未发现这三套系统整体排名反转。
+
+\textbf{补充分析。} 全体中 5,819 道只有一张相关页。后两种系统在前十相差 579 题，其中 493 题来自单页题。只以相关页并集为筛选依据，留下 847 道多页题，考察 \mymodel{} 减 BM25。两系统用同一份未知分组。
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+导出时保留的信息 & 前十差值界 & 差值不定题数 & 可判胜者的深度\\
+\midrule
+只有相关页 & $[-158,262]$ & 400 & 0/100\\
+每题一位，是否至少需要两页 & $[-63,139]$ & 191 & 0/100\\
+精确最短组长 & $[-54,133]$ & 178 & 0/100\\
+必需标记 M & $[25,110]$ & 84 & 23/100\\
+充分标记 P & $[71,98]$ & 25 & 83/100\\
+\tcol{唯一极小组码 C} & $[78,102]$ & \tcol{23} & \tcol{100/100}\\
+完整命中函数 & $[86,86]$ & 0 & 100/100\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\tinyref{深度是前 1 到前 100 名，来自同一批排序。各端点可以由不同组族达到。深度数不能当作独立实验次数。}
+
+\sub{移除恰好两页的 654 题}
+剩余 193 题的实际净差为 \(+38\)。只有相关页时得到 \([-51,78]\)，加入 M、P、C 后分别为 \([-23,62]\)、\([23,50]\)、\([30,54]\)。100 个深度能判定胜者的数量依次为 0、0、31、100。C 在这一对比较中仍能确认胜负，但在前十名的比较中，C 的上界比 P 高 4 题。
+
+\sub{两组额外系统对照}
+在全部 847 道多页题上，E5-Mistral 相对 \mymodel{} 的前十真实差为 \(+218\)，C 界为 \([201,223]\)。相对 BM25 的真实差为 \(+304\)，C 界为 \([288,313]\)。三对系统同时考虑时，C 在所有 300 个配对深度中都能判定前者领先，最小下界为 9 题。
+
+\tinyref{多页子集、100 个深度与 C 都在观察原始结果之后分析。实测数值为历史排序上的描述结果，其他任务或新模型须重新检验。}
+
+\newpage
+\topic{06\quad 应用边界}{什么时候应直接保存完整规则？}
+
+不同数据上的证据组合方式不同。下表只看至少三项的单位，要求能对任意候选集精确判断命中。前三行以页为项，最后一行以同一主张、摘要和标签内的句子为项。后三行没有进行真实排名比较。
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+数据与单位 & 单位数 & 仅 M 精确 & 仅 P 精确 & 仅 C 精确\\
+\midrule
+FEVER 测试划分，页 & 193 & 38 & 0 & \tcol{160}\\
+FEVER 开发划分，页 & 201 & 47 & 0 & \tcol{178}\\
+FEVEROUS，页 & 129 & 109 & 7 & \tcol{111}\\
+SciFact，句 & 41 & 2 & \tcol{28} & 2\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\band{\textbf{实用建议}\quad 若能保留组，不妨直接导出完整判分所需的极小组。在 FEVER 上有效的定长编码，移到 SciFact 的多句单位仅能无损处理 2/41。不能承诺同一种标记在新任务里仍然占优。}
+
+\sub{实测字节与默认策略}
+在 FEVER 测试划分，已有题目与页面 ID 清单时，多页题共需 2,118 位，打包为 265 字节。带版本与双摘要共 334 字节。814 题只有一个极小组，另 33 题需补存组列表。混合文件为 464 字节，可精确判断所有候选。用小规模命中函数索引的文件为 475 字节，直接存极小组掩码的文件为 1,829 字节。
+
+工具默认在三种精确格式间选择较小者。此处只保存命中函数，未保留标注来源、冗余组或文本。若原始分组已丢失，不能从相关页清单推回这 2,118 位。此时可用第 2 页的界。
+
+\sub{核验范围与来源}
+{\small
+三个 Lean 模块重放通过，覆盖排名界、两类语义标记和零码严格胜出条件。另有独立程序核对小规模组族、真实排序和编码器。形式化证明不涵盖语料解析、实测值或软件无缺陷。
+
+相关方法包括 \href{https://github.com/facebookresearch/KILT/blob/main/kilt/eval_retrieval.py}{KILT 对组内最后一项名次的使用}、\href{https://arxiv.org/abs/1408.3587}{Tan 与 Clarke 的最大效果差}、\href{https://aclanthology.org/2026.eacl-long.340/}{Alt 等人的充分证据排序（EACL 2026）}以及\href{https://arxiv.org/pdf/2304.00895}{反链与单调布尔函数计数}。本文讨论未知分组共享时的可达差值，不主张全球首创。
+
+数据与排序来自 \href{https://fever.ai/dataset/fever.html}{FEVER}、\href{https://huggingface.co/datasets/BeIR/fever-qrels}{BEIR 标签}、\href{https://huggingface.co/datasets/mteb/mteb-lite-run-files-e5}{E5 排序}、\href{https://huggingface.co/datasets/Kim-el/fever-ner}{BM25 排序}、\href{https://fever.ai/dataset/feverous.html}{FEVEROUS} 和 \href{https://github.com/allenai/scifact/blob/master/doc/evaluation.md}{SciFact}。复核程序、输入摘要及完整分层表见随附研究包。}
+\end{document}

@@ -1,0 +1,24 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+FieldCriterion.lean 04B8464BF6E833A84621CC728ABA436324E8984EDB8AA79E302AFA36B006C188
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FieldCriterion
+FieldWidth.lean A2ACC3956DB55BF27B7B2BDE70DFF8369CDE986D0E67A19E4D764AD6C398974E
+'FieldWidth.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldWidth.direct_iff_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldWidth.exact_direct_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FieldWidth
+PASS
+
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RealDAG.lean EB26A7A5B3B5CD92CA9153D39E7DB672A47FD188C78C47D440C1626ADE84F58F
+'RealDAG.real_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDAG.real_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RealDAG
+PASS

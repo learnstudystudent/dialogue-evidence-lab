@@ -1,0 +1,44 @@
+{
+  "reader_sha256": "ad43bd4e8ea76838ca8604a634816575204eee8d9d1877844051705e6f4ffbce",
+  "datasets": {
+    "quac": {
+      "positions": {
+        "contexts": 22216,
+        "windows": 22234,
+        "no_answers": 0,
+        "nonfirst": 6354,
+        "scored": 4935
+      },
+      "references": {
+        "valid_references": 21965,
+        "multiple_valid_references": 4928,
+        "multiple_normalized_answers": 4732,
+        "rejected_references": 5348
+      },
+      "agrees_with_frozen_scores": true
+    },
+    "coqa": {
+      "positions": {
+        "contexts": 27851,
+        "windows": 27853,
+        "no_answers": 0,
+        "nonfirst": 7483,
+        "scored": 2588
+      },
+      "references": {
+        "answer_disagreement": 3678,
+        "rationale_disagreement": 846,
+        "equivalent_additional_answers": 7764,
+        "permitted_absent_rationales": 0,
+        "yes_or_no_included": 849,
+        "invalid_primary": 65,
+        "nonunique_rationale": 306
+      },
+      "agrees_with_frozen_scores": true
+    }
+  },
+  "scripts": {
+    "independent.py": "143c44c200d6482757f979bfa3a7c6a9e97380742be8fb715a9a5987e3fae0af",
+    "verify.py": "08817f23977f73ca24fda6d76e45eb65e5c18a512e54844ba62037e3d425429c"
+  }
+}

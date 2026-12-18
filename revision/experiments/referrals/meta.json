@@ -1,0 +1,98 @@
+{
+  "slots": [
+    "taxi-departure",
+    "taxi-destination",
+    "taxi-arriveby",
+    "taxi-leaveat"
+  ],
+  "classes": {
+    "taxi-departure": [
+      "NONE",
+      "LITERAL",
+      "COPY:attraction-name",
+      "COPY:hotel-name",
+      "COPY:restaurant-name",
+      "COPY:taxi-departure",
+      "COPY:taxi-destination"
+    ],
+    "taxi-destination": [
+      "NONE",
+      "LITERAL",
+      "COPY:attraction-name",
+      "COPY:hotel-name",
+      "COPY:restaurant-name",
+      "COPY:taxi-departure",
+      "COPY:taxi-destination"
+    ],
+    "taxi-arriveby": [
+      "NONE",
+      "LITERAL",
+      "COPY:restaurant-booktime",
+      "COPY:taxi-leaveat"
+    ],
+    "taxi-leaveat": [
+      "NONE",
+      "LITERAL",
+      "COPY:restaurant-booktime",
+      "COPY:taxi-arriveby",
+      "COPY:train-leaveat"
+    ]
+  },
+  "train_counts": {
+    "taxi-departure": {
+      "NONE": 55588,
+      "COPY:hotel-name": 346,
+      "LITERAL": 602,
+      "COPY:restaurant-name": 84,
+      "COPY:attraction-name": 149,
+      "COPY:taxi-destination": 6,
+      "COPY:taxi-departure": 1
+    },
+    "taxi-destination": {
+      "NONE": 55558,
+      "COPY:restaurant-name": 376,
+      "LITERAL": 571,
+      "COPY:hotel-name": 150,
+      "COPY:attraction-name": 113,
+      "COPY:taxi-destination": 1,
+      "COPY:taxi-departure": 7
+    },
+    "taxi-arriveby": {
+      "NONE": 56137,
+      "COPY:restaurant-booktime": 240,
+      "LITERAL": 395,
+      "COPY:taxi-leaveat": 4
+    },
+    "taxi-leaveat": {
+      "NONE": 55975,
+      "LITERAL": 792,
+      "COPY:restaurant-booktime": 7,
+      "COPY:train-leaveat": 1,
+      "COPY:taxi-arriveby": 1
+    }
+  },
+  "train_checks": {
+    "duplicate_cells": 0,
+    "self_copy": 2
+  },
+  "dimensions": {
+    "local": 66172,
+    "prefix": 156612
+  },
+  "sha": {
+    "dev": "00305fa6e5229f14c70ea03ca982755698329f43c209f67371dffb1c30dea8a8",
+    "test": "8092c3b57b685dec34068d3443227aafe22583abbd79aee4d27ac3755014321a"
+  },
+  "protocol_sha256": "7d43beae56e5e59f04520c138570613a2c474c93b7f4a42a91516d09d3204496",
+  "turns": {
+    "train": 56776,
+    "dev": 7374,
+    "test": 7372
+  },
+  "versions": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.5.1"
+  }
+}

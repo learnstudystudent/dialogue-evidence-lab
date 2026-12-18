@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>用户改口后，系统记全了吗？ · 逐例审核</title>
+<style>
+:root{--ink:#162e36;--sub:#50666c;--line:#d0deda;--sea:#075f58;--wash:#e7f3ef;--red:#9b421e;--paper:#f5f6f2}
+*{box-sizing:border-box}html{font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+body{margin:0}main{max-width:1120px;margin:0 auto;padding:28px 36px 32px}
+header,.across,.group{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{font-size:13px;color:var(--sub);padding-bottom:14px;border-bottom:1px solid #aabfb8}
+header strong{color:var(--sea);letter-spacing:1px}a{color:var(--sea);text-underline-offset:4px}nav a+a{margin-left:18px}
+h1,h2,h3,p,blockquote{margin:0}h1{font-size:clamp(25px,3.2vw,34px);line-height:1.32;letter-spacing:-.5px}h2{font-size:19px}h3{font-size:16px}
+.title{margin:24px 0 17px}select,button{font:inherit;color:inherit;background:white;cursor:pointer;border:1px solid #b9cdc6;border-radius:7px;padding:7px 13px;min-height:40px}
+select{color:var(--sea);font-weight:600;max-width:100%}select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #b47323;outline-offset:2px}
+button:hover{background:#e9f3ed}button:disabled{cursor:default;opacity:.55}
+small,.muted,.note{color:var(--sub);font-size:13px}.note{margin-top:10px}.intro{margin:6px 0 0;color:var(--sub);font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 12px}
+.bar button{font-size:14px}.bar button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+.bar b{font-variant-numeric:tabular-nums;margin-left:7px}
+.card{border:1px solid var(--line);border-radius:12px;background:#fff;padding:22px 25px;margin:13px 0 19px}
+.step{min-height:42px}.group{gap:8px}.step button{padding:4px 13px;min-height:36px}
+code{font-size:12px;color:var(--sub)}.tag{font-size:13px;padding:4px 9px;background:var(--wash);font-weight:600;color:var(--sea);border-radius:5px}
+blockquote{font-size:20px;font-weight:600;line-height:1.6;margin:15px 0 7px;overflow-wrap:anywhere}
+.detail{font-size:14px;color:var(--sub);margin-bottom:15px}.pair{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:9px}
+.pair div{padding:13px 17px;min-width:0;overflow-wrap:anywhere}.pair div+div{border-left:1px solid var(--line)}
+.pair b{display:block;font-size:17px;margin:2px 0}.pair span{color:var(--sub);font-size:14px}
+#reason{background:#f9f2ea;color:#783712;padding:11px 15px;border-radius:7px;margin-top:14px}
+#reason.clear{color:var(--sea);background:var(--wash)}#asked{margin-top:10px;font-size:14px;color:var(--sub)}[hidden]{display:none!important}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:550px;font-size:14px;margin-top:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid #dde6e2}th{color:var(--sub);font-size:13px;white-space:nowrap}th:first-child,td:first-child{text-align:left}
+tbody tr:nth-child(3){background:var(--wash)}tbody tr:last-child{background:#f1f4f6}
+td+td{font-weight:600}#trade{font-size:14px;margin-top:15px}#trade strong{color:var(--sea)}
+footer{font-size:13px;color:var(--sub);line-height:1.8}#num{min-width:56px;text-align:center;font-variant-numeric:tabular-nums}#empty{padding:20px 0}
+@media(max-width:640px){main{padding:16px 14px}header{gap:4px}.title{margin:18px 0 8px}select{width:100%}
+.card{padding:16px 14px}.bar button{padding:6px 9px;font-size:13px}.tag{font-size:12px}.step{gap:8px}
+.pair{grid-template-columns:1fr}.pair div+div{border-left:0;border-top:1px solid var(--line)}blockquote{font-size:17px}
+h2{font-size:17px}.pair div{padding:10px 13px}nav a+a{margin-left:13px}table,tbody{display:block;min-width:0;font-size:13px}thead{position:absolute;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden}tbody tr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--line);border-radius:7px;padding:8px 10px;margin:9px 0;gap:5px}
+td{display:block;border:0;text-align:left;grid-column:span 2;padding:0;line-height:1.55}td:nth-child(2),td:nth-child(3){grid-column:span 3}td:first-child{grid-column:1/-1;font-size:14px;font-weight:600}
+td+td:before{content:attr(data-title);display:block;font-weight:400;font-size:12px;color:var(--sub)}}
+</style></head>
+<body><main>
+<header><strong>人机对话研究　/　方向审核</strong><nav><a href="demo.html">算法演示</a><a href="../reports/DIRECTION_AUDIT.md">审核报告</a></nav></header>
+<div class="across title"><section><h1>用户改口后，系统记全了吗？</h1><p class="intro">120 道合成题 · 24 组场景 · 六种提示与模型配置共用同一批题</p></section>
+<select id="model" aria-label="选择模型和提示">
+<option value="q40_compact">Qwen3 4B · 紧凑提示</option><option value="q40">Qwen3 4B · JSON</option>
+<option value="q15_compact">Qwen2.5 1.5B · 紧凑提示</option><option value="q15">Qwen2.5 1.5B · 原提示</option>
+<option value="q05_compact">Qwen2.5 0.5B · 紧凑提示</option><option value="q05">Qwen2.5 0.5B · 原提示</option></select></div>
+<div id="filter" class="bar" role="group" aria-label="按错误类型筛选"></div>
+<section class="card" aria-live="polite">
+<div id="empty" hidden>这一配置没有此类样本。选择其他类别可查看原话和草案。</div>
+<div id="case"><div class="across step"><div class="group"><span class="tag" id="kind"></span><code id="id"></code></div>
+<div class="group"><button id="prev">上一条</button><small id="num"></small><button id="next">下一条</button></div></div>
+<blockquote id="user"></blockquote><p class="detail" id="context"></p>
+<div class="pair"><div><small>模型给出的固定表</small><b id="draft"></b><span id="dAns"></span></div>
+<div><small>参考要求</small><b id="gold"></b><span id="gAns"></span></div></div>
+<p id="reason"></p><p id="asked"></p></div></section>
+<section id="comparison" class="card">
+<div class="across"><h2>两种目标会给出不同结论</h2><span class="tag" id="eligible"></span></div>
+<p class="note">下表按所选配置汇总，独立于上面的逐例筛选。只比较草案和参考要求均为表格的题，排除全部应澄清题。允许未来再改一个字段。</p>
+<div class="scroll"><table><thead><tr><th>模拟策略</th><th>核对字段</th><th>涉及题数</th><th>目标错题</th><th>记录错题</th><th>尚有风险的题</th></tr></thead><tbody id="body"></tbody></table></div>
+<p id="trade"></p>
+<p class="note">“目标错题”依据参考表，含一次未来改写可能暴露的差异。“尚有风险的题”指候选池里还存在能改变目标的解释，属于最坏情况，不能当成实际错误。模拟假设用户逐项回答且答案准确。简单规则是看过成绩后的压力测试。</p>
+</section>
+<footer>本页从冻结的本地模型记录生成。每题是一条独立的用户修改，字段和依赖已给出。改写只覆盖指定字段，其他固定值保留。所有比较均为离线诊断，未执行真实业务。<br>参考表在评分和模拟用户回复中使用，实际系统无法直接读取。紧凑提示为探索性追加配置。</footer>
+</main>
+<script>
+"use strict";
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const set=(id,t)=>{$(id).textContent=t};
+const labels={all:"全部",hidden:"目标对但漏记或错记",ask:"应问未问",target:"当前目标错",other:"其他失败",ok:"完整正确"};
+const titles={direct:"不核对",missing:"只问提过但漏填的",missing_disputed:"只问其中有分歧的",recompute:"保护指定目标，反馈后重算"};
+let m=$("model").value, filter="hidden", pos=0, rows=[];
+const show=x=>x==="?"?"先澄清":x==="INVALID"?"格式无效":String(x);
+const pairs=d=>typeof d!=="object"?show(d):Object.entries(d).map(([k,v])=>k+" "+v).join("，")||"未指定任何字段";
+const names=a=>a.join("、")||"无";
+function renderCase(){
+ const c=rows[pos];$("empty").hidden=!!c;$("case").hidden=!c;if(!c)return;
+ const r=c.models[m];set("kind",labels[r.kind]);set("id",c.id);set("num",(pos+1)+" / "+rows.length);
+ $("prev").disabled=$("next").disabled=rows.length<=1;set("user",c.edit);
+ set("context",c.setup+"　原值为"+pairs(c.b)+"。");
+ set("draft",pairs(r.d));set("gold",pairs(c.gold));set("dAns",c.target+"　"+show(r.ans));set("gAns",c.target+"　"+show(c.answer));
+ let reason="";
+ if(r.kind==="ok")reason="模型给出的固定表或澄清决定与参考要求一致。";
+ if(r.kind==="ask")reason="这条话没有给出唯一可执行的修改。"+(Object.keys(r.d).length?"模型采用了具体数值。":"模型返回空表，未说明需要澄清。")+"原先的数值确认实验排除了这类问题。";
+ if(r.kind==="other")reason="模型没有给出符合参考要求的可用表格或澄清决定。";
+ if(r.kind==="target")reason="直接代入原始依赖，当前目标已与参考答案不同。";
+ if(r.h==="record_only")reason="漏记或多记了无上游字段的原值锁定。只要默认值固定，且以后只允许共同覆盖，查看全部数值也区分不了这两份记录。";
+ if(r.h==="other_now")reason="指定目标在所有允许的改写下都相同。另一个字段已有差异。"+Object.entries(r.diff).map(([k,v])=>k+"算出 "+v[0]+"，参考要求得到 "+v[1]+"。").join("");
+ if(r.h==="other_later")reason="目标始终相同，其他字段在后续共同覆盖下可能出现差异。";
+ if(r.h==="target_later")reason="当前目标相同。把两边同时改为"+pairs(r.witness)+"，就能使目标出现差异。这里的改写用作数学检验。";
+ set("reason",reason);$("reason").className=r.kind==="ok"?"clear":"";
+ $("asked").hidden=!r.fields.recompute;
+ if(r.fields.recompute)set("asked","本题核对字段　｜　只问漏填且有分歧的字段　"+names(r.fields.missing_disputed)+"　·　保护指定目标　"+names(r.fields.recompute));
+}
+function choose(k){
+ filter=k;pos=0;rows=data.rows.filter(c=>k==="all"||c.models[m].kind===k);
+ for(const b of $("filter").children)b.setAttribute("aria-pressed",String(b.dataset.k===k));
+ renderCase();
+}
+function render(){
+ m=$("model").value;
+ $("filter").replaceChildren();
+ for(const [k,label] of Object.entries(labels)){
+  let b=document.createElement("button");b.dataset.k=k;b.textContent=label;let number=document.createElement("b");
+  number.textContent=data.rows.filter(c=>k==="all"||c.models[m].kind===k).length;
+  b.appendChild(number);b.onclick=()=>choose(k);$("filter").appendChild(b);
+ }
+ choose(filter);
+ const v=data.controls[m];$("comparison").hidden=!v;if(!v)return;
+ set("eligible","符合条件 "+v.n+" / 120 题");$("body").replaceChildren();
+ for(const [name,t] of Object.entries(titles)){
+  const a=v.measures[name];let tr=document.createElement("tr");tr.dataset.policy=name;
+  for(let val of [t,a.questions,a.sessions,a.wrong_behavior,a.wrong_table,a.exposed]){
+   let cell=document.createElement("td");cell.textContent=val;cell.dataset.title=document.querySelectorAll("thead th")[tr.children.length].textContent;tr.appendChild(cell);
+  }$("body").appendChild(tr);
+ }
+ const b=v.measures.missing_disputed,a=v.measures.recompute;
+ set("trade","只核对提到却漏填、且候选存在分歧的字段，留下 "+b.wrong_table+" 道记录错题。保护指定目标后，仍有 "+a.wrong_table+" 道记录错题，但尚有风险的题从 "+v.measures.direct.exposed+" 道降到 "+a.exposed+" 道。");
+}
+$("prev").onclick=()=>{pos=(pos+rows.length-1)%rows.length;renderCase()};
+$("next").onclick=()=>{pos=(pos+1)%rows.length;renderCase()};
+$("model").onchange=render;render();
+</script></body></html>

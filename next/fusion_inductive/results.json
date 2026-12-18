@@ -1,0 +1,1395 @@
+{
+  "protocol_sha256_lf": "924690762f986e15fa6f9422b8d5e505832a11a8e6d9332769314c23e9af75a9",
+  "source_url": "https://doc2dial.github.io/multidoc2dial/file/multidoc2dial.zip",
+  "source_sha256": {
+    "doc": "7205be05b7c260fd3c0eda4d98a4abddf7af66c364238f1be509aa139414012d",
+    "dial_train": "c9a6ef2e0be22306429e0affa51c2ca164b2808a89a999e7756700170ed15d96",
+    "dial_validation": "ce063938b53d96f6128275d76c0ba967a435e3d865d011aaeb6461c2538b2ce4"
+  },
+  "strict_baseline_sha256_lf": "a88ec97bb911ec0ce703db9df27f9959f6440ac7a154a3c9fd7a59565ba78422",
+  "validation_source_sha256_lf": "4868b9c38e2c532b4a918812a6f406026994c422fe8bd52679288b1cfb26f30a",
+  "program_sha256_lf": {
+    "build_inductive.py": "28a3ba95d5d93f32688981e15af39567da7215279b316fccf577a13376e35b6a",
+    "fit_inductive.py": "bafcf03ae3c4efdacd09e7a2ba5c827b7e042effd4e94f52fd1672e78c7b8261",
+    "evaluate_inductive.py": "e5c2deaa79f7153f9a47af76d0459864a9b9fcb6c56da7857db3281e54029d6a"
+  },
+  "folds": {
+    "dmv": {
+      "training": {
+        "held_out": "dmv",
+        "index_size": 24242,
+        "source_turns": {
+          "ssa": 4514,
+          "studentaid": 3665,
+          "va": 5626
+        },
+        "sparse_checks": {
+          "ssa": {
+            "g": {
+              "n": 197918,
+              "positive": 2495,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 148530,
+              "positive": 4336,
+              "max_abs_difference": 0.0
+            }
+          },
+          "studentaid": {
+            "g": {
+              "n": 148062,
+              "positive": 2530,
+              "max_abs_difference": 1.1920928955078125e-07
+            },
+            "i": {
+              "n": 111417,
+              "positive": 3883,
+              "max_abs_difference": 0.0
+            }
+          },
+          "va": {
+            "g": {
+              "n": 234950,
+              "positive": 3903,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 177301,
+              "positive": 6729,
+              "max_abs_difference": 0.0
+            }
+          }
+        },
+        "source_utterances": 25567,
+        "source_user_prefixes": 16715,
+        "semantic_candidates": {
+          "ssa": {
+            "n": 4514,
+            "mean_pool_size": 165.839389,
+            "max_pool_size": 273,
+            "in_pool": 2944,
+            "budget_reachable": 2942,
+            "modeled": 2834,
+            "modeled_in_budget": 2832
+          },
+          "studentaid": {
+            "n": 3665,
+            "mean_pool_size": 149.138608,
+            "max_pool_size": 257,
+            "in_pool": 2961,
+            "budget_reachable": 2961,
+            "modeled": 2782,
+            "modeled_in_budget": 2782
+          },
+          "va": {
+            "n": 5626,
+            "mean_pool_size": 156.800391,
+            "max_pool_size": 252,
+            "in_pool": 4316,
+            "budget_reachable": 4316,
+            "modeled": 4194,
+            "modeled_in_budget": 4194
+          }
+        }
+      },
+      "fitted": {
+        "held_out": "dmv",
+        "numpy": "1.26.4",
+        "sklearn": "1.5.1",
+        "source_folds": [
+          1,
+          2,
+          3
+        ],
+        "g": {
+          "samples": 739025,
+          "positive": 9810,
+          "dim": 113,
+          "label_sha256": "4cefd186e9ba98496532a836180b4bffcbfda68cce2e283e2aa4d1de49709b0d",
+          "score_sha256": "9fd537c823a5fc0fc455288644c2285092ad3408aa5e12532e3c9e7644c59235"
+        },
+        "i": {
+          "samples": 557031,
+          "positive": 16557,
+          "dim": 113,
+          "label_sha256": "ff5f5ee0f843f9e84ab8c4c97b0825ba37042ef60ffd7e9d56f773a3ffe37d7d",
+          "score_sha256": "a687fb815154e6c28841191e20c3529097d0ee8381542c821229cdc9b6ddb239"
+        }
+      }
+    },
+    "ssa": {
+      "training": {
+        "held_out": "ssa",
+        "index_size": 28025,
+        "source_turns": {
+          "dmv": 5527,
+          "studentaid": 3665,
+          "va": 5626
+        },
+        "sparse_checks": {
+          "dmv": {
+            "g": {
+              "n": 221538,
+              "positive": 3924,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 167239,
+              "positive": 7277,
+              "max_abs_difference": 0.0
+            }
+          },
+          "studentaid": {
+            "g": {
+              "n": 149251,
+              "positive": 2492,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 112101,
+              "positive": 3826,
+              "max_abs_difference": 0.0
+            }
+          },
+          "va": {
+            "g": {
+              "n": 235040,
+              "positive": 3906,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 177451,
+              "positive": 6727,
+              "max_abs_difference": 0.0
+            }
+          }
+        },
+        "source_utterances": 27698,
+        "source_user_prefixes": 17971,
+        "semantic_candidates": {
+          "dmv": {
+            "n": 5527,
+            "mean_pool_size": 148.174055,
+            "max_pool_size": 259,
+            "in_pool": 4441,
+            "budget_reachable": 4437,
+            "modeled": 4312,
+            "modeled_in_budget": 4310
+          },
+          "studentaid": {
+            "n": 3665,
+            "mean_pool_size": 151.266576,
+            "max_pool_size": 261,
+            "in_pool": 2947,
+            "budget_reachable": 2947,
+            "modeled": 2767,
+            "modeled_in_budget": 2767
+          },
+          "va": {
+            "n": 5626,
+            "mean_pool_size": 157.518663,
+            "max_pool_size": 262,
+            "in_pool": 4337,
+            "budget_reachable": 4336,
+            "modeled": 4211,
+            "modeled_in_budget": 4210
+          }
+        }
+      },
+      "fitted": {
+        "held_out": "ssa",
+        "numpy": "1.26.4",
+        "sklearn": "1.5.1",
+        "source_folds": [
+          0,
+          2,
+          3
+        ],
+        "g": {
+          "samples": 769414,
+          "positive": 11290,
+          "dim": 113,
+          "label_sha256": "798c86cd96502f8997a3bdce9d62072b7ec120d31b32c77624403fbca5251452",
+          "score_sha256": "46ae1d20c8c286ebdafc944b3444eab73fa1a989e66b753c04f1d96a76b7ac84"
+        },
+        "i": {
+          "samples": 579434,
+          "positive": 19613,
+          "dim": 113,
+          "label_sha256": "61eaa1ea6156e6a6b6b734bea6bfab23a6aef2628ef8ff6505e9dfb5f1087be5",
+          "score_sha256": "18d8be4ca08b42d31d9cbab11805bcd4ed06078d41fb6a872e4d9daddd6633bc"
+        }
+      }
+    },
+    "studentaid": {
+      "training": {
+        "held_out": "studentaid",
+        "index_size": 28647,
+        "source_turns": {
+          "dmv": 5527,
+          "ssa": 4514,
+          "va": 5626
+        },
+        "sparse_checks": {
+          "dmv": {
+            "g": {
+              "n": 218984,
+              "positive": 3965,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 165682,
+              "positive": 7369,
+              "max_abs_difference": 2.384185791015625e-07
+            }
+          },
+          "ssa": {
+            "g": {
+              "n": 196110,
+              "positive": 2494,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 148419,
+              "positive": 4321,
+              "max_abs_difference": 0.0
+            }
+          },
+          "va": {
+            "g": {
+              "n": 232874,
+              "positive": 3919,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 176776,
+              "positive": 6741,
+              "max_abs_difference": 0.0
+            }
+          }
+        },
+        "source_utterances": 29292,
+        "source_user_prefixes": 18948,
+        "semantic_candidates": {
+          "dmv": {
+            "n": 5527,
+            "mean_pool_size": 146.684639,
+            "max_pool_size": 259,
+            "in_pool": 4459,
+            "budget_reachable": 4455,
+            "modeled": 4330,
+            "modeled_in_budget": 4328
+          },
+          "ssa": {
+            "n": 4514,
+            "mean_pool_size": 165.995348,
+            "max_pool_size": 278,
+            "in_pool": 2942,
+            "budget_reachable": 2940,
+            "modeled": 2832,
+            "modeled_in_budget": 2830
+          },
+          "va": {
+            "n": 5626,
+            "mean_pool_size": 156.903306,
+            "max_pool_size": 259,
+            "in_pool": 4320,
+            "budget_reachable": 4320,
+            "modeled": 4202,
+            "modeled_in_budget": 4202
+          }
+        }
+      },
+      "fitted": {
+        "held_out": "studentaid",
+        "numpy": "1.26.4",
+        "sklearn": "1.5.1",
+        "source_folds": [
+          0,
+          1,
+          3
+        ],
+        "g": {
+          "samples": 831708,
+          "positive": 11364,
+          "dim": 113,
+          "label_sha256": "df935516bd4cb099428db389eae9177089af68a8789b91610f015b224b1536af",
+          "score_sha256": "4a4a675155262c3f3b3a681857cde5fb298b3ff3d2b1fd2d5084e319c8725f76"
+        },
+        "i": {
+          "samples": 624146,
+          "positive": 20311,
+          "dim": 113,
+          "label_sha256": "2cd5b0fbcc9bb1871b70efb2957618536e01302a43e9c12c653df8b94d300021",
+          "score_sha256": "18ef670a4f2e5de5a51ddf943dca5fad342c269e9fe5e663452e93e370b92858"
+        }
+      }
+    },
+    "va": {
+      "training": {
+        "held_out": "va",
+        "index_size": 26063,
+        "source_turns": {
+          "dmv": 5527,
+          "ssa": 4514,
+          "studentaid": 3665
+        },
+        "sparse_checks": {
+          "dmv": {
+            "g": {
+              "n": 218250,
+              "positive": 3951,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 165165,
+              "positive": 7334,
+              "max_abs_difference": 0.0
+            }
+          },
+          "ssa": {
+            "g": {
+              "n": 194542,
+              "positive": 2508,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 147288,
+              "positive": 4350,
+              "max_abs_difference": 0.0
+            }
+          },
+          "studentaid": {
+            "g": {
+              "n": 146718,
+              "positive": 2542,
+              "max_abs_difference": 0.0
+            },
+            "i": {
+              "n": 110035,
+              "positive": 3900,
+              "max_abs_difference": 0.0
+            }
+          }
+        },
+        "source_utterances": 26057,
+        "source_user_prefixes": 16563,
+        "semantic_candidates": {
+          "dmv": {
+            "n": 5527,
+            "mean_pool_size": 146.41433,
+            "max_pool_size": 268,
+            "in_pool": 4454,
+            "budget_reachable": 4450,
+            "modeled": 4325,
+            "modeled_in_budget": 4323
+          },
+          "ssa": {
+            "n": 4514,
+            "mean_pool_size": 164.975188,
+            "max_pool_size": 279,
+            "in_pool": 2943,
+            "budget_reachable": 2941,
+            "modeled": 2833,
+            "modeled_in_budget": 2831
+          },
+          "studentaid": {
+            "n": 3665,
+            "mean_pool_size": 148.623738,
+            "max_pool_size": 253,
+            "in_pool": 2968,
+            "budget_reachable": 2967,
+            "modeled": 2785,
+            "modeled_in_budget": 2784
+          }
+        }
+      },
+      "fitted": {
+        "held_out": "va",
+        "numpy": "1.26.4",
+        "sklearn": "1.5.1",
+        "source_folds": [
+          0,
+          1,
+          2
+        ],
+        "g": {
+          "samples": 713338,
+          "positive": 9943,
+          "dim": 113,
+          "label_sha256": "878d3d8218b40ad18a3f98a787f93a55a18ece926715091082a04b80525b1437",
+          "score_sha256": "93991404959593315f1349899db05188f8c3f7e3b1d74f00c3c2eb725749dda2"
+        },
+        "i": {
+          "samples": 538808,
+          "positive": 17312,
+          "dim": 113,
+          "label_sha256": "de2d88168ca83df15d33fd97252b2628e159119ef8736b8e576aace2bf3733a8",
+          "score_sha256": "1b35b7f433949702db983b0ae3ef98658ea8721349cb4b9c84015f88e1fb0bbd"
+        }
+      }
+    }
+  },
+  "n": 3766,
+  "dialogues": 661,
+  "document_sets": 273,
+  "seed": 20261216,
+  "resamples": 10000,
+  "ten": {
+    "metrics": {
+      "O.D": {
+        "complete": 1793,
+        "complete_pct": 47.610196,
+        "mean_words": 128.039299,
+        "mean_segments": 10.0
+      },
+      "O.I": {
+        "complete": 1760,
+        "complete_pct": 46.733935,
+        "mean_words": 129.308816,
+        "mean_segments": 10.0
+      },
+      "O.M": {
+        "complete": 1774,
+        "complete_pct": 47.105682,
+        "mean_words": 129.54461,
+        "mean_segments": 10.0
+      },
+      "O.G": {
+        "complete": 1742,
+        "complete_pct": 46.255975,
+        "mean_words": 130.938927,
+        "mean_segments": 10.0
+      },
+      "X.D": {
+        "complete": 2004,
+        "complete_pct": 53.212958,
+        "mean_words": 124.90786,
+        "mean_segments": 10.0
+      },
+      "X.I": {
+        "complete": 1948,
+        "complete_pct": 51.725969,
+        "mean_words": 126.988848,
+        "mean_segments": 10.0
+      },
+      "X.M": {
+        "complete": 1965,
+        "complete_pct": 52.177377,
+        "mean_words": 126.472916,
+        "mean_segments": 10.0
+      },
+      "X.G": {
+        "complete": 1950,
+        "complete_pct": 51.779076,
+        "mean_words": 127.635953,
+        "mean_segments": 10.0
+      }
+    },
+    "contrasts": {
+      "X.D_vs_O.D": {
+        "win": 364,
+        "loss": 153,
+        "net": 211,
+        "difference_pp": 5.602762,
+        "ci95_dialogue": [
+          4.471552,
+          6.748958
+        ],
+        "ci95_docset": [
+          4.077922,
+          7.187084
+        ]
+      },
+      "X.I_vs_O.I": {
+        "win": 335,
+        "loss": 147,
+        "net": 188,
+        "difference_pp": 4.992034,
+        "ci95_dialogue": [
+          3.825692,
+          6.126798
+        ],
+        "ci95_docset": [
+          3.613793,
+          6.511741
+        ]
+      },
+      "X.M_vs_O.M": {
+        "win": 347,
+        "loss": 156,
+        "net": 191,
+        "difference_pp": 5.071694,
+        "ci95_dialogue": [
+          3.921542,
+          6.236618
+        ],
+        "ci95_docset": [
+          3.603347,
+          6.595854
+        ]
+      },
+      "X.G_vs_O.G": {
+        "win": 369,
+        "loss": 161,
+        "net": 208,
+        "difference_pp": 5.523101,
+        "ci95_dialogue": [
+          4.316882,
+          6.71266
+        ],
+        "ci95_docset": [
+          4.051925,
+          7.045857
+        ]
+      },
+      "X.D_vs_X.I": {
+        "win": 175,
+        "loss": 119,
+        "net": 56,
+        "difference_pp": 1.486989,
+        "ci95_dialogue": [
+          0.60878,
+          2.36451
+        ],
+        "ci95_docset": [
+          0.518112,
+          2.466846
+        ]
+      },
+      "X.D_vs_X.M": {
+        "win": 73,
+        "loss": 34,
+        "net": 39,
+        "difference_pp": 1.035582,
+        "ci95_dialogue": [
+          0.505719,
+          1.560455
+        ],
+        "ci95_docset": [
+          0.41828,
+          1.690296
+        ]
+      },
+      "X.D_vs_X.G": {
+        "win": 101,
+        "loss": 47,
+        "net": 54,
+        "difference_pp": 1.433882,
+        "ci95_dialogue": [
+          0.818277,
+          2.057518
+        ],
+        "ci95_docset": [
+          0.78409,
+          2.112873
+        ]
+      },
+      "O.D_vs_O.I": {
+        "win": 154,
+        "loss": 121,
+        "net": 33,
+        "difference_pp": 0.876261,
+        "ci95_dialogue": [
+          0.026462,
+          1.75816
+        ],
+        "ci95_docset": [
+          -0.053807,
+          1.799222
+        ]
+      }
+    },
+    "subsets": {
+      "dmv": {
+        "n": 967,
+        "complete": {
+          "O.D": 473,
+          "O.I": 454,
+          "O.M": 460,
+          "O.G": 465,
+          "X.D": 548,
+          "X.I": 508,
+          "X.M": 535,
+          "X.G": 525
+        },
+        "X.D_vs_O.D": {
+          "win": 109,
+          "loss": 34,
+          "net": 75,
+          "difference_pp": 7.755946,
+          "ci95_dialogue": [
+            5.435841,
+            10.093836
+          ],
+          "ci95_docset": [
+            5.321264,
+            10.385574
+          ]
+        }
+      },
+      "ssa": {
+        "n": 982,
+        "complete": {
+          "O.D": 344,
+          "O.I": 350,
+          "O.M": 341,
+          "O.G": 319,
+          "X.D": 416,
+          "X.I": 406,
+          "X.M": 400,
+          "X.G": 394
+        },
+        "X.D_vs_O.D": {
+          "win": 115,
+          "loss": 43,
+          "net": 72,
+          "difference_pp": 7.331976,
+          "ci95_dialogue": [
+            5.13626,
+            9.447236
+          ],
+          "ci95_docset": [
+            4.909078,
+            9.725191
+          ]
+        }
+      },
+      "studentaid": {
+        "n": 733,
+        "complete": {
+          "O.D": 428,
+          "O.I": 426,
+          "O.M": 433,
+          "O.G": 431,
+          "X.D": 464,
+          "X.I": 463,
+          "X.M": 459,
+          "X.G": 467
+        },
+        "X.D_vs_O.D": {
+          "win": 64,
+          "loss": 28,
+          "net": 36,
+          "difference_pp": 4.911323,
+          "ci95_dialogue": [
+            2.275694,
+            7.575858
+          ],
+          "ci95_docset": [
+            1.451326,
+            8.091024
+          ]
+        }
+      },
+      "va": {
+        "n": 1084,
+        "complete": {
+          "O.D": 548,
+          "O.I": 530,
+          "O.M": 540,
+          "O.G": 527,
+          "X.D": 576,
+          "X.I": 571,
+          "X.M": 571,
+          "X.G": 564
+        },
+        "X.D_vs_O.D": {
+          "win": 76,
+          "loss": 48,
+          "net": 28,
+          "difference_pp": 2.583026,
+          "ci95_dialogue": [
+            0.550952,
+            4.670394
+          ],
+          "ci95_docset": [
+            -0.332478,
+            6.383306
+          ]
+        }
+      },
+      "single": {
+        "n": 2163,
+        "complete": {
+          "O.D": 1137,
+          "O.I": 1147,
+          "O.M": 1154,
+          "O.G": 1139,
+          "X.D": 1243,
+          "X.I": 1254,
+          "X.M": 1229,
+          "X.G": 1231
+        },
+        "X.D_vs_O.D": {
+          "win": 190,
+          "loss": 84,
+          "net": 106,
+          "difference_pp": 4.900601,
+          "ci95_dialogue": [
+            3.377096,
+            6.415683
+          ],
+          "ci95_docset": [
+            3.123602,
+            6.768039
+          ]
+        }
+      },
+      "multiple": {
+        "n": 1603,
+        "complete": {
+          "O.D": 656,
+          "O.I": 613,
+          "O.M": 620,
+          "O.G": 603,
+          "X.D": 761,
+          "X.I": 694,
+          "X.M": 736,
+          "X.G": 719
+        },
+        "X.D_vs_O.D": {
+          "win": 174,
+          "loss": 69,
+          "net": 105,
+          "difference_pp": 6.550218,
+          "ci95_dialogue": [
+            4.77395,
+            8.333333
+          ],
+          "ci95_docset": [
+            4.259017,
+            8.974396
+          ]
+        }
+      },
+      "same_doc": {
+        "n": 2868,
+        "complete": {
+          "O.D": 1512,
+          "O.I": 1480,
+          "O.M": 1499,
+          "O.G": 1468,
+          "X.D": 1627,
+          "X.I": 1581,
+          "X.M": 1599,
+          "X.G": 1580
+        },
+        "X.D_vs_O.D": {
+          "win": 244,
+          "loss": 129,
+          "net": 115,
+          "difference_pp": 4.009763,
+          "ci95_dialogue": [
+            2.756118,
+            5.303559
+          ],
+          "ci95_docset": [
+            2.441499,
+            5.583623
+          ]
+        }
+      },
+      "switched": {
+        "n": 898,
+        "complete": {
+          "O.D": 281,
+          "O.I": 280,
+          "O.M": 275,
+          "O.G": 274,
+          "X.D": 377,
+          "X.I": 367,
+          "X.M": 366,
+          "X.G": 370
+        },
+        "X.D_vs_O.D": {
+          "win": 120,
+          "loss": 24,
+          "net": 96,
+          "difference_pp": 10.690423,
+          "ci95_dialogue": [
+            8.285784,
+            13.178295
+          ],
+          "ci95_docset": [
+            7.674071,
+            13.911084
+          ]
+        }
+      },
+      "no_prev_doc": {
+        "n": 0,
+        "complete": {
+          "O.D": 0,
+          "O.I": 0,
+          "O.M": 0,
+          "O.G": 0,
+          "X.D": 0,
+          "X.I": 0,
+          "X.M": 0,
+          "X.G": 0
+        }
+      },
+      "old_reachable": {
+        "n": 2495,
+        "complete": {
+          "O.D": 1793,
+          "O.I": 1760,
+          "O.M": 1774,
+          "O.G": 1742,
+          "X.D": 1877,
+          "X.I": 1828,
+          "X.M": 1843,
+          "X.G": 1825
+        },
+        "X.D_vs_O.D": {
+          "win": 237,
+          "loss": 153,
+          "net": 84,
+          "difference_pp": 3.366733,
+          "ci95_dialogue": [
+            1.855587,
+            4.91404
+          ],
+          "ci95_docset": [
+            1.601028,
+            5.162889
+          ]
+        }
+      },
+      "newly_reachable": {
+        "n": 256,
+        "complete": {
+          "O.D": 0,
+          "O.I": 0,
+          "O.M": 0,
+          "O.G": 0,
+          "X.D": 127,
+          "X.I": 120,
+          "X.M": 122,
+          "X.G": 125
+        },
+        "X.D_vs_O.D": {
+          "win": 127,
+          "loss": 0,
+          "net": 127,
+          "difference_pp": 49.609375,
+          "ci95_dialogue": [
+            43.396226,
+            55.598456
+          ],
+          "ci95_docset": [
+            42.279337,
+            56.31769
+          ]
+        }
+      },
+      "outside_both": {
+        "n": 1015,
+        "complete": {
+          "O.D": 0,
+          "O.I": 0,
+          "O.M": 0,
+          "O.G": 0,
+          "X.D": 0,
+          "X.I": 0,
+          "X.M": 0,
+          "X.G": 0
+        },
+        "X.D_vs_O.D": {
+          "win": 0,
+          "loss": 0,
+          "net": 0,
+          "difference_pp": 0.0,
+          "ci95_dialogue": [
+            0.0,
+            0.0
+          ],
+          "ci95_docset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "cap_F_words": {
+    "metrics": {
+      "O.D": {
+        "complete": 1767,
+        "complete_pct": 46.919809,
+        "mean_words": 115.351832,
+        "mean_segments": 9.95008
+      },
+      "O.I": {
+        "complete": 1717,
+        "complete_pct": 45.59214,
+        "mean_words": 115.878917,
+        "mean_segments": 9.972119
+      },
+      "O.M": {
+        "complete": 1742,
+        "complete_pct": 46.255975,
+        "mean_words": 116.547796,
+        "mean_segments": 9.975571
+      },
+      "O.G": {
+        "complete": 1685,
+        "complete_pct": 44.742432,
+        "mean_words": 116.965746,
+        "mean_segments": 9.701275
+      },
+      "X.D": {
+        "complete": 1968,
+        "complete_pct": 52.257037,
+        "mean_words": 113.058683,
+        "mean_segments": 9.941052
+      },
+      "X.I": {
+        "complete": 1919,
+        "complete_pct": 50.955921,
+        "mean_words": 114.233935,
+        "mean_segments": 9.96495
+      },
+      "X.M": {
+        "complete": 1917,
+        "complete_pct": 50.902815,
+        "mean_words": 114.155337,
+        "mean_segments": 9.969995
+      },
+      "X.G": {
+        "complete": 1889,
+        "complete_pct": 50.15932,
+        "mean_words": 114.923526,
+        "mean_segments": 9.729421
+      }
+    },
+    "contrasts": {
+      "X.D_vs_O.D": {
+        "win": 354,
+        "loss": 153,
+        "net": 201,
+        "difference_pp": 5.337228,
+        "ci95_dialogue": [
+          4.220846,
+          6.480762
+        ],
+        "ci95_docset": [
+          3.80269,
+          6.950583
+        ]
+      },
+      "X.I_vs_O.I": {
+        "win": 343,
+        "loss": 141,
+        "net": 202,
+        "difference_pp": 5.363781,
+        "ci95_dialogue": [
+          4.228677,
+          6.480787
+        ],
+        "ci95_docset": [
+          3.975831,
+          6.878863
+        ]
+      },
+      "X.M_vs_O.M": {
+        "win": 336,
+        "loss": 161,
+        "net": 175,
+        "difference_pp": 4.64684,
+        "ci95_dialogue": [
+          3.539255,
+          5.777423
+        ],
+        "ci95_docset": [
+          3.209844,
+          6.193271
+        ]
+      },
+      "X.G_vs_O.G": {
+        "win": 367,
+        "loss": 163,
+        "net": 204,
+        "difference_pp": 5.416888,
+        "ci95_dialogue": [
+          4.237907,
+          6.620802
+        ],
+        "ci95_docset": [
+          3.942408,
+          6.978042
+        ]
+      },
+      "X.D_vs_X.I": {
+        "win": 176,
+        "loss": 127,
+        "net": 49,
+        "difference_pp": 1.301115,
+        "ci95_dialogue": [
+          0.427236,
+          2.179112
+        ],
+        "ci95_docset": [
+          0.464965,
+          2.149442
+        ]
+      },
+      "X.D_vs_X.M": {
+        "win": 83,
+        "loss": 32,
+        "net": 51,
+        "difference_pp": 1.354222,
+        "ci95_dialogue": [
+          0.794691,
+          1.928668
+        ],
+        "ci95_docset": [
+          0.713846,
+          2.010684
+        ]
+      },
+      "X.D_vs_X.G": {
+        "win": 125,
+        "loss": 46,
+        "net": 79,
+        "difference_pp": 2.097716,
+        "ci95_dialogue": [
+          1.445002,
+          2.768168
+        ],
+        "ci95_docset": [
+          1.409116,
+          2.827459
+        ]
+      },
+      "O.D_vs_O.I": {
+        "win": 166,
+        "loss": 116,
+        "net": 50,
+        "difference_pp": 1.327669,
+        "ci95_dialogue": [
+          0.450686,
+          2.188061
+        ],
+        "ci95_docset": [
+          0.409011,
+          2.237677
+        ]
+      }
+    },
+    "subsets": {
+      "dmv": {
+        "n": 967,
+        "complete": {
+          "O.D": 467,
+          "O.I": 443,
+          "O.M": 456,
+          "O.G": 451,
+          "X.D": 532,
+          "X.I": 505,
+          "X.M": 519,
+          "X.G": 508
+        },
+        "X.D_vs_O.D": {
+          "win": 107,
+          "loss": 42,
+          "net": 65,
+          "difference_pp": 6.72182,
+          "ci95_dialogue": [
+            4.42831,
+            9.044415
+          ],
+          "ci95_docset": [
+            4.267698,
+            9.363714
+          ]
+        }
+      },
+      "ssa": {
+        "n": 982,
+        "complete": {
+          "O.D": 329,
+          "O.I": 339,
+          "O.M": 331,
+          "O.G": 300,
+          "X.D": 405,
+          "X.I": 394,
+          "X.M": 385,
+          "X.G": 377
+        },
+        "X.D_vs_O.D": {
+          "win": 112,
+          "loss": 36,
+          "net": 76,
+          "difference_pp": 7.739308,
+          "ci95_dialogue": [
+            5.600815,
+            9.866393
+          ],
+          "ci95_docset": [
+            5.074951,
+            10.44226
+          ]
+        }
+      },
+      "studentaid": {
+        "n": 733,
+        "complete": {
+          "O.D": 430,
+          "O.I": 422,
+          "O.M": 427,
+          "O.G": 419,
+          "X.D": 463,
+          "X.I": 458,
+          "X.M": 455,
+          "X.G": 457
+        },
+        "X.D_vs_O.D": {
+          "win": 61,
+          "loss": 28,
+          "net": 33,
+          "difference_pp": 4.502046,
+          "ci95_dialogue": [
+            2.01864,
+            6.979941
+          ],
+          "ci95_docset": [
+            1.263784,
+            7.816129
+          ]
+        }
+      },
+      "va": {
+        "n": 1084,
+        "complete": {
+          "O.D": 541,
+          "O.I": 513,
+          "O.M": 528,
+          "O.G": 515,
+          "X.D": 568,
+          "X.I": 562,
+          "X.M": 558,
+          "X.G": 547
+        },
+        "X.D_vs_O.D": {
+          "win": 74,
+          "loss": 47,
+          "net": 27,
+          "difference_pp": 2.490775,
+          "ci95_dialogue": [
+            0.380192,
+            4.604052
+          ],
+          "ci95_docset": [
+            -0.382653,
+            6.243919
+          ]
+        }
+      },
+      "single": {
+        "n": 2163,
+        "complete": {
+          "O.D": 1134,
+          "O.I": 1124,
+          "O.M": 1136,
+          "O.G": 1114,
+          "X.D": 1231,
+          "X.I": 1238,
+          "X.M": 1215,
+          "X.G": 1209
+        },
+        "X.D_vs_O.D": {
+          "win": 181,
+          "loss": 84,
+          "net": 97,
+          "difference_pp": 4.484512,
+          "ci95_dialogue": [
+            3.051635,
+            5.909511
+          ],
+          "ci95_docset": [
+            2.820963,
+            6.265926
+          ]
+        }
+      },
+      "multiple": {
+        "n": 1603,
+        "complete": {
+          "O.D": 633,
+          "O.I": 593,
+          "O.M": 606,
+          "O.G": 571,
+          "X.D": 737,
+          "X.I": 681,
+          "X.M": 702,
+          "X.G": 680
+        },
+        "X.D_vs_O.D": {
+          "win": 173,
+          "loss": 69,
+          "net": 104,
+          "difference_pp": 6.487835,
+          "ci95_dialogue": [
+            4.755725,
+            8.229459
+          ],
+          "ci95_docset": [
+            4.185262,
+            8.903717
+          ]
+        }
+      },
+      "same_doc": {
+        "n": 2868,
+        "complete": {
+          "O.D": 1496,
+          "O.I": 1450,
+          "O.M": 1471,
+          "O.G": 1422,
+          "X.D": 1600,
+          "X.I": 1560,
+          "X.M": 1569,
+          "X.G": 1529
+        },
+        "X.D_vs_O.D": {
+          "win": 235,
+          "loss": 131,
+          "net": 104,
+          "difference_pp": 3.62622,
+          "ci95_dialogue": [
+            2.3726,
+            4.919185
+          ],
+          "ci95_docset": [
+            2.059918,
+            5.223191
+          ]
+        }
+      },
+      "switched": {
+        "n": 898,
+        "complete": {
+          "O.D": 271,
+          "O.I": 267,
+          "O.M": 271,
+          "O.G": 263,
+          "X.D": 368,
+          "X.I": 359,
+          "X.M": 348,
+          "X.G": 360
+        },
+        "X.D_vs_O.D": {
+          "win": 119,
+          "loss": 22,
+          "net": 97,
+          "difference_pp": 10.801782,
+          "ci95_dialogue": [
+            8.389225,
+            13.22691
+          ],
+          "ci95_docset": [
+            7.708328,
+            14.123599
+          ]
+        }
+      },
+      "no_prev_doc": {
+        "n": 0,
+        "complete": {
+          "O.D": 0,
+          "O.I": 0,
+          "O.M": 0,
+          "O.G": 0,
+          "X.D": 0,
+          "X.I": 0,
+          "X.M": 0,
+          "X.G": 0
+        }
+      },
+      "old_reachable": {
+        "n": 2495,
+        "complete": {
+          "O.D": 1767,
+          "O.I": 1717,
+          "O.M": 1742,
+          "O.G": 1685,
+          "X.D": 1845,
+          "X.I": 1809,
+          "X.M": 1805,
+          "X.G": 1776
+        },
+        "X.D_vs_O.D": {
+          "win": 231,
+          "loss": 153,
+          "net": 78,
+          "difference_pp": 3.126253,
+          "ci95_dialogue": [
+            1.610857,
+            4.676365
+          ],
+          "ci95_docset": [
+            1.395271,
+            4.902698
+          ]
+        }
+      },
+      "newly_reachable": {
+        "n": 256,
+        "complete": {
+          "O.D": 0,
+          "O.I": 0,
+          "O.M": 0,
+          "O.G": 0,
+          "X.D": 123,
+          "X.I": 110,
+          "X.M": 112,
+          "X.G": 113
+        },
+        "X.D_vs_O.D": {
+          "win": 123,
+          "loss": 0,
+          "net": 123,
+          "difference_pp": 48.046875,
+          "ci95_dialogue": [
+            42.040816,
+            53.875969
+          ],
+          "ci95_docset": [
+            40.926641,
+            54.642857
+          ]
+        }
+      },
+      "outside_both": {
+        "n": 1015,
+        "complete": {
+          "O.D": 0,
+          "O.I": 0,
+          "O.M": 0,
+          "O.G": 0,
+          "X.D": 0,
+          "X.I": 0,
+          "X.M": 0,
+          "X.G": 0
+        },
+        "X.D_vs_O.D": {
+          "win": 0,
+          "loss": 0,
+          "net": 0,
+          "difference_pp": 0.0,
+          "ci95_dialogue": [
+            0.0,
+            0.0
+          ],
+          "ci95_docset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

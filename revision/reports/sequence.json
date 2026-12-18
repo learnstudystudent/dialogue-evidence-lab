@@ -1,0 +1,6 @@
+{
+  "three_turn_sequences": 41802,
+  "max_fields_sequence": 4,
+  "worst_case_bounds": 70,
+  "max_fields_bounds": 5
+}

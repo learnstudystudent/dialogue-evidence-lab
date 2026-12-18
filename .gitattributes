@@ -1,0 +1,9 @@
+# Archives are verified byte for byte, including files with mixed historical line endings.
+* -text -filter
+*.pdf binary
+*.npz binary
+*.jsonl linguist-generated
+*.npz linguist-generated
+*.html linguist-documentation
+*.tex linguist-documentation
+*.lean linguist-language=Lean

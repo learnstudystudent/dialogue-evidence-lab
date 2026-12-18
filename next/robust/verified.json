@@ -1,0 +1,11 @@
+{
+  "tables": 2780,
+  "fibers": 2373,
+  "all_pairs": 1753200,
+  "ambiguous": 361,
+  "api_pairs": 280432,
+  "regret_cases": 14742,
+  "pair_witnesses": 32239,
+  "infeasible_rejections": 3,
+  "boundary_rejections": 1
+}

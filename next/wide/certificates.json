@@ -1,0 +1,770 @@
+[
+  {
+    "instance": {
+      "start_mass": [
+        2,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "end_mass": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "costs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "max_items": 2,
+      "max_cost": 2,
+      "width": 4,
+      "break_after": []
+    },
+    "total_mass": 6,
+    "rounds": 8,
+    "optimal": true,
+    "bounds_mass": [
+      "5/6",
+      "5/6"
+    ],
+    "bounds_normalized": [
+      "5/36",
+      "5/36"
+    ],
+    "selection": [
+      {
+        "probability": "1/3",
+        "selected": [
+          4,
+          5
+        ]
+      },
+      {
+        "probability": "1/6",
+        "selected": [
+          2,
+          3
+        ]
+      },
+      {
+        "probability": "1/3",
+        "selected": [
+          3,
+          4
+        ]
+      },
+      {
+        "probability": "1/6",
+        "selected": [
+          2,
+          4
+        ]
+      }
+    ],
+    "worst_case": {
+      "rival": [
+        2,
+        3
+      ],
+      "rival_score": 2,
+      "intervals": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          6,
+          1
+        ]
+      ],
+      "expected_score": "7/6"
+    },
+    "opponent": [
+      {
+        "probability": "1/2",
+        "rival": [
+          2,
+          3
+        ],
+        "rival_score": 2,
+        "intervals": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/6",
+        "rival": [
+          3,
+          4
+        ],
+        "rival_score": 2,
+        "intervals": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/6",
+        "rival": [
+          4,
+          5
+        ],
+        "rival_score": 2,
+        "intervals": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/6",
+        "rival": [
+          2,
+          4
+        ],
+        "rival_score": 2,
+        "intervals": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ]
+        ]
+      }
+    ],
+    "best_fixed_response": [
+      4,
+      5
+    ]
+  },
+  {
+    "instance": {
+      "start_mass": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "end_mass": [
+        0,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "costs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "max_items": 3,
+      "max_cost": 3,
+      "width": 5,
+      "break_after": []
+    },
+    "total_mass": 6,
+    "rounds": 8,
+    "optimal": true,
+    "bounds_mass": [
+      "2/3",
+      "2/3"
+    ],
+    "bounds_normalized": [
+      "1/9",
+      "1/9"
+    ],
+    "selection": [
+      {
+        "probability": "1/3",
+        "selected": [
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "probability": "1/3",
+        "selected": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "probability": "1/3",
+        "selected": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "worst_case": {
+      "rival": [
+        2,
+        5,
+        6
+      ],
+      "rival_score": 3,
+      "intervals": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          4,
+          6,
+          1
+        ],
+        [
+          5,
+          6,
+          1
+        ]
+      ],
+      "expected_score": "7/3"
+    },
+    "opponent": [
+      {
+        "probability": "1/3",
+        "rival": [
+          1,
+          2,
+          5
+        ],
+        "rival_score": 3,
+        "intervals": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/3",
+        "rival": [
+          1,
+          2,
+          4
+        ],
+        "rival_score": 3,
+        "intervals": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/3",
+        "rival": [
+          2,
+          5,
+          6
+        ],
+        "rival_score": 3,
+        "intervals": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ]
+      }
+    ],
+    "best_fixed_response": [
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "instance": {
+      "start_mass": [
+        2,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "end_mass": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "costs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "max_items": 3,
+      "max_cost": 3,
+      "width": 6,
+      "break_after": []
+    },
+    "total_mass": 6,
+    "rounds": 8,
+    "optimal": true,
+    "bounds_mass": [
+      "4/5",
+      "4/5"
+    ],
+    "bounds_normalized": [
+      "2/15",
+      "2/15"
+    ],
+    "selection": [
+      {
+        "probability": "2/5",
+        "selected": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "probability": "1/5",
+        "selected": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "probability": "1/5",
+        "selected": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "probability": "1/5",
+        "selected": [
+          2,
+          4,
+          5
+        ]
+      }
+    ],
+    "worst_case": {
+      "rival": [
+        4,
+        5,
+        6
+      ],
+      "rival_score": 2,
+      "intervals": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          4,
+          6,
+          2
+        ]
+      ],
+      "expected_score": "6/5"
+    },
+    "opponent": [
+      {
+        "probability": "1/5",
+        "rival": [
+          4,
+          5,
+          6
+        ],
+        "rival_score": 2,
+        "intervals": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            2
+          ]
+        ]
+      },
+      {
+        "probability": "1/5",
+        "rival": [
+          1,
+          2,
+          4
+        ],
+        "rival_score": 3,
+        "intervals": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            4,
+            2
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            2,
+            6,
+            2
+          ]
+        ]
+      },
+      {
+        "probability": "1/5",
+        "rival": [
+          2,
+          3,
+          4
+        ],
+        "rival_score": 3,
+        "intervals": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            6,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "2/5",
+        "rival": [
+          2,
+          4,
+          5
+        ],
+        "rival_score": 3,
+        "intervals": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            1,
+            6,
+            1
+          ],
+          [
+            2,
+            6,
+            1
+          ]
+        ]
+      }
+    ],
+    "best_fixed_response": [
+      4,
+      5,
+      6
+    ]
+  }
+]

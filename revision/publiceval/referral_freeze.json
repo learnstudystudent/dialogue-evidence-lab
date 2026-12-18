@@ -1,0 +1,11 @@
+{
+  "stage": "Scoring plan and source fixed before referral evaluation",
+  "files": {
+    "publiceval/referral_score.py": "7b92e7c1d62e67479dbf69032921dcbfe4e692eb6efd97e7d6f4ef108025d7d7",
+    "publiceval/REFERRAL_PROTOCOL.md": "428b38b6f0ccc65e6ddf6de981dd4333f74134590c721615b10af91d9760039f",
+    "publiceval/multiwoz/inputs.py": "fad2e7c72014f701da316f844763f48e448914170afafd068aed822eb40230d9",
+    "publiceval/tolerance.py": "ecf2cb34d8968a6895e21362fc80735f687d53251339d6e44da2fd407cf1e3ad",
+    "engine/window.py": "a5baf6a4fa90a6d18e7c55c131ae83ea2954dc694a15e428dc751b27fbdf06ec",
+    "publiceval/referrals/protocol.json": "7d43beae56e5e59f04520c138570613a2c474c93b7f4a42a91516d09d3204496"
+  }
+}

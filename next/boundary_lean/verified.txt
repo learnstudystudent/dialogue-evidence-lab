@@ -1,0 +1,70 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+IntervalCode.lean sha256_lf=6fca3b1c06001e111284e70caf0e56453bbfb845204039962c29c0888ea611ce
+replaying IntervalCode
+PASS IntervalCode theorems=24 definitions=0
+VisibleRoof.lean sha256_lf=21d65214db2f32a2bbdd841754edbdae288fc0a3991b5deda0f59bde3351d91a
+replaying VisibleRoof
+PASS VisibleRoof theorems=42 definitions=2
+PathBudget.lean sha256_lf=7221a7ab0ae04d5f74ed13322c594e6cc3cc3574f75bbbd15b078bf5ffd310f8
+replaying PathBudget
+PASS PathBudget theorems=32 definitions=0
+RankCoupling.lean sha256_lf=aa92a826f94d45b87204970e9ea771bf1356b5a028b75e96374e58fba0352865
+replaying RankCoupling
+PASS RankCoupling theorems=32 definitions=0
+IsolatedGain.lean sha256_lf=beacf022a898e9666d394c86720eb8dc2b71f30bd41b6821a881f6642b33b357
+replaying IsolatedGain
+PASS IsolatedGain theorems=38 definitions=0
+RegretBranch.lean sha256_lf=0725261052bd277bd7d391bb26a4924d4dcc0f69c089876bd55000668dfd11b1
+replaying RegretBranch
+PASS RegretBranch theorems=28 definitions=0
+Packing.lean sha256_lf=e6b3f311455bbac55be2c8c9d58f721fce36ed7b7d633691ca9df9bd15b34bbe
+replaying Packing
+PASS Packing theorems=40 definitions=0
+HiddenDraw.lean sha256_lf=eb3b6d61c1adf1a47ca8d4e1a365d082f7bc88c854b66c0c7cb2e8175d2d9544
+replaying HiddenDraw
+PASS HiddenDraw theorems=62 definitions=0
+WidthBoundary.lean sha256_lf=8a54ebe0c35f92c2163b28117053a0e6e3d059b2fbebb91218aea48a2470e0ab
+replaying WidthBoundary
+'WidthBoundary.inactive_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.inactive_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.comb_inactive_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.comb_inactive_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.valid_comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.top_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cover_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cover_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cover_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cover_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cover_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cover_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cover_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.sharp_from_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.profile4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.profile5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.cornerA' depends on axioms: [propext, Quot.sound]
+'WidthBoundary.cornerB' depends on axioms: [propext, Quot.sound]
+'WidthBoundary.cornerC' depends on axioms: [propext, Quot.sound]
+'WidthBoundary.cornerD' depends on axioms: [propext, Quot.sound]
+'WidthBoundary.four_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.four_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.four_secret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.five_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.five_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.five_secret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.coin_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.coin_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.four_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.five_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.gap_identity' depends on axioms: [propext, Quot.sound]
+'WidthBoundary.failure_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.boundary4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.boundary5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthBoundary.unique_coefficients' depends on axioms: [propext, Quot.sound]
+PASS WidthBoundary theorems=41 definitions=0
+PASS modules=9 unique_theorems=339 checked_definitions=2 axiom_reports=341

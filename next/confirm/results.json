@@ -1,0 +1,95 @@
+{
+  "lock_sha256": "7240c2628ea75b0d39a441aa06a1313cf61de3d9e18cababb6728a10dc577628",
+  "prelabel_predictions": 1193,
+  "prediction_sha256": "20500672fef466e890317baa51f36e5be33a11c455302c449f0175fafb23136c",
+  "source_sha256": {
+    "train.json": "7c634ec45b8026e095b5fb8ed74147c4567e9474596ec4ed3866eec2434d1085",
+    "bm25_train.json": "be84271c045c7fcf789addf39127a1884a9dcbc6659bb742b1e229784040d9e1"
+  },
+  "original_paragraphs": 24585,
+  "catalog_sentences": 121237,
+  "catalog_words": 2530973,
+  "results": {
+    "n": 1168,
+    "dialogs": 249,
+    "reachable": {
+      "catalog": 273,
+      "catalog_and_budget": 218,
+      "pool_and_budget": 138
+    },
+    "alternatives": {
+      "1": 494,
+      "2": 674
+    },
+    "methods": {
+      "F": {
+        "hits": 42,
+        "complete_paragraphs": 1016,
+        "empty": 0,
+        "more_paragraphs": 0,
+        "loses_protected_paragraphs": 0,
+        "sentences": 11680,
+        "words": 246850,
+        "avg_sentences": 10.0,
+        "avg_words": 211.344178
+      },
+      "keep.strict": {
+        "hits": 71,
+        "complete_paragraphs": 3641,
+        "empty": 1,
+        "more_paragraphs": 1117,
+        "loses_protected_paragraphs": 0,
+        "sentences": 9976,
+        "words": 212673,
+        "avg_sentences": 8.541096,
+        "avg_words": 182.083048
+      },
+      "direct": {
+        "hits": 69,
+        "complete_paragraphs": 3689,
+        "empty": 1,
+        "more_paragraphs": 1131,
+        "loses_protected_paragraphs": 84,
+        "sentences": 10040,
+        "words": 212665,
+        "avg_sentences": 8.59589,
+        "avg_words": 182.076199
+      }
+    },
+    "comparisons": {
+      "keep.strict minus F": {
+        "win": 29,
+        "loss": 0,
+        "net": 29,
+        "pp": 2.482877,
+        "ci_dialog": [
+          1.526685,
+          3.556308
+        ],
+        "positive_dialogs": 24
+      },
+      "direct minus F": {
+        "win": 30,
+        "loss": 3,
+        "net": 27,
+        "pp": 2.311644,
+        "ci_dialog": [
+          1.285347,
+          3.424071
+        ],
+        "positive_dialogs": 25
+      },
+      "keep.strict minus direct": {
+        "win": 3,
+        "loss": 1,
+        "net": 2,
+        "pp": 0.171233,
+        "ci_dialog": [
+          -0.169348,
+          0.518135
+        ],
+        "positive_dialogs": 3
+      }
+    }
+  }
+}

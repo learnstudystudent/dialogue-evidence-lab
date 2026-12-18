@@ -1,0 +1,47 @@
+[
+  {
+    "file": "dialogue-revision-20261216.zip",
+    "sha256": "bfd62beb7b9f83b6b7f1a88d4b965f7f899fe98b62347378faa1b2b642bd0c54",
+    "bytes": 75327,
+    "files": 35,
+    "dir": null,
+    "manifest": "SHA256SUMS.txt",
+    "manifest_hash": "1fb5f6abe29d0b0d2ac75ba8925d88f803580281bdb7a1efae8f5a1e941af9cf"
+  },
+  {
+    "file": "dialogue-revision-phase2-20261216.zip",
+    "sha256": "4e204f508b30557630a7199a53c2029ba8823af174307926ea2602b702790b34",
+    "bytes": 199108,
+    "files": 97,
+    "dir": null,
+    "manifest": "SHA256SUMS.txt",
+    "manifest_hash": "bf03dfb81239ac180a79a0cf73117a795cc98a4107c5676c42f3a9e748baec7d"
+  },
+  {
+    "file": "dialogue-revision-phase3-20261216.zip",
+    "sha256": "1b281e0a5282fc9ccab6d5837aadc0b1d490c0ebadeb4573868e38c8b0a52dfa",
+    "bytes": 73562217,
+    "files": 446,
+    "dir": "revision",
+    "manifest": "SHA256SUMS.txt",
+    "manifest_hash": "23acbe64a469622a7faab647d3a23d26d5260a1120ad171762709f08863b4562"
+  },
+  {
+    "file": "nlp-evidence-20261216.zip",
+    "sha256": "b6214e80b0506250bebe58bd5ba703054e56494c77694572d6266204729ac50d",
+    "bytes": 1991537,
+    "files": 409,
+    "dir": "next",
+    "manifest": "next/MANIFEST.sha256",
+    "manifest_hash": "992e98655ca7bda552dbdc4f7cbad55d594c94e3fd02c425ac1f8ac7dc86931e"
+  },
+  {
+    "file": "nlp-frontiers-20261216.zip",
+    "sha256": "2a30e7ebbbb8aa606c82486fb9756988d4faa11552ec855417f7dfe706876293",
+    "bytes": 1036955,
+    "files": 146,
+    "dir": "frontiers",
+    "manifest": "SHA256SUMS.txt",
+    "manifest_hash": "fd748d89daddfbfa7cc9a9c21c28f615df4957267522b2f2de8112ad9e3adbe5"
+  }
+]

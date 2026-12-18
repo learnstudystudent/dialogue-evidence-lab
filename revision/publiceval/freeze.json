@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-15T18:42:25.482097+00:00",
+  "files": {
+    "publiceval/train.py": "1f11106f04165b5fec015a2b5e54c67c0941024b83017c2ac0b515e94983decb",
+    "publiceval/data.py": "349aeec0eda0ad6be57edc05658366b3c3a1dc2042d39ff63084f8126b426df5",
+    "publiceval/PROTOCOL.md": "66043e0cecb0dfffdfa2897aef9a8916e10b2c8dba5baa418e31d81226177a0f",
+    "experiments/crosswoz/task.py": "51b12a23d53678066e4353ecbba809c13f02752f25bcff10debc175601eff800",
+    "experiments/crosswoz/infer.py": "ca632797205e79e8108991425581f8bb84e2201d49e67ad1435f38812639ce52",
+    "experiments/strong/requests4.py": "7c57ed05a5788be01e7b3db8c7b3404382400136ea5c4144c08dd9f189b29600",
+    "experiments/requests/test.jsonl": "130284c3c7cd03220db48898515e6ae484dd3d9432d346d5f21be544249b6d22",
+    "experiments/requests/val.jsonl": "094689ff7d34e322b9d18b4bac0d212b1bc72486e70580f34d62c78d7e19f988",
+    "experiments/crosswoz/val.jsonl": "b82ee40953ac663c42ead6b38b9f7c71e26793a83bc77675462f970c0cb1bfe0",
+    "experiments/crosswoz/test.jsonl": "e7e3f022d6939280917c77d37f3561276534341fec34e26478c99ee5f67950e0"
+  }
+}

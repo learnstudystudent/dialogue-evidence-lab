@@ -1,0 +1,13 @@
+{
+  "algebra": {
+    "boolean_evaluations": 24,
+    "excluded_three_orders": 6,
+    "excluded_four_orders": 24
+  },
+  "unbounded": {
+    "systems": 320,
+    "without_global_activation": 252,
+    "configurations": 49974,
+    "confirmation_sets": 3968
+  }
+}

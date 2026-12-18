@@ -1,0 +1,34 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Triples.lean sha256=01648777758352e57b964448f3cf77d49adb60845a8163b57615c8e5db486477
+replaying Triples
+Gates.lean sha256=b058387f5235ec3fcad586ff70bd8c156d69e9a9498523d803290ab1effb5713
+'Hard.all_outputs' depends on axioms: [propext, Quot.sound]
+'Hard.budget_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.all_true' depends on axioms: [propext, Quot.sound]
+replaying Gates
+Cover.lean sha256=f8541c9a2677e1a7dd7aa1a04378f90818db9f58e9eeba1876ef35ab1ad53e6d
+'Hard.covered_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.safe_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.soft_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.hard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cover
+Subdivision.lean sha256=872749b21461ddbe463b6d879dd8650335ed54566bf94a1414d515dc1906ec34
+'Hard.Graph.extend_cover' depends on axioms: [propext, Quot.sound]
+'Hard.Graph.cover_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.cost_floor' depends on axioms: [propext, Quot.sound]
+replaying Subdivision
+Repair.lean sha256=04d58a96bfe4154de9b6b09490d0037a6b5463f64d08caa7add403b720acb194
+'Hard.Graph.repair_price' depends on axioms: [propext, Quot.sound]
+'Hard.Graph.twice_subdivided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.min_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Repair
+Reduction.lean sha256=3237b7d66465ae22403280b9eb8d397f077e867e83473a4e0e0bd7a6e4162842
+'Hard.Graph.soft_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.hard_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.exact_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reduction
+OneMore.lean sha256=cc9904c2a4b34672b193af0902a95edd60afd4a9803247b87ac1f0849d8c964f
+'Hard.one_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.hard_one_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneMore
+PASS modules=7 axiom_reports=18

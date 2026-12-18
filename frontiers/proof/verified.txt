@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Coupled.lean sha256=b1f852c02c870a0f389df2e4ab686d6f6ff804ad69a4aedcee9c97319213be88
+'Coupled.cutoff_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.sharp_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.swap_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Coupled
+PASS modules=1 axiom_reports=7

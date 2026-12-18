@@ -1,0 +1,125 @@
+{
+  "comparisons": 36,
+  "complete_at_10_multi": {
+    "bm25": 315,
+    "mistral": 619,
+    "multi": 401
+  },
+  "hidden_page_if_reduce": {
+    "by_n": {
+      "2": 221,
+      "3": 68,
+      "4": 19,
+      "5": 8,
+      "6": 11,
+      "7": 14,
+      "8": 3,
+      "9": 1,
+      "10": 2,
+      "15": 1
+    },
+    "total": 348
+  },
+  "overhead": 69,
+  "principal_explicit": {
+    "by_n": {
+      "3": 19,
+      "4": 7,
+      "5": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "12": 1,
+      "15": 1
+    },
+    "total": 33
+  },
+  "principal_single_minimal": {
+    "by_n": {
+      "2": 654,
+      "3": 91,
+      "4": 24,
+      "5": 10,
+      "6": 15,
+      "7": 15,
+      "8": 2,
+      "9": 1,
+      "10": 2
+    },
+    "total": 814
+  },
+  "principal_single_or_two": 814,
+  "query_histogram": {
+    "1": 5819,
+    "2": 654,
+    "3": 110,
+    "4": 31,
+    "5": 11,
+    "6": 15,
+    "7": 16,
+    "8": 3,
+    "9": 2,
+    "10": 3,
+    "12": 1,
+    "15": 1
+  },
+  "recover_all_prefixes_multi": {
+    "required": {
+      "by_n": {
+        "2": 654,
+        "3": 25,
+        "4": 5,
+        "5": 2,
+        "6": 4,
+        "7": 2
+      },
+      "total": 692
+    },
+    "sufficient": {
+      "by_n": {
+        "2": 654
+      },
+      "total": 654
+    }
+  },
+  "required_flag_bits": 2118,
+  "sizes": {
+    "exact": {
+      "file_bytes": 1829,
+      "file_sha256": "fb8882907ed176355abfbcb722d341cd487f1060f9b0b384248a8ccaaa4bf64f",
+      "payload_bytes": 1760,
+      "zlib_payload_bytes": 527
+    },
+    "hybrid": {
+      "file_bytes": 464,
+      "file_sha256": "82cd07ca799846d18c45d535d17a6affd77c4e6cd198f8569c33d2fa2d80e5c5",
+      "payload_bytes": 395,
+      "zlib_payload_bytes": 388
+    },
+    "indexed": {
+      "file_bytes": 475,
+      "file_sha256": "198ea2edbaf81e1096296b6f5e349141e99dff43433d431121f5a456772f5db1",
+      "payload_bytes": 406,
+      "zlib_payload_bytes": 409
+    },
+    "principal": {
+      "file_bytes": 334,
+      "file_sha256": "88bbeaa1c0a65de493bd1366bcf086b59e6102618ece0a2e1373bc9a22e36b1b",
+      "payload_bytes": 265,
+      "zlib_payload_bytes": 276
+    },
+    "required": {
+      "file_bytes": 334,
+      "file_sha256": "05aec361e0c233a6ba5e9903f14639495a6a969fa0e73d8d3492081b3c013699",
+      "payload_bytes": 265,
+      "zlib_payload_bytes": 276
+    },
+    "sufficient": {
+      "file_bytes": 334,
+      "file_sha256": "ccd2e33ddc9a69d322f835f46830a7d88088dabc1413dbdf4bc63f2749dc13c0",
+      "payload_bytes": 265,
+      "zlib_payload_bytes": 224
+    }
+  }
+}

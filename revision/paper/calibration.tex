@@ -1,0 +1,328 @@
+\documentclass[11pt]{article}
+\newcommand{\PaperTitle}{When an Earlier Error No Longer Matters}
+\newcommand{\RunningTitle}{Partial correction and dialogue history}
+\newcommand{\PaperNo}{02}
+\input{design}
+\newcommand{\obs}{\mathcal O}
+\newcommand{\future}{\mathcal U}
+\newcommand{\none}{\bot}
+\newcommand{\miss}{\operatorname{err}}
+\begin{document}
+\hero{When an Earlier Error\\No Longer Matters}
+\tagline{Calibrating field checks under partial corrections and retractions}
+
+\boxnote{\key{Abstract.} Correcting an error in one part of a dialogue can expose a hidden error elsewhere. We define a score for a whole dialogue that protects a chosen output against every subset of remaining mistakes and every allowed future edit. For exact affine state updates it is computable by a widest-path search with a second pass for a real witness. For a time-stamped last-write view it reduces to the largest erroneous confidence in a suffix of the true history. Answering low-confidence questions in reverse order is then instance-optimal under independent uncertainty. On 1,000 MultiWOZ 2.2 test dialogues, this stopping rule reduced 447 simulated field checks to 394 at a fixed threshold and preserved the exact set of 69 erroneous dialogues. Allowing one retraction saved only one check. A separate analysis exposes substantial error concentration in the active subgroup.}
+
+\topic{Which earlier statements still matter?}
+A user provided a destination, discussed a restaurant, then asked to go to the hotel. If the output is the latest destination action and its source, the original destination is hidden. If the latest action may be withdrawn, the older one can matter again. A decision to stop reviewing should depend on this contract.
+
+\begin{center}
+\begin{tikzpicture}
+\node[ordinary] (a) at (0,0) {Turn 1\\literal place};
+\node[ordinary] (b) at (3.4,0) {Turn 2\\no write};
+\node[priv] (c) at (6.8,0) {Turn 3\\copy hotel};
+\node[ordinary] (d) at (10.2,0) {Turn 4\\no write};
+\draw[arr] (a)--(b);\draw[arr] (b)--(c);\draw[arr] (c)--(d);
+\draw[bad] (d.south) -- ++(0,-.65) -| node[pos=.25,lbl]{no undo} (c.south);
+\draw[arr] (d.south east) -- ++(0,-1.28) -| node[pos=.25,lbl]{allow one undo} (a.south);
+\end{tikzpicture}
+\end{center}
+
+A field check here means acquiring the correct action for one field at one historical position. One utterance could resolve several checks. Our public-data experiments replay annotations with ideal answers and unchanged transcripts. They measure neither the number of actual interruptions nor the benefit of a deployed assistant.
+
+\topic{Reading the evidence}
+Sections 1--4 give the deterministic and statistical arguments. Sections 5--7 separate a pre-specified public-corpus study from later subgroup and model controls. Section 8 examines a distinct synthetic task on which a language model proposes numerical updates. The limitations of the claims are as important as the reductions in question count.
+
+\newtopic{1}{A score for arbitrary partial help}
+A labelled dialogue gives a true action $y_i$, a model proposal $d_i$, and a finite confidence $s_i$ for each position $i$. Scores are computed before any feedback. Let $E$ be the set of incorrect positions. Let $\obs(a,u)$ be the output of an action table $a$ under a future instruction $u\in\future$. Define $y[P]$ to agree with $d$ on $P$ and with $y$ elsewhere. Define
+\[
+ R=\max_{\substack{\varnothing\ne P\subseteq E\\
+         \exists u\in\future:\ \obs(y[P],u)\ne\obs(y,u)}}
+       \min_{i\in P}s_i,\qquad \max\varnothing=-\infty.
+\]
+With a threshold $q$, call positions with $s_i>q$ high and the rest low. A tie is eligible for review. Larger $R$ means that a discrepancy can survive even if only highly trusted errors remain.
+
+\begin{theorem}[Transfer through truthful feedback]
+$R\le q$ if and only if the table obtained by using true low actions and the proposed high actions agrees with truth for every allowed future, even after correcting any subset of high errors. Suppose a reviewer keeps each high action proposed or corrected and asks only for low actions. If the final output is invariant over all unasked low completions for every future, then $R\le q$ guarantees output agreement with truth.
+\end{theorem}
+\begin{proof}
+The error sets left by arbitrary partial help are precisely the subsets of $E\cap\{i:s_i>q\}$. A bad nonempty subset exists exactly when $R>q$. For the second claim complete each unasked low position with its true action. This gives a table from the first claim, and the stopping condition makes the completion immaterial. The argument requires coverage of these true completions and accurate replies.
+\end{proof}
+
+\topic{A failure that no threshold sweep detects}
+Let the truth be $x_1=1,x_2=0$ and the proposal be $x_1=0,x_2=x_1$, at confidences $0.9,0.8$. Display $x_2$ without future edits. For any threshold, correcting every low position leaves one of three sets of errors.
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Remaining errors & $\varnothing$ & $\{1\}$ & $\{1,2\}$\\
+\midrule
+Displayed value & 0 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+If a human first corrects position 1 alone, the remaining error $\{2\}$ produces 1. Our score is $0.8$. Thus the envelope over nested threshold choices can miss failures under non-nested help. A particular run may succeed even when $R>q$.
+
+\boxnote{\key{Contract.} The single event $R\le q$ also permits a higher threshold or more truthful help followed by a fresh review. New errors, a regenerated proposal and future edits outside $\future$ require a new argument.}
+
+\newtopic{2}{Computing the score for affine state}
+For an acyclic affine dialogue program, center the model at the labelled solution. Use a private event at each incorrect position to replace its true local law by the proposed law. Common future instructions are shared events. Assume all laws respect a common order, at most one surviving event per site, independent site choices, and at most $k$ shared events. A common overwrite takes precedence over a private error at the same site.
+
+With $b$ the labelled solution and $A$ the matrix of direct coefficients on deviations, put $H=(I-A)^{-1}$. Event $e$ at site $j$ has residual $r_e$ at $b$ and slope column $A^e_{\cdot j}$. For an increasing event chain $e_1,\ldots,e_\ell$ at sites $i_1,\ldots,i_\ell$ and a displayed $t$, define
+\[
+ g_t=r_{e_1}\left(\prod_{p=1}^{\ell-1}
+       \sum_h H_{i_p h}(A^{e_{p+1}}_{h i_{p+1}}-A_{h i_{p+1}})\right)H_{i_\ell t}.
+\]
+Substituting local deviations in topological order expresses the observed difference as the sum of $g_t$ over subsequences containing a private event. The companion paper on minimum confirmation gives the full expansion.
+
+\begin{prop}[A widest path suffices]
+$R$ is the maximum over nonzero marked chains of the minimum private confidence along the chain.
+\end{prop}
+\begin{proof}
+A nonzero difference needs at least one nonzero term. Dropping events never decreases the minimum private score of a marked subchain. Conversely, among nonzero marked chains of highest bottleneck, choose a shortest one. No proper marked subchain has a nonzero coefficient, so replaying that chain realizes its difference. The same reasoning removes any private event overwritten by a common instruction.
+\end{proof}
+
+For each last site, shared count and private flag, retain the largest bottleneck, with $+\infty$ before the first private event. Shared transitions keep the value, private ones take the minimum with the new confidence, and incoming alternatives combine by maximum. This computes the score in polynomial time. To recover an executable test, keep only private events scoring at least $R$ and find a shortest marked chain again. Appending a low-score suffix can make two prefixes tie. Discarding the shorter prefix earlier can spoil a one-pass witness.
+
+\topic{The deployed review does not know the true table}
+Hold high positions fixed and construct independent menus for low positions. Recompute a sufficient set whenever a reply changes a local equation. Each round retires at least one unresolved site, so the process terminates. For arbitrary absolute pins and restoration of a fixed rule, it suffices to include restoration and pins at zero and one. Once the restored sites are fixed, outputs are affine in the remaining pin values. Agreement on the binary cube therefore implies agreement at every absolute level.
+
+\newtopic{3}{A sharp result for time-stamped history}
+For each slot, let its chronological list contain either a write label or $\none$ for no write. The display is the most recent surviving write, identified by both its original position and its label. An allowed future erases any set of at most $k$ positions. Positions retain their original indices. Write $k=\infty$ to allow any number of erasures.
+
+Let $W_k(y)$ be the set of positions with at most $k$ strictly later true writes, computed separately in each slot. This suffix includes the $(k+1)$st latest write if it exists, and all intervening empty positions. If there are at most $k$ writes, it is the entire slot history.
+
+\begin{theorem}[Window identity]
+Two aligned histories $a,y$ agree after every allowed erasure exactly when $a_i=y_i$ on $W_k(y)$. Equivalently, their lists of the latest $k+1$ nonempty position--label pairs coincide, truncated at exhaustion. In this case the robust score formula simplifies to
+\[
+ R_k=\max\{s_i:i\in W_k(y),\ d_i\ne y_i\}.
+\]
+\end{theorem}
+\begin{proof}
+If the window agrees, at least one of its $k+1$ writes survives any permitted erasures, unless the window already covers the entire history. For necessity take the latest discrepancy in a slot's true window. Erase its later nonempty entries, identical in both histories. At most $k$ erasures suffice. One display now writes at this very position with a different label, or one side has no write there. The position tag rules out confusion with an earlier occurrence of the same label. The list characterization follows by reading the common tagged writes backwards. For the score, every single window error is harmful and no set of errors entirely outside the window is harmful.
+\end{proof}
+
+\topic{A procedure for reviewing the draft}
+\boxnote{\textbf{For each slot, visit positions from newest to oldest.}\\
+1.\quad If the score exceeds $q$, use the proposed marker.\\
+2.\quad Otherwise obtain the actual marker from the respondent.\\
+3.\quad Count each nonempty marker. Stop after $k+1$ or at exhaustion.}
+
+\begin{cor}[Exact failure event]
+If every answer is accurate, this scan fails on some permitted deletion if and only if $R_k>q$, when high positions keep their original proposals.
+\end{cor}
+The scan returns the same tagged list as correcting all low positions in the full history. By the window identity the latter fails exactly when some high position is wrong in the true window. In particular the scan always asks a subset of all low positions at the same threshold and preserves the entire error event, including on failed examples.
+
+\newtopic{4}{Optimality and finite-sample calibration}
+\begin{theorem}[Instance-optimal questions]
+Lock every high position to its proposal and allow each low position to take at least two independent values. Among deterministic strategies that obtain one action per question and return the correct display under every allowed deletion for every completion, the reverse scan asks the fewest questions on \emph{each} completion. The result also holds for nonnegative per-position prices.
+\end{theorem}
+\begin{proof}
+On completion $a$, the scan asks precisely the low positions in $W_k(a)$. If a correct decision tree skips one of these, change just that action to another admissible value. Independence makes this a legal completion. Every answer to a question on the original path is unchanged, so the tree follows that same path. The window identity implies the two required outputs differ for some deletion. This contradiction proves that every queried position of the scan is necessary.
+\end{proof}
+The completion for signed-off high actions may differ from the real history. Instance optimality refers to this product family. The separate calibration argument addresses mistakes outside it.
+
+\topic{One observation per complete dialogue}
+Fix the predictor, scores, future menu and target definition before calibration. On each labelled dialogue compute a single $R$ across all relevant slots and turns. Under exchangeability of the $n$ calibration scores and one fresh score, sort the calibration scores with an appended $+\infty$ and choose rank $\lceil(n+1)(1-\alpha)\rceil$. Uniform rank with random tie breaking gives $\Pr(R_{\mathrm{new}}>q)\le\alpha$, since strict exceedance is conservative for ties. This probability averages over calibration and test.
+
+For a confidence statement about the realized threshold, assume independent identically distributed dialogues. Choose the smallest $r$ satisfying
+\[
+  \Pr\{\operatorname{Bin}(n,1-\alpha)\ge r\}\le\delta.
+\]
+Use $q=+\infty$ if $r=n+1$. If the true exceedance probability exceeds $\alpha$, the $r$th calibration value is strictly below the population $(1-\alpha)$ quantile. At least $r$ draws fell in a set of mass at most $1-\alpha$. The binomial tail bounds this event. The same proof works with atoms and an empty maximum. A union bound permits a fixed family of rules with a stated allocation of $\delta$.
+
+\topic{A limited comparison across thresholds}
+At equal ranks, window calibration gives $q_k\le q_{\rm all}$ because every window maximum is bounded by its full-history counterpart. On $R_k\le q_k$ both scans traverse the same true window and the lower threshold asks a subset of questions. Outside this event a missed recent write may send the lower-threshold scan farther back. Across thresholds, unconditional savings per instance are not guaranteed.
+
+\newtopic{5}{A test with annotated dialogue actions}
+\topic{An output that can be checked}
+In MultiWOZ 2.2 [1], a noncategorical slot annotation can specify a literal span or copy a value from another slot. Extract four taxi slots at every user turn, covering departure, destination, arrival time and departure time. The action alphabet contains no write, literal, and copy with a specific source slot. Repeated identical annotations collapse and conflicts would receive a distinct label. Neither development nor test produced a conflict.
+
+The output records the latest \emph{action origin} and the original turn for each slot. We do not infer the normalized place or time, nor whether a later booking change should update that slot. Deleting an action is a controlled replay of the annotation stream. The underlying corpus does not establish what a user would actually retract.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & \textbf{Train} & \textbf{Development} & \textbf{Test}\\
+\midrule
+Dialogues&8,437&1,000&1,000\\
+User turns&56,776&7,374&7,372\\
+Action positions&227,104&29,496&29,488\\
+Nonempty actions&3,846&571&537\\
+Copy actions&1,486&181&199\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\topic{Inputs and study design}
+Fit one linear support vector classifier per slot. The local model uses normalized TF--IDF character 2--5 grams and word 1--2 grams from the current user turn. The prefix model also uses prior user and system text, lexical domain indicators and overlap features. Its improvement cannot be ascribed to history alone. Each score is the gap between the largest and second largest decision values. No label from a later turn enters prediction.
+
+For the main study the protocol, code and prediction files were fixed before taxi-label scoring. The development split determines the thresholds. The test split measures outcomes. Earlier work in this project had already used the requested-slot annotations of this same benchmark. These are internal locks, with no external registration.
+
+\topic{Action recognition before any intervention}
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Model}&\textbf{Wrong actions}&\textbf{Wrong turns}&\textbf{Wrong histories}&\textbf{Write F1}&\textbf{Copy F1}\\
+\midrule
+Always empty&537&327&197&0&0\\
+Local&337&238&178&.628&.472\\
+Prefix&271&190&145&.713&.507\\
+\bottomrule
+\end{tabular}
+\end{center}
+Copy F1 requires the correct source slot. The prefix model identifies 88 of 199 copy actions exactly, from 148 predicted copies. Aggregate accuracy on all 29,488 positions would hide the difficulty of the sparse positive cases.
+
+\newtopic{6}{What the stopping rule saves}
+Use $\alpha=0.10$ and allocate $0.05$ across two score models and three windows. With 1,000 calibration dialogues the binomial rank is 923. The prefix model and the current display ($k=0$) are primary. A simulated respondent supplies the exact annotation at each requested position.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+\textbf{Current display, prefix model}&\textbf{Checks}&\textbf{Turns}&\textbf{Errors}&\textbf{Active errors}\\
+\midrule
+No questions&0&0&141&139\\
+All low positions, history threshold&447&277&69&69\\
+Reverse scan, history threshold&394&252&69&69\\
+Reverse scan, window threshold&344&236&77&77\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\capline{Checks count field--turn positions. Turns count distinct historical turns touched. Errors count dialogues with any wrong display. Active errors restrict this numerator to the 197 dialogues containing at least one annotated taxi action.}
+
+\topic{Isolating the algorithm from the risk trade-off}
+At the same history threshold, stopping saved 53 checks (11.9\%) and 25 touched turns. Every test dialogue had the same error indicator under both rules. The paired 95\% percentile interval for the difference in checks is $[-72,-36]$. The error identity follows from Section 3 independently of this finite sample.
+
+Recalibrating to the display window saved a further 50 checks. Relative to checking all low entries at the history threshold, the difference was $-103$ checks $[-129,-79]$ and $+8$ erroneous dialogues $[3,14]$. Both rates satisfy the pre-specified overall 10\% test reference. The extra savings carry a measured loss in accuracy. Intervals resample 1,000 entire test dialogues with replacement 10,000 times at fixed thresholds. They omit calibration and training variability.
+
+\topic{A single undo changes the conclusion}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+\textbf{View at fixed history threshold}&\textbf{All low}&\textbf{Reverse scan}&\textbf{Errors in either}\\
+\midrule
+Current tagged actions&447&394&69\\
+Allow one deletion anywhere&447&446&73\\
+Allow any deletions&447&447&73\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\boxnote{\key{Averages hide a deployment problem.} All 69 residual failures of the first stopping rule were in 197 active dialogues. Its conditional test error was $35.0\%$ there. Even the 77-error version would look acceptable under an overall 10\% criterion. The overall guarantee supplies no such conditional guarantee.}
+
+\newtopic{7}{Subgroups and stronger controls}
+After seeing the concentration of errors, we explored calibration separately on the 209 active and 791 other development dialogues. Take the \emph{maximum} of the two thresholds and apply it universally. The group label is never needed at inference. For a fixed design with exchangeable sampling within each group and the stronger independent sampling assumption of Section 4 for tolerance bounds, simultaneous upper bounds follow by allocating failure probabilities across groups. This retrospective analysis cannot establish a prospective coverage claim.
+
+For three window choices and two groups at $\alpha=0.10$, the ranks are 199 and 732. The prefix model with the full-history threshold now needs 2,393 checks. Stopping cuts this to 2,059 with nine active and zero other erroneous dialogues. Of those checks, 921 occur in dialogues with no taxi annotation.
+
+\topic{Can better scores reduce this burden?}
+We fit two reliability models on the original training split. Four folds keep all turns of each dialogue together. Each fold refits the vocabulary, inverse document frequencies and four base classifiers. The 227,104 out-of-fold predictions contain 2,124 errors. Logistic regression and gradient-boosted trees use the same 87 columns of scores, ranks, slot identity, action type and text-prefix features. Both keep the original prefix predictions.
+
+The following comparison recalculates ranks for three scores, three views and two groups, using a failure allocation of $0.05/18$. The two ranks are now 200 and 735. All rows use the current display.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+\textbf{Score and review policy}&\textbf{Checks}&\textbf{Turns}&\textbf{Other checks}&\textbf{Active errors}&\textbf{Other errors}\\
+\midrule
+Gap, all low&2,508&1,430&989&9&0\\
+Gap, stop&2,161&1,326&989&9&0\\
+Logistic, all low&1,574&605&154&9&0\\
+Logistic, stop&1,311&564&154&9&0\\
+Boosted, all low&1,641&582&184&9&0\\
+Boosted, stop&1,365&545&184&9&0\\
+\midrule
+Logistic, window&1,263&542&135&9&0\\
+Boosted, window&1,206&483&124&10&0\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\capline{All low and stop share the full-history threshold for each scorer. Window recalibrates to the visible suffix. Other checks are checks in dialogues with no annotated taxi action.}
+
+At fixed logistic scores and threshold the scan saves 263 checks $[-324,-208]$. The same nine active dialogues fail. This is still a demanding interface. The window-calibrated boosted rule touched 483 turns and required four answers in 135 of them. The simulation cannot determine how often a user would answer correctly or abandon the interaction.
+
+\newtopic{8}{A separate test with Mandarin revisions}
+This exploratory task uses 120 synthetic Mandarin instructions in 24 groups. Each group includes four numerical revisions and one ambiguous instruction. The gold answer is the exact table of explicitly pinned fields, or a clarification marker. The same agent platform was involved in test construction and methodological development. The compact prompt was added after inspecting earlier results.
+
+\topic{Output correctness conceals omissions}
+With the compact prompt Qwen3-4B-Instruct-2507 matched 107 of 120 exact answers. Six of its 96 numerical cases omitted a required binding while preserving the displayed target. All six remained invisible to the target under every common absolute overwrite. Five differed only in root pins equal to the default. One changed a different output. Seven ambiguous requests yielded five empty tables and two with assignments. A frozen text rule flagged all 13 errors and 31 correct tables. A field-name check caught 11 errors, including all six omissions, and flagged 16 correct tables.
+
+\topic{Two distinct confirmation experiments}
+For the first experiment, form independent field alternatives by combining the original proposal with available suggestions from three model conditions, a text rule and a nearest-number baseline. These happened to cover all gold bindings in the numerical cases considered. The simulator supplies each requested binding. In the compact Qwen2.5-1.5B setting, 93 of 96 numerical cases yielded a dictionary. We report those 93 only.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+\textbf{All future absolute overwrites}&\textbf{Checks}&\textbf{Behavior errors}&\textbf{Table errors}\\
+\midrule
+No checks&0&13&16\\
+Check every disputed field&80&0&0\\
+Most disputed at the first certificate size&51&2&5\\
+First minimum certificate only&51&2&6\\
+Recompute until agreement&53&0&4\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The first certificate assumes affirmative answers. Two cases needed a second pass. With the stronger compact 4B model, the same recomputation spent 52 checks and left the initial zero behavior errors and six table errors unchanged. In a post-hoc check at one future edit, asking only about disputed names mentioned but missing in the 4B draft took 19 checks and repaired all six omissions. In 36 of the 96 cases an unexcluded candidate could still change the target. The certificate eliminated this possibility. All confirmation comparisons exclude the ambiguous requests.
+
+For the second experiment, count supporting votes from the other available systems to score every field. Leave out one scenario group at a time and use the other 23 group maxima for marginal-rank calibration. Low actions may now take \emph{any} integer value or restore the original equation. On the 93 cases, correcting all low actions at the all-error threshold took 41 checks with one behavior error. Certification at the same threshold needed 35 with the same error. Calibrating the partial-correction score instead took 18 with two behavior errors and five incorrect tables. The small synthetic groups do not justify population guarantees.
+
+\capline{An absolute overwrite fixes the assigned field. It never implicitly unlocks an earlier pin. Additional release experiments and the complete breakdown are in the accompanying records.}
+
+\newtopic{9}{An independent question about scoring}
+A second, separate benchmark asks which slot names a user requested at each turn. Each decision is binary. A true answer to one question supplies only that slot's presence or absence. This task has no action timestamps in the output. It tests the choice of reliability scores and dialogue-level thresholds rather than the window theorem.
+
+On CrossWOZ [2], take the union of user \code{Request} slot names without domain names or requested values. On MultiWOZ 2.2 [1], use \code{requested\_slots} with domains retained. Fit a separate text classifier with the official training split of each corpus. Compare absolute classification margin with correctness scores learned from grouped out-of-fold training predictions. Calibrate at the dialogue maximum over erroneous positions with $\alpha=0.10$ and $\delta=0.025$ per score.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+\textbf{Corpus and score}&\textbf{Checks}&\textbf{Touched turns}&\textbf{Errors}&\textbf{Test dialogues}\\
+\midrule
+CrossWOZ, margin&4,376&1,995&42&500\\
+CrossWOZ, boosted&2,054&1,618&38&500\\
+MultiWOZ, margin&47,144&7,372&78&1,000\\
+MultiWOZ, boosted&8,712&2,878&70&1,000\\
+\bottomrule
+\end{tabularx}
+\end{center}
+Before checking, errors occur in 155 and 453 test dialogues, respectively. Checks drop by 53.1\% and 81.5\%. Paired 95\% percentile intervals on differences in check counts are $[-2524,-2124]$ and $[-39247,-37607]$. The corresponding error-count differences are $-4$ $[-14,6]$ and $-8$ $[-22,6]$. The evidence supports fewer checks against this baseline. It gives no clear statistical reduction in residual errors.
+
+\topic{Stronger controls change the ranking}
+The Chinese comparison was exploratory. The English replication protocol was frozen before its held-out request labels were scored. We then added per-label isotonic regression shrunk toward pooled curves and a logistic model. At the adjusted four-score ranks 465 and 922, the picture changes.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Checks / error dialogues}&\textbf{Margin}&\textbf{Isotonic}&\textbf{Logistic}&\textbf{Boosted}\\
+\midrule
+CrossWOZ&5,627 / 38&2,552 / 38&1,679 / 40&2,203 / 35\\
+MultiWOZ&50,827 / 75&13,292 / 62&13,217 / 68&8,986 / 67\\
+\bottomrule
+\end{tabular}
+\end{center}
+The logistic model asks the fewest questions on the Chinese data and the boosted model does so on the English data. The absolute numbers are burdensome, especially with 46 domain-specific English labels. A reduction against raw margin does not establish superiority over all score models or a usable interface.
+
+\newtopic{10}{Boundaries, verification and references}
+\topic{Relation to earlier work}
+Risk control for a monotone loss and nested threshold envelopes is established [3,4]. Sequence-level help and conformal intent clarification also have direct precedents [5,6]. Structured prediction sets can represent collections of compatible labels [7]. These methods motivate the statistical layer. The specific mathematical questions here concern arbitrary subsets of surviving errors, exact affine witnesses, and the sharp instance-wise cost of reviewing a time-stamped suffix. The finite-sample rank and tolerance arguments use standard results [8]. Priority for the full combination remains unverified.
+
+\topic{What is and is not observed}
+The experiments use public annotated dialogue or agent-generated examples. The customer, answers and retractions are never observed in a live interaction. Human responses can be incomplete. A request to audit a prior turn may alter later dialogue. Our fixed-history guarantee does not address this feedback loop. A true group is used for calibration and evaluation only. The active subgroup analysis and new score models were introduced after the main evaluation. Treat them as hypotheses for a fresh study.
+
+\topic{Reproduction and audit}
+The package contains the scripts, protocol digests, frozen predictions and per-policy totals. The original corpora must be obtained separately. The Lean window development proves deletion equivalence, the failure characterization and an instance-wise decision-tree bound. A separate formal statement proves deterministic transfer for arbitrary partial help. Sampling assumptions, numerical training, Python code and statistical inference are outside these proofs.
+
+Direct finite checks include 549,217 reverse scans on short histories, including the empty one, and 7,500 review runs on random affine systems at five thresholds. Every computed output agreed with the full low-correction table on the declared follow-up menu. No online service or transaction was invoked by the analysis.
+
+\topic{Selected primary sources}
+{\small
+\refitem{[1] Zang et al., 2020.}{https://aclanthology.org/2020.nlp4convai-1.13/}{MultiWOZ 2.2. Additional annotation corrections and state tracking baselines.}
+\refitem{[2] Zhu et al., TACL 2020.}{https://aclanthology.org/2020.tacl-1.19/}{CrossWOZ. A large-scale Chinese cross-domain task-oriented dialogue dataset.}
+\refitem{[3] Angelopoulos et al., ICLR 2024.}{https://arxiv.org/abs/2208.02814}{Conformal Risk Control, Theorem 1 and Corollary 1.}
+\refitem{[4] Mohri and Hashimoto, 2024.}{https://arxiv.org/abs/2402.10978}{Language Models with Conformal Factuality Guarantees.}
+\refitem{[5] Ren et al., CoRL 2023.}{https://proceedings.mlr.press/v229/ren23a.html}{Robots That Ask For Help. Uncertainty alignment for language model planners.}
+\refitem{[6] den Hengst et al., NAACL Findings 2024.}{https://aclanthology.org/2024.findings-naacl.156/}{Conformal Intent Classification and Clarification for Fast and Accurate Intent Recognition.}
+\refitem{[7] Zhang, Li and Bastani, ICLR 2025.}{https://arxiv.org/abs/2410.06296}{Conformal Structured Prediction.}
+\refitem{[8] Hulsman, 2022.}{https://arxiv.org/abs/2210.14735}{Distribution-Free Finite-Sample Guarantees and Split Conformal Prediction.}
+}
+\end{document}

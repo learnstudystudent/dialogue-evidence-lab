@@ -1,0 +1,12 @@
+{
+  "reader_risk/PROTOCOL.md": "9e6dbaf7d903f3438a282fd50c68198be3125ed48096f59c8df331a28fdcaea8",
+  "reader_risk/pick.py": "872c16cc2312b8ec55334b089f0c4e9491b88faaf4c70a6cdd448e24d6d5e792",
+  "reader_risk/apply.py": "1e45e8212b30a29c0707f95e7934c34a99fb18d2c9a30022a063088e6a3b8787",
+  "reader_risk/statistics_qa.py": "7300fd8a6eefcbb7e9b683ee40f3d33040d079c4dd2a9803170219ed48b41adf",
+  "reader/results.json": "ad43bd4e8ea76838ca8604a634816575204eee8d9d1877844051705e6f4ffbce",
+  "reader/lock.json": "33413ea275f569ad52171c9e2654060707743df1caef78ae3bee4c6eb68ad379",
+  "mixed/randomize.py": "b539ff0f38536e5e1dc47e34eabb22bdba1a80278e3fddecc8873868e660651f",
+  "robust/endpoints.py": "45ada6e67ba1cbfbe1035051fc2749dc603e48ded460f59cd0840201ee455661",
+  "robust_review/disjoint.py": "8c3dc9ce04beb6ab46e0f52b1572733107606ed2d8f92ebd2d99869a1a8238cc",
+  "reader_audit/audit_logits.py": "63ae01a04b8b88f24c45f4b0cd19697f2c729758f73fa349ddb2f69d33060c4b"
+}

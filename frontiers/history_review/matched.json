@@ -1,0 +1,104 @@
+{
+  "train": {
+    "ci95_pp": [
+      2.654127,
+      3.635989
+    ],
+    "clusters": 3474,
+    "draws": 10000,
+    "estimate_pp": 3.150217,
+    "groups": {
+      "all": {
+        "F": 5111,
+        "F_words": 2561063,
+        "W": 4309,
+        "W_words": 2519748,
+        "delta": 609,
+        "gain": 1422,
+        "limited_F": 4918,
+        "limited_words": 2303624,
+        "loss": 813,
+        "n": 19332,
+        "reduced": 10087
+      },
+      "multi": {
+        "F": 1600,
+        "F_words": 1127388,
+        "W": 869,
+        "W_words": 1106913,
+        "delta": 644,
+        "gain": 914,
+        "limited_F": 1513,
+        "limited_words": 1013034,
+        "loss": 270,
+        "n": 8520,
+        "reduced": 4520
+      },
+      "single": {
+        "F": 3511,
+        "F_words": 1433675,
+        "W": 3440,
+        "W_words": 1412835,
+        "delta": -35,
+        "gain": 508,
+        "limited_F": 3405,
+        "limited_words": 1290590,
+        "loss": 543,
+        "n": 10812,
+        "reduced": 5567
+      }
+    },
+    "seed": 20261216
+  },
+  "validation": {
+    "ci95_pp": [
+      1.988322,
+      4.327057
+    ],
+    "clusters": 661,
+    "draws": 10000,
+    "estimate_pp": 3.159851,
+    "groups": {
+      "all": {
+        "F": 963,
+        "F_words": 500766,
+        "W": 810,
+        "W_words": 492268,
+        "delta": 119,
+        "gain": 286,
+        "limited_F": 929,
+        "limited_words": 448652,
+        "loss": 167,
+        "n": 3766,
+        "reduced": 2029
+      },
+      "multi": {
+        "F": 256,
+        "F_words": 212353,
+        "W": 125,
+        "W_words": 209477,
+        "delta": 113,
+        "gain": 157,
+        "limited_F": 238,
+        "limited_words": 190783,
+        "loss": 44,
+        "n": 1603,
+        "reduced": 843
+      },
+      "single": {
+        "F": 707,
+        "F_words": 288413,
+        "W": 685,
+        "W_words": 282791,
+        "delta": 6,
+        "gain": 129,
+        "limited_F": 691,
+        "limited_words": 257869,
+        "loss": 123,
+        "n": 2163,
+        "reduced": 1186
+      }
+    },
+    "seed": 20261216
+  }
+}

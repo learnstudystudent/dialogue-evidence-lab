@@ -1,0 +1,53 @@
+{
+  "exhaustive": [
+    {
+      "all_covers": 1,
+      "candidate_checks": 24,
+      "domains": 16,
+      "family_budget_model_checks": 16,
+      "minimal_covers": 1,
+      "minimal_predicates_full": 1,
+      "n": 1,
+      "raw_covers": 1,
+      "raw_predicates_full": 1
+    },
+    {
+      "all_covers": 5,
+      "candidate_checks": 294,
+      "domains": 30,
+      "family_budget_model_checks": 135,
+      "minimal_covers": 5,
+      "minimal_predicates_full": 4,
+      "n": 2,
+      "raw_covers": 4,
+      "raw_predicates_full": 4
+    },
+    {
+      "all_covers": 109,
+      "candidate_checks": 2645,
+      "domains": 46,
+      "family_budget_model_checks": 2392,
+      "minimal_covers": 91,
+      "minimal_predicates_full": 16,
+      "n": 3,
+      "raw_covers": 13,
+      "raw_predicates_full": 13
+    },
+    {
+      "all_covers": 32297,
+      "candidate_checks": 23428,
+      "domains": 60,
+      "family_budget_model_checks": 310050,
+      "minimal_covers": 10295,
+      "minimal_predicates_full": 70,
+      "n": 4,
+      "raw_covers": 40,
+      "raw_predicates_full": 40
+    }
+  ],
+  "invalid_cases": "passed",
+  "seeded": {
+    "domains": 100,
+    "round_trips": 3400
+  }
+}

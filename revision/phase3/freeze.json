@@ -1,0 +1,8 @@
+{
+  "files": {
+    "engine/evidence.py": "5b78ab17c6baa65fcf58c08d0eedb3e321013ead38ff834a5f415f0777b569a8",
+    "phase3/PROTOCOL.md": "7d7dea2b23a428ae0674d57975c461cee95528ac4b698c7fdf61f3eaee781e7a",
+    "engine/linear.py": "974903a7b8a768ebb1ea8c7c1ce04dd86dd6673046045d1edbf5e759c73dc82a"
+  },
+  "created_utc": "2026-12-15T18:09:27.746260+00:00"
+}

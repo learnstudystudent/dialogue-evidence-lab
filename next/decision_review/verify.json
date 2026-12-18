@@ -1,0 +1,643 @@
+{
+  "brute_force_subsets": 2723,
+  "held_out": {
+    "cap_F_words": {
+      "comparisons": {
+        "F": {
+          "ci_dialogue": [
+            19.936613,
+            23.223915
+          ],
+          "ci_docset": [
+            19.218409,
+            24.076539
+          ],
+          "domain_net": {
+            "dmv": 202,
+            "ssa": 151,
+            "studentaid": 174,
+            "va": 286
+          },
+          "inside_shape_vs_outside_net": [
+            781,
+            32
+          ],
+          "loss": 89,
+          "net": 813,
+          "pp": 21.587892,
+          "same_vs_switched_net": [
+            714,
+            99
+          ],
+          "single_vs_multiple_net": [
+            439,
+            374
+          ],
+          "win": 902
+        },
+        "G": {
+          "ci_dialogue": [
+            1.206059,
+            2.559958
+          ],
+          "ci_docset": [
+            1.151631,
+            2.649585
+          ],
+          "domain_net": {
+            "dmv": 19,
+            "ssa": 27,
+            "studentaid": 6,
+            "va": 19
+          },
+          "inside_shape_vs_outside_net": [
+            62,
+            9
+          ],
+          "loss": 52,
+          "net": 71,
+          "pp": 1.885289,
+          "same_vs_switched_net": [
+            56,
+            15
+          ],
+          "single_vs_multiple_net": [
+            15,
+            56
+          ],
+          "win": 123
+        },
+        "I": {
+          "ci_dialogue": [
+            0.582924,
+            2.245434
+          ],
+          "ci_docset": [
+            0.545713,
+            2.295596
+          ],
+          "domain_net": {
+            "dmv": 9,
+            "ssa": 9,
+            "studentaid": 14,
+            "va": 21
+          },
+          "inside_shape_vs_outside_net": [
+            55,
+            -2
+          ],
+          "loss": 98,
+          "net": 53,
+          "pp": 1.407329,
+          "same_vs_switched_net": [
+            49,
+            4
+          ],
+          "single_vs_multiple_net": [
+            23,
+            30
+          ],
+          "win": 151
+        },
+        "M": {
+          "ci_dialogue": [
+            0.42158,
+            1.615466
+          ],
+          "ci_docset": [
+            0.417852,
+            1.614438
+          ],
+          "domain_net": {
+            "dmv": 10,
+            "ssa": 8,
+            "studentaid": 9,
+            "va": 11
+          },
+          "inside_shape_vs_outside_net": [
+            33,
+            5
+          ],
+          "loss": 42,
+          "net": 38,
+          "pp": 1.009028,
+          "same_vs_switched_net": [
+            31,
+            7
+          ],
+          "single_vs_multiple_net": [
+            16,
+            22
+          ],
+          "win": 80
+        }
+      },
+      "dialogues": 661,
+      "documents": 273,
+      "hits": {
+        "D": 1776,
+        "F": 963,
+        "G": 1705,
+        "I": 1723,
+        "M": 1738
+      },
+      "items": {
+        "D": 37471,
+        "G": 36532,
+        "I": 37549,
+        "M": 37570
+      },
+      "rounds": 3766,
+      "strictly_better_group_objective": {
+        "G": 2775,
+        "I": 3348,
+        "M": 2652
+      },
+      "words": {
+        "D": 435060,
+        "G": 440744,
+        "I": 435318,
+        "M": 439287
+      }
+    },
+    "ten": {
+      "comparisons": {
+        "F": {
+          "ci_dialogue": [
+            20.603089,
+            23.905617
+          ],
+          "ci_docset": [
+            19.888421,
+            24.797675
+          ],
+          "domain_net": {
+            "dmv": 213,
+            "ssa": 157,
+            "studentaid": 173,
+            "va": 295
+          },
+          "inside_shape_vs_outside_net": [
+            805,
+            33
+          ],
+          "loss": 86,
+          "net": 838,
+          "pp": 22.251726,
+          "same_vs_switched_net": [
+            735,
+            103
+          ],
+          "single_vs_multiple_net": [
+            451,
+            387
+          ],
+          "win": 924
+        },
+        "G": {
+          "ci_dialogue": [
+            0.899697,
+            2.142876
+          ],
+          "ci_docset": [
+            0.925635,
+            2.171208
+          ],
+          "domain_net": {
+            "dmv": 17,
+            "ssa": 19,
+            "studentaid": -1,
+            "va": 22
+          },
+          "inside_shape_vs_outside_net": [
+            52,
+            5
+          ],
+          "loss": 40,
+          "net": 57,
+          "pp": 1.513542,
+          "same_vs_switched_net": [
+            47,
+            10
+          ],
+          "single_vs_multiple_net": [
+            15,
+            42
+          ],
+          "win": 97
+        },
+        "I": {
+          "ci_dialogue": [
+            0.610237,
+            2.273929
+          ],
+          "ci_docset": [
+            0.633221,
+            2.24897
+          ],
+          "domain_net": {
+            "dmv": 17,
+            "ssa": 8,
+            "studentaid": 11,
+            "va": 18
+          },
+          "inside_shape_vs_outside_net": [
+            59,
+            -5
+          ],
+          "loss": 94,
+          "net": 54,
+          "pp": 1.433882,
+          "same_vs_switched_net": [
+            55,
+            -1
+          ],
+          "single_vs_multiple_net": [
+            30,
+            24
+          ],
+          "win": 148
+        },
+        "M": {
+          "ci_dialogue": [
+            0.106184,
+            1.174274
+          ],
+          "ci_docset": [
+            0.123788,
+            1.180037
+          ],
+          "domain_net": {
+            "dmv": 11,
+            "ssa": 4,
+            "studentaid": 0,
+            "va": 9
+          },
+          "inside_shape_vs_outside_net": [
+            21,
+            3
+          ],
+          "loss": 42,
+          "net": 24,
+          "pp": 0.637281,
+          "same_vs_switched_net": [
+            26,
+            -2
+          ],
+          "single_vs_multiple_net": [
+            8,
+            16
+          ],
+          "win": 66
+        }
+      },
+      "dialogues": 661,
+      "documents": 273,
+      "hits": {
+        "D": 1801,
+        "F": 963,
+        "G": 1744,
+        "I": 1747,
+        "M": 1777
+      },
+      "items": {
+        "D": 37660,
+        "G": 37660,
+        "I": 37660,
+        "M": 37660
+      },
+      "rounds": 3766,
+      "strictly_better_group_objective": {
+        "G": 2738,
+        "I": 3349,
+        "M": 2584
+      },
+      "words": {
+        "D": 483079,
+        "G": 493396,
+        "I": 485619,
+        "M": 489765
+      }
+    }
+  },
+  "pooled": {
+    "cap_F_words": {
+      "comparisons": {
+        "F": {
+          "ci_dialogue": [
+            21.009169,
+            24.304087
+          ],
+          "ci_docset": [
+            20.230982,
+            25.249246
+          ],
+          "domain_net": {
+            "dmv": 213,
+            "ssa": 165,
+            "studentaid": 181,
+            "va": 295
+          },
+          "inside_shape_vs_outside_net": [
+            825,
+            29
+          ],
+          "loss": 75,
+          "net": 854,
+          "pp": 22.67658,
+          "same_vs_switched_net": [
+            745,
+            109
+          ],
+          "single_vs_multiple_net": [
+            471,
+            383
+          ],
+          "win": 929
+        },
+        "G": {
+          "ci_dialogue": [
+            0.983519,
+            2.318289
+          ],
+          "ci_docset": [
+            0.954924,
+            2.350835
+          ],
+          "domain_net": {
+            "dmv": 16,
+            "ssa": 24,
+            "studentaid": 10,
+            "va": 12
+          },
+          "inside_shape_vs_outside_net": [
+            57,
+            5
+          ],
+          "loss": 52,
+          "net": 62,
+          "pp": 1.646309,
+          "same_vs_switched_net": [
+            49,
+            13
+          ],
+          "single_vs_multiple_net": [
+            11,
+            51
+          ],
+          "win": 114
+        },
+        "I": {
+          "ci_dialogue": [
+            0.401606,
+            2.092614
+          ],
+          "ci_docset": [
+            0.276539,
+            2.233337
+          ],
+          "domain_net": {
+            "dmv": 21,
+            "ssa": 12,
+            "studentaid": 14,
+            "va": 0
+          },
+          "inside_shape_vs_outside_net": [
+            53,
+            -6
+          ],
+          "loss": 108,
+          "net": 47,
+          "pp": 1.248008,
+          "same_vs_switched_net": [
+            42,
+            5
+          ],
+          "single_vs_multiple_net": [
+            12,
+            35
+          ],
+          "win": 155
+        },
+        "M": {
+          "ci_dialogue": [
+            0.158686,
+            1.280683
+          ],
+          "ci_docset": [
+            0.10201,
+            1.398235
+          ],
+          "domain_net": {
+            "dmv": 5,
+            "ssa": 10,
+            "studentaid": 3,
+            "va": 9
+          },
+          "inside_shape_vs_outside_net": [
+            25,
+            2
+          ],
+          "loss": 50,
+          "net": 27,
+          "pp": 0.716941,
+          "same_vs_switched_net": [
+            27,
+            0
+          ],
+          "single_vs_multiple_net": [
+            13,
+            14
+          ],
+          "win": 77
+        }
+      },
+      "dialogues": 661,
+      "documents": 273,
+      "hits": {
+        "D": 1817,
+        "F": 963,
+        "G": 1755,
+        "I": 1770,
+        "M": 1790
+      },
+      "items": {
+        "D": 37476,
+        "G": 36649,
+        "I": 37555,
+        "M": 37567
+      },
+      "rounds": 3766,
+      "strictly_better_group_objective": {
+        "G": 2732,
+        "I": 3326,
+        "M": 2615
+      },
+      "words": {
+        "D": 433006,
+        "G": 439923,
+        "I": 437571,
+        "M": 438268
+      }
+    },
+    "ten": {
+      "comparisons": {
+        "F": {
+          "ci_dialogue": [
+            21.918501,
+            25.282754
+          ],
+          "ci_docset": [
+            21.057047,
+            26.299776
+          ],
+          "domain_net": {
+            "dmv": 227,
+            "ssa": 174,
+            "studentaid": 182,
+            "va": 306
+          },
+          "inside_shape_vs_outside_net": [
+            856,
+            33
+          ],
+          "loss": 74,
+          "net": 889,
+          "pp": 23.605948,
+          "same_vs_switched_net": [
+            774,
+            115
+          ],
+          "single_vs_multiple_net": [
+            476,
+            413
+          ],
+          "win": 963
+        },
+        "G": {
+          "ci_dialogue": [
+            0.692401,
+            1.914894
+          ],
+          "ci_docset": [
+            0.682159,
+            1.940397
+          ],
+          "domain_net": {
+            "dmv": 19,
+            "ssa": 16,
+            "studentaid": 6,
+            "va": 8
+          },
+          "inside_shape_vs_outside_net": [
+            47,
+            2
+          ],
+          "loss": 44,
+          "net": 49,
+          "pp": 1.301115,
+          "same_vs_switched_net": [
+            37,
+            12
+          ],
+          "single_vs_multiple_net": [
+            -6,
+            55
+          ],
+          "win": 93
+        },
+        "I": {
+          "ci_dialogue": [
+            0.632045,
+            2.280504
+          ],
+          "ci_docset": [
+            0.475741,
+            2.414018
+          ],
+          "domain_net": {
+            "dmv": 27,
+            "ssa": 11,
+            "studentaid": 13,
+            "va": 3
+          },
+          "inside_shape_vs_outside_net": [
+            59,
+            -5
+          ],
+          "loss": 92,
+          "net": 54,
+          "pp": 1.433882,
+          "same_vs_switched_net": [
+            52,
+            2
+          ],
+          "single_vs_multiple_net": [
+            8,
+            46
+          ],
+          "win": 146
+        },
+        "M": {
+          "ci_dialogue": [
+            0.026539,
+            1.20552
+          ],
+          "ci_docset": [
+            -0.053799,
+            1.330503
+          ],
+          "domain_net": {
+            "dmv": 9,
+            "ssa": 10,
+            "studentaid": -3,
+            "va": 7
+          },
+          "inside_shape_vs_outside_net": [
+            15,
+            8
+          ],
+          "loss": 53,
+          "net": 23,
+          "pp": 0.610728,
+          "same_vs_switched_net": [
+            27,
+            -4
+          ],
+          "single_vs_multiple_net": [
+            1,
+            22
+          ],
+          "win": 76
+        }
+      },
+      "dialogues": 661,
+      "documents": 273,
+      "hits": {
+        "D": 1852,
+        "F": 963,
+        "G": 1803,
+        "I": 1798,
+        "M": 1829
+      },
+      "items": {
+        "D": 37660,
+        "G": 37660,
+        "I": 37660,
+        "M": 37660
+      },
+      "rounds": 3766,
+      "strictly_better_group_objective": {
+        "G": 2691,
+        "I": 3337,
+        "M": 2570
+      },
+      "words": {
+        "D": 478994,
+        "G": 490660,
+        "I": 487086,
+        "M": 486894
+      }
+    }
+  }
+}

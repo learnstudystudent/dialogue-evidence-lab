@@ -1,0 +1,268 @@
+{
+  "feverous": {
+    "five": {
+      "always_false": 1333,
+      "cohorts": {
+        "multi": {
+          "additive": 380,
+          "additive_has_singleton": 271,
+          "fallback": 337,
+          "fallback_has_singleton": 122,
+          "has_singleton": 282,
+          "multiple_groups": 560,
+          "multiple_minimal": 556,
+          "nonadditive": 180,
+          "nonadditive_has_singleton": 11,
+          "nonempty": 560,
+          "one_group": 0,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "one": {
+          "additive": 5496,
+          "additive_has_singleton": 1461,
+          "fallback": 0,
+          "fallback_has_singleton": 0,
+          "has_singleton": 1461,
+          "multiple_groups": 0,
+          "multiple_minimal": 0,
+          "nonadditive": 0,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 5496,
+          "one_group": 5496,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "reachable": {
+          "additive": 5876,
+          "additive_has_singleton": 1732,
+          "fallback": 337,
+          "fallback_has_singleton": 122,
+          "has_singleton": 1743,
+          "multiple_groups": 560,
+          "multiple_minimal": 556,
+          "nonadditive": 180,
+          "nonadditive_has_singleton": 11,
+          "nonempty": 6056,
+          "one_group": 5496,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        }
+      },
+      "independent": {
+        "larger_units_not_enumerated": 357,
+        "negative_certificates_enumerated": 176,
+        "positive_certificates_enumerated": 5840,
+        "subsets_enumerated": 470374,
+        "units_enumerated": 7032
+      }
+    },
+    "units": {
+      "REFUTES": 3481,
+      "SUPPORTS": 3908,
+      "claims": 7890,
+      "empty_metadata_lines_excluded": 1,
+      "excluded_nei_claims": 501,
+      "included_claims": 7389,
+      "nonempty_units": 7389,
+      "with_multiple_evidence_documents": 1265
+    },
+    "unlimited": {
+      "always_false": 0,
+      "cohorts": {
+        "multi": {
+          "additive": 428,
+          "additive_has_singleton": 300,
+          "fallback": 472,
+          "fallback_has_singleton": 157,
+          "has_singleton": 315,
+          "multiple_groups": 697,
+          "multiple_minimal": 690,
+          "nonadditive": 269,
+          "nonadditive_has_singleton": 15,
+          "nonempty": 697,
+          "one_group": 0,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "one": {
+          "additive": 6692,
+          "additive_has_singleton": 1428,
+          "fallback": 0,
+          "fallback_has_singleton": 0,
+          "has_singleton": 1428,
+          "multiple_groups": 0,
+          "multiple_minimal": 0,
+          "nonadditive": 0,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 6692,
+          "one_group": 6692,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "reachable": {
+          "additive": 7120,
+          "additive_has_singleton": 1728,
+          "fallback": 472,
+          "fallback_has_singleton": 157,
+          "has_singleton": 1743,
+          "multiple_groups": 697,
+          "multiple_minimal": 690,
+          "nonadditive": 269,
+          "nonadditive_has_singleton": 15,
+          "nonempty": 7389,
+          "one_group": 6692,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        }
+      },
+      "independent": {
+        "larger_units_not_enumerated": 357,
+        "negative_certificates_enumerated": 225,
+        "positive_certificates_enumerated": 6807,
+        "subsets_enumerated": 801788,
+        "units_enumerated": 7032
+      }
+    }
+  },
+  "frozen": {
+    "certificates.py": "6f13d231627de46862df1fa33c1d714a7ff7973c2a0f68b00190b3edf9f4bdd3",
+    "evidence_bounds.py": "02109f66f111595e531c78a1f703644937468ffc544e7be1c52d502307ee9ca6"
+  },
+  "protocol_sha256": "fbec8f0365bf0482d81a288f9a37bde2219ae96f69b6fb11c09d6e8312d900a5",
+  "public_sources": {
+    "feverous": {
+      "sha256": "1ac8cfd964d4dcedc5de3375850fe3f93d39b89a73a475734bde864da1701f8f",
+      "url": "https://fever.ai/download/feverous/feverous_dev_challenges.jsonl"
+    },
+    "scifact": {
+      "archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+      "member": "data/claims_dev.jsonl",
+      "sha256": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+      "url": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz"
+    }
+  },
+  "scifact": {
+    "five": {
+      "always_false": 0,
+      "cohorts": {
+        "multi": {
+          "additive": 84,
+          "additive_has_singleton": 84,
+          "fallback": 11,
+          "fallback_has_singleton": 10,
+          "has_singleton": 84,
+          "multiple_groups": 85,
+          "multiple_minimal": 85,
+          "nonadditive": 1,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 85,
+          "one_group": 0,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "one": {
+          "additive": 124,
+          "additive_has_singleton": 111,
+          "fallback": 0,
+          "fallback_has_singleton": 0,
+          "has_singleton": 111,
+          "multiple_groups": 0,
+          "multiple_minimal": 0,
+          "nonadditive": 0,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 124,
+          "one_group": 124,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "reachable": {
+          "additive": 208,
+          "additive_has_singleton": 195,
+          "fallback": 11,
+          "fallback_has_singleton": 10,
+          "has_singleton": 195,
+          "multiple_groups": 85,
+          "multiple_minimal": 85,
+          "nonadditive": 1,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 209,
+          "one_group": 124,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        }
+      },
+      "independent": {
+        "negative_certificates_enumerated": 1,
+        "positive_certificates_enumerated": 208,
+        "subsets_enumerated": 961,
+        "units_enumerated": 209
+      }
+    },
+    "units": {
+      "CONTRADICT": 71,
+      "SUPPORT": 138,
+      "claims": 300,
+      "excluded_no_evidence_claims": 112,
+      "included_claims": 188,
+      "nonempty_units": 209,
+      "with_multiple_evidence_documents": 10
+    },
+    "unlimited": {
+      "always_false": 0,
+      "cohorts": {
+        "multi": {
+          "additive": 84,
+          "additive_has_singleton": 84,
+          "fallback": 11,
+          "fallback_has_singleton": 10,
+          "has_singleton": 84,
+          "multiple_groups": 85,
+          "multiple_minimal": 85,
+          "nonadditive": 1,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 85,
+          "one_group": 0,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "one": {
+          "additive": 124,
+          "additive_has_singleton": 111,
+          "fallback": 0,
+          "fallback_has_singleton": 0,
+          "has_singleton": 111,
+          "multiple_groups": 0,
+          "multiple_minimal": 0,
+          "nonadditive": 0,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 124,
+          "one_group": 124,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        },
+        "reachable": {
+          "additive": 208,
+          "additive_has_singleton": 195,
+          "fallback": 11,
+          "fallback_has_singleton": 10,
+          "has_singleton": 195,
+          "multiple_groups": 85,
+          "multiple_minimal": 85,
+          "nonadditive": 1,
+          "nonadditive_has_singleton": 0,
+          "nonempty": 209,
+          "one_group": 124,
+          "undetermined": 0,
+          "undetermined_has_singleton": 0
+        }
+      },
+      "independent": {
+        "negative_certificates_enumerated": 1,
+        "positive_certificates_enumerated": 208,
+        "subsets_enumerated": 962,
+        "units_enumerated": 209
+      }
+    }
+  }
+}

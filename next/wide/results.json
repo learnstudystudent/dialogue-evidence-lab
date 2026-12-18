@@ -1,0 +1,25 @@
+{
+  "seed": 20261216,
+  "complete_games": {
+    "cases": 603,
+    "tables": 1988,
+    "feasible": 6408,
+    "matrix_entries": 25070,
+    "with_break": 178,
+    "positive": 86,
+    "nontrivial_lottery": 81,
+    "width_4_up": 335,
+    "multiple_tables": 262,
+    "max_rounds": 11
+  },
+  "five_position_lotteries": 20,
+  "reachability": {
+    "attempted": 18371,
+    "feasible": 2711
+  },
+  "allocation_checks": 700,
+  "negative_controls": {
+    "bad_inputs": 10,
+    "modified_certificates": 8
+  }
+}

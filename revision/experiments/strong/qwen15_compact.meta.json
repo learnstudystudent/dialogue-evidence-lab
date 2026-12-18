@@ -1,0 +1,21 @@
+{
+  "mode": "compact",
+  "size": "15",
+  "input": "87ed2b9d60330fa0ba293d6472119fbc2a3fdd99e62664aafec7ba042fd20c70",
+  "sha": "653dceae15e5ecc76cb10520f84d7e78c107762e3a3baca02ce3f7f15fa2374c",
+  "sources": {
+    "infer.py": "72e14ae1539d7c436360d13d3b189be8aa4089c693a86ce1a05fd2b7e3132001",
+    "fetch.py": "e090f8ac0d5fa756d46d0c946dadf78c45b46ea7614ce7c61eb854e0fb550ca2",
+    "policy.py": "d6bb68ea7a0a2c98fc82856ed5d253e9f68527f4ee87b229ea13584230f6b955"
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "n": 120,
+  "batch": 6,
+  "dtype": "torch.bfloat16",
+  "torch": "2.9.0+cu128",
+  "transformers": "5.4.0",
+  "seconds_cumulative": 28.55,
+  "peak_bytes": 3373591040,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

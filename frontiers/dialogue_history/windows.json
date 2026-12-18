@@ -1,0 +1,589 @@
+{
+  "cohorts": {
+    "all": {
+      "diff": {
+        "D-B": {
+          "capped_delta": 434,
+          "delta": 511,
+          "gain": 548,
+          "loss": 37
+        },
+        "D-J": {
+          "capped_delta": -35,
+          "delta": 10,
+          "gain": 26,
+          "loss": 16
+        },
+        "D-P": {
+          "capped_delta": -44,
+          "delta": 11,
+          "gain": 91,
+          "loss": 80
+        },
+        "D-W": {
+          "capped_delta": -41,
+          "delta": 11,
+          "gain": 91,
+          "loss": 80
+        },
+        "J-B": {
+          "capped_delta": 469,
+          "delta": 501,
+          "gain": 542,
+          "loss": 41
+        },
+        "P-B": {
+          "capped_delta": 478,
+          "delta": 500,
+          "gain": 575,
+          "loss": 75
+        },
+        "W-B": {
+          "capped_delta": 475,
+          "delta": 500,
+          "gain": 575,
+          "loss": 75
+        }
+      },
+      "exact_vs_greedy": {
+        "better_objective": 376,
+        "different_hits": 42,
+        "same_choices": 3390
+      },
+      "methods": {
+        "B": {
+          "any": 647,
+          "capped_any": 647,
+          "capped_full": 310,
+          "capped_n": 37660,
+          "capped_words": 573066,
+          "full": 310,
+          "words": 573066
+        },
+        "D": {
+          "any": 1233,
+          "capped_any": 1139,
+          "capped_full": 744,
+          "capped_n": 36104,
+          "capped_words": 486099,
+          "full": 821,
+          "words": 515781
+        },
+        "J": {
+          "any": 1227,
+          "capped_any": 1189,
+          "capped_full": 779,
+          "capped_n": 35926,
+          "capped_words": 486943,
+          "full": 811,
+          "words": 516145
+        },
+        "P": {
+          "any": 1261,
+          "capped_any": 1224,
+          "capped_full": 788,
+          "capped_n": 35758,
+          "capped_words": 460450,
+          "full": 810,
+          "words": 492268
+        },
+        "W": {
+          "any": 1261,
+          "capped_any": 1221,
+          "capped_full": 785,
+          "capped_n": 35663,
+          "capped_words": 460544,
+          "full": 810,
+          "words": 492268
+        }
+      },
+      "n": 3766
+    },
+    "changed_doc": {
+      "diff": {
+        "D-B": {
+          "capped_delta": 59,
+          "delta": 70,
+          "gain": 80,
+          "loss": 10
+        },
+        "D-J": {
+          "capped_delta": -8,
+          "delta": -3,
+          "gain": 2,
+          "loss": 5
+        },
+        "D-P": {
+          "capped_delta": -8,
+          "delta": -1,
+          "gain": 17,
+          "loss": 18
+        },
+        "D-W": {
+          "capped_delta": -7,
+          "delta": -1,
+          "gain": 17,
+          "loss": 18
+        },
+        "J-B": {
+          "capped_delta": 67,
+          "delta": 73,
+          "gain": 81,
+          "loss": 8
+        },
+        "P-B": {
+          "capped_delta": 67,
+          "delta": 71,
+          "gain": 90,
+          "loss": 19
+        },
+        "W-B": {
+          "capped_delta": 66,
+          "delta": 71,
+          "gain": 90,
+          "loss": 19
+        }
+      },
+      "exact_vs_greedy": {
+        "better_objective": 96,
+        "different_hits": 7,
+        "same_choices": 802
+      },
+      "methods": {
+        "B": {
+          "any": 145,
+          "capped_any": 145,
+          "capped_full": 66,
+          "capped_n": 8980,
+          "capped_words": 145803,
+          "full": 66,
+          "words": 145803
+        },
+        "D": {
+          "any": 223,
+          "capped_any": 207,
+          "capped_full": 125,
+          "capped_n": 8689,
+          "capped_words": 122465,
+          "full": 136,
+          "words": 128183
+        },
+        "J": {
+          "any": 226,
+          "capped_any": 221,
+          "capped_full": 133,
+          "capped_n": 8646,
+          "capped_words": 122834,
+          "full": 139,
+          "words": 128369
+        },
+        "P": {
+          "any": 235,
+          "capped_any": 229,
+          "capped_full": 133,
+          "capped_n": 8646,
+          "capped_words": 114942,
+          "full": 137,
+          "words": 120802
+        },
+        "W": {
+          "any": 235,
+          "capped_any": 228,
+          "capped_full": 132,
+          "capped_n": 8628,
+          "capped_words": 114946,
+          "full": 137,
+          "words": 120802
+        }
+      },
+      "n": 898
+    },
+    "multi_2_to_10": {
+      "diff": {
+        "D-B": {
+          "capped_delta": 105,
+          "delta": 122,
+          "gain": 124,
+          "loss": 2
+        },
+        "D-J": {
+          "capped_delta": -11,
+          "delta": -1,
+          "gain": 10,
+          "loss": 11
+        },
+        "D-P": {
+          "capped_delta": 10,
+          "delta": 25,
+          "gain": 39,
+          "loss": 14
+        },
+        "D-W": {
+          "capped_delta": 11,
+          "delta": 25,
+          "gain": 39,
+          "loss": 14
+        },
+        "J-B": {
+          "capped_delta": 116,
+          "delta": 123,
+          "gain": 125,
+          "loss": 2
+        },
+        "P-B": {
+          "capped_delta": 95,
+          "delta": 97,
+          "gain": 101,
+          "loss": 4
+        },
+        "W-B": {
+          "capped_delta": 94,
+          "delta": 97,
+          "gain": 101,
+          "loss": 4
+        }
+      },
+      "exact_vs_greedy": {
+        "better_objective": 153,
+        "different_hits": 21,
+        "same_choices": 1450
+      },
+      "methods": {
+        "B": {
+          "any": 365,
+          "capped_any": 365,
+          "capped_full": 28,
+          "capped_n": 16030,
+          "capped_words": 242070,
+          "full": 28,
+          "words": 242070
+        },
+        "D": {
+          "any": 562,
+          "capped_any": 528,
+          "capped_full": 133,
+          "capped_n": 15368,
+          "capped_words": 206337,
+          "full": 150,
+          "words": 218747
+        },
+        "J": {
+          "any": 567,
+          "capped_any": 554,
+          "capped_full": 144,
+          "capped_n": 15294,
+          "capped_words": 206718,
+          "full": 151,
+          "words": 219079
+        },
+        "P": {
+          "any": 576,
+          "capped_any": 559,
+          "capped_full": 123,
+          "capped_n": 15231,
+          "capped_words": 196097,
+          "full": 125,
+          "words": 209477
+        },
+        "W": {
+          "any": 576,
+          "capped_any": 558,
+          "capped_full": 122,
+          "capped_n": 15185,
+          "capped_words": 196124,
+          "full": 125,
+          "words": 209477
+        }
+      },
+      "n": 1603
+    },
+    "repeat_doc": {
+      "diff": {
+        "D-B": {
+          "capped_delta": 375,
+          "delta": 441,
+          "gain": 468,
+          "loss": 27
+        },
+        "D-J": {
+          "capped_delta": -27,
+          "delta": 13,
+          "gain": 24,
+          "loss": 11
+        },
+        "D-P": {
+          "capped_delta": -36,
+          "delta": 12,
+          "gain": 74,
+          "loss": 62
+        },
+        "D-W": {
+          "capped_delta": -34,
+          "delta": 12,
+          "gain": 74,
+          "loss": 62
+        },
+        "J-B": {
+          "capped_delta": 402,
+          "delta": 428,
+          "gain": 461,
+          "loss": 33
+        },
+        "P-B": {
+          "capped_delta": 411,
+          "delta": 429,
+          "gain": 485,
+          "loss": 56
+        },
+        "W-B": {
+          "capped_delta": 409,
+          "delta": 429,
+          "gain": 485,
+          "loss": 56
+        }
+      },
+      "exact_vs_greedy": {
+        "better_objective": 280,
+        "different_hits": 35,
+        "same_choices": 2588
+      },
+      "methods": {
+        "B": {
+          "any": 502,
+          "capped_any": 502,
+          "capped_full": 244,
+          "capped_n": 28680,
+          "capped_words": 427263,
+          "full": 244,
+          "words": 427263
+        },
+        "D": {
+          "any": 1010,
+          "capped_any": 932,
+          "capped_full": 619,
+          "capped_n": 27415,
+          "capped_words": 363634,
+          "full": 685,
+          "words": 387598
+        },
+        "J": {
+          "any": 1001,
+          "capped_any": 968,
+          "capped_full": 646,
+          "capped_n": 27280,
+          "capped_words": 364109,
+          "full": 672,
+          "words": 387776
+        },
+        "P": {
+          "any": 1026,
+          "capped_any": 995,
+          "capped_full": 655,
+          "capped_n": 27112,
+          "capped_words": 345508,
+          "full": 673,
+          "words": 371466
+        },
+        "W": {
+          "any": 1026,
+          "capped_any": 993,
+          "capped_full": 653,
+          "capped_n": 27035,
+          "capped_words": 345598,
+          "full": 673,
+          "words": 371466
+        }
+      },
+      "n": 2868
+    },
+    "single": {
+      "diff": {
+        "D-B": {
+          "capped_delta": 329,
+          "delta": 389,
+          "gain": 424,
+          "loss": 35
+        },
+        "D-J": {
+          "capped_delta": -24,
+          "delta": 11,
+          "gain": 16,
+          "loss": 5
+        },
+        "D-P": {
+          "capped_delta": -54,
+          "delta": -14,
+          "gain": 52,
+          "loss": 66
+        },
+        "D-W": {
+          "capped_delta": -52,
+          "delta": -14,
+          "gain": 52,
+          "loss": 66
+        },
+        "J-B": {
+          "capped_delta": 353,
+          "delta": 378,
+          "gain": 417,
+          "loss": 39
+        },
+        "P-B": {
+          "capped_delta": 383,
+          "delta": 403,
+          "gain": 474,
+          "loss": 71
+        },
+        "W-B": {
+          "capped_delta": 381,
+          "delta": 403,
+          "gain": 474,
+          "loss": 71
+        }
+      },
+      "exact_vs_greedy": {
+        "better_objective": 223,
+        "different_hits": 21,
+        "same_choices": 1940
+      },
+      "methods": {
+        "B": {
+          "any": 282,
+          "capped_any": 282,
+          "capped_full": 282,
+          "capped_n": 21630,
+          "capped_words": 330996,
+          "full": 282,
+          "words": 330996
+        },
+        "D": {
+          "any": 671,
+          "capped_any": 611,
+          "capped_full": 611,
+          "capped_n": 20736,
+          "capped_words": 279762,
+          "full": 671,
+          "words": 297034
+        },
+        "J": {
+          "any": 660,
+          "capped_any": 635,
+          "capped_full": 635,
+          "capped_n": 20632,
+          "capped_words": 280225,
+          "full": 660,
+          "words": 297066
+        },
+        "P": {
+          "any": 685,
+          "capped_any": 665,
+          "capped_full": 665,
+          "capped_n": 20527,
+          "capped_words": 264353,
+          "full": 685,
+          "words": 282791
+        },
+        "W": {
+          "any": 685,
+          "capped_any": 663,
+          "capped_full": 663,
+          "capped_n": 20478,
+          "capped_words": 264420,
+          "full": 685,
+          "words": 282791
+        }
+      },
+      "n": 2163
+    }
+  },
+  "geometry": {
+    "contiguous": 1473,
+    "multiple": 1603,
+    "within_three": 1509
+  },
+  "paired_bootstrap": {
+    "capped": {
+      "D-B": [
+        11.524164,
+        10.35204,
+        12.731545
+      ],
+      "D-J": [
+        -0.929368,
+        -1.441923,
+        -0.400745
+      ],
+      "D-P": [
+        -1.168348,
+        -1.914397,
+        -0.425526
+      ],
+      "D-W": [
+        -1.088688,
+        -1.82254,
+        -0.346018
+      ],
+      "J-B": [
+        12.453532,
+        11.258612,
+        13.695031
+      ],
+      "P-B": [
+        12.692512,
+        11.418558,
+        14.010129
+      ],
+      "W-B": [
+        12.612852,
+        11.345085,
+        13.937483
+      ]
+    },
+    "clusters": 661,
+    "draws": 10000,
+    "fields": [
+      "estimate_pp",
+      "low95",
+      "high95"
+    ],
+    "full": {
+      "D-B": [
+        13.568773,
+        12.345663,
+        14.829609
+      ],
+      "D-J": [
+        0.265534,
+        -0.079937,
+        0.634921
+      ],
+      "D-P": [
+        0.292087,
+        -0.375345,
+        0.981706
+      ],
+      "D-W": [
+        0.292087,
+        -0.375345,
+        0.981706
+      ],
+      "J-B": [
+        13.30324,
+        12.062118,
+        14.590468
+      ],
+      "P-B": [
+        13.276686,
+        11.968493,
+        14.640081
+      ],
+      "W-B": [
+        13.276686,
+        11.968493,
+        14.640081
+      ]
+    },
+    "seed": 20261216
+  },
+  "protocol_sha256": "bd3c3ee43e3a3a5690f8e0d7f23ea3dba1b954b4a9b3e97c058af98de6e58177"
+}

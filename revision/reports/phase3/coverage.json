@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "all_turns": 14751,
+    "nonskip_turns": 13496,
+    "revision_turns": 1052
+  },
+  "description": "ReviseConstraint operator, excluding string literals. A later occurrence can be unrelated.",
+  "slices": {
+    "eligible": {
+      "clock": 492,
+      "relative": 56
+    },
+    "scored": {
+      "clock": 437,
+      "relative": 56
+    },
+    "scored_later_revision": {
+      "clock": 111,
+      "relative": 9
+    },
+    "scored_revision": {
+      "clock": 166,
+      "relative": 12
+    }
+  }
+}

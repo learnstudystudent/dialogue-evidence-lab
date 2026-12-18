@@ -1,0 +1,221 @@
+{
+  "round_limit": 40,
+  "instances": [
+    {
+      "n": 12,
+      "width": 4,
+      "total_mass": 11,
+      "choices": 729,
+      "integer_tables": 504,
+      "peak_unmatched_states": 3,
+      "implicit_loss_entries": 367416,
+      "rounds": 10,
+      "closed": true,
+      "bounds": [
+        "4/3",
+        "4/3"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 3,
+      "dual_support": 3
+    },
+    {
+      "n": 12,
+      "width": 5,
+      "total_mass": 10,
+      "choices": 729,
+      "integer_tables": 2177,
+      "peak_unmatched_states": 6,
+      "implicit_loss_entries": 1587033,
+      "rounds": 10,
+      "closed": true,
+      "bounds": [
+        "3/2",
+        "3/2"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 2,
+      "dual_support": 2
+    },
+    {
+      "n": 12,
+      "width": 6,
+      "total_mass": 9,
+      "choices": 729,
+      "integer_tables": 2068,
+      "peak_unmatched_states": 10,
+      "implicit_loss_entries": 1507572,
+      "rounds": 12,
+      "closed": true,
+      "bounds": [
+        "4/3",
+        "4/3"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 2,
+      "dual_support": 3
+    },
+    {
+      "n": 24,
+      "width": 4,
+      "total_mass": 23,
+      "choices": 16801,
+      "integer_tables": 755476,
+      "peak_unmatched_states": 3,
+      "implicit_loss_entries": 12692752276,
+      "rounds": 19,
+      "closed": true,
+      "bounds": [
+        "12/7",
+        "12/7"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 7,
+      "dual_support": 5
+    },
+    {
+      "n": 24,
+      "width": 5,
+      "total_mass": 22,
+      "choices": 16801,
+      "integer_tables": 56762346,
+      "peak_unmatched_states": 6,
+      "implicit_loss_entries": 953664175146,
+      "rounds": 21,
+      "closed": true,
+      "bounds": [
+        "19/7",
+        "19/7"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 7,
+      "dual_support": 7
+    },
+    {
+      "n": 24,
+      "width": 6,
+      "total_mass": 21,
+      "choices": 16801,
+      "integer_tables": 203998184,
+      "peak_unmatched_states": 10,
+      "implicit_loss_entries": 3427373489384,
+      "rounds": 20,
+      "closed": true,
+      "bounds": [
+        "55/18",
+        "55/18"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 10,
+      "dual_support": 10
+    },
+    {
+      "n": 48,
+      "width": 4,
+      "total_mass": 47,
+      "choices": 479041,
+      "integer_tables": 1697490356184,
+      "peak_unmatched_states": 3,
+      "implicit_loss_entries": 813167477716739544,
+      "rounds": 36,
+      "closed": true,
+      "bounds": [
+        "28/15",
+        "28/15"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 15,
+      "dual_support": 9
+    },
+    {
+      "n": 48,
+      "width": 5,
+      "total_mass": 46,
+      "choices": 479041,
+      "integer_tables": 38591339415494793,
+      "peak_unmatched_states": 6,
+      "implicit_loss_entries": 18486833824938041133513,
+      "rounds": 35,
+      "closed": true,
+      "bounds": [
+        "43/15",
+        "43/15"
+      ],
+      "gap_over_total": "0",
+      "primal_support": 15,
+      "dual_support": 9
+    },
+    {
+      "n": 48,
+      "width": 6,
+      "total_mass": 45,
+      "choices": 479041,
+      "integer_tables": 1994640288467192272,
+      "peak_unmatched_states": 10,
+      "implicit_loss_entries": 955514478427612253171152,
+      "rounds": 40,
+      "closed": false,
+      "bounds": [
+        "563/153",
+        "4"
+      ],
+      "gap_over_total": "49/6885",
+      "primal_support": 1,
+      "dual_support": 14
+    },
+    {
+      "n": 96,
+      "width": 4,
+      "total_mass": 95,
+      "choices": 14700673,
+      "integer_tables": 8569995677610263592944752,
+      "peak_unmatched_states": 3,
+      "implicit_loss_entries": 125984704067961906523685906218096,
+      "rounds": 40,
+      "closed": false,
+      "bounds": [
+        "17/9",
+        "2"
+      ],
+      "gap_over_total": "1/855",
+      "primal_support": 1,
+      "dual_support": 13
+    },
+    {
+      "n": 96,
+      "width": 5,
+      "total_mass": 94,
+      "choices": 14700673,
+      "integer_tables": 17838113108233667576926056725522762,
+      "peak_unmatched_states": 6,
+      "implicit_loss_entries": 262232267741156754639092305101360878218826,
+      "rounds": 40,
+      "closed": false,
+      "bounds": [
+        "20/7",
+        "3"
+      ],
+      "gap_over_total": "1/658",
+      "primal_support": 1,
+      "dual_support": 7
+    },
+    {
+      "n": 96,
+      "width": 6,
+      "total_mass": 93,
+      "choices": 14700673,
+      "integer_tables": 190695818762910580305185757282307773344,
+      "peak_unmatched_states": 10,
+      "implicit_loss_entries": 2803356874100812969306776022064575261288260512,
+      "rounds": 40,
+      "closed": false,
+      "bounds": [
+        "166153/45207",
+        "4"
+      ],
+      "gap_over_total": "14675/4204251",
+      "primal_support": 1,
+      "dual_support": 17
+    }
+  ]
+}

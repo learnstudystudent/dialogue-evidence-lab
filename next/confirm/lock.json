@@ -1,0 +1,10 @@
+{
+  "confirm/PROTOCOL.md": "eb6ae209d07a83c213ccee87f6b24b8679718e0a0939ad8c5b3dd458efdf3de3",
+  "confirm/inputs.py": "4446347332cfde75080690cdb0732cc5d9b36fffe06d1c093abbd4e438f0d130",
+  "confirm/lock.py": "e98beca609964822b649369795640139e5601a7db731699ca15827b4f937d758",
+  "confirm/experiment.py": "51421f94f2c1efd30c2800174ef8666d6689e83e5a235b9f7b8f8daccad0a0fe",
+  "fresh/source.py": "17a42bf573b88ea212433c1dad713330faddf7f6af0513204fbb373c1924aa27",
+  "quac/run.py": "392bf1ec6f26df493ab7cfd2d4a9cde56d8594f1c0a2b6f3806efe607fbd1a9e",
+  "decision/retrieve.py": "0a99ae64077721bf15afca9499e857b239c3c8f2d03534243eeca0e3ea2fa325",
+  "passage/preserve.py": "58115acf6b8b5e21304bb5e77dbb4e15e6d855f687d3f49d29910a7de531dfc6"
+}

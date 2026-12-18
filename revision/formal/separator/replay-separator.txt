@@ -1,0 +1,39 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+field/FieldCriterion.lean sha256=04b8464bf6e833a84621cc728aba436324e8984edb8aa79e302afa36b006c188
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed FieldCriterion
+separator/Affine.lean sha256=b3209b5903c6f32fd10773f1ae87c913650222becb0074e6f0f859168548a594
+'AffineAudit.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.Checks.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Affine
+separator/RecoverAffine.lean sha256=d3d0635f1b11a47f62b6280a670b6ae453245daaf08d92152c86f6d083831f60
+'AffineAudit.binary_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.affine_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RecoverAffine
+separator/Supports.lean sha256=2c62465d48180e2a6330a8291a88567c085d9cebc1bf7b85aecff80167e4a534
+'AffineAudit.Cert.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.policy_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.binary_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.minimum_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.same_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Supports
+separator/Focused.lean sha256=0665da0211f8866e0b2e9560ea2130c077bfac102cf09c748eeaad9862eeca6f
+'AffineAudit.edge_two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.baseline_one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Focused
+separator/DirectAffine.lean sha256=3059afc3a2914e599932c22e19f6c30c8cf112d2c716353acd786acdc6a5e98a
+'AffineAudit.fits_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.direct_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.direct_two_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed DirectAffine
+separator/RealAffine.lean sha256=aa5472a296d2ca75b2257ee0e018cd396e94c135d833b7efe3af2f41b2b9379c
+'AffineAudit.RealCase.any_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.RealCase.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealAffine
+PASS unique_modules=7 reports=23 real_modules=1

@@ -1,0 +1,29 @@
+{
+  "files": {
+    "reader/PROTOCOL.md": "ff62f03798ede941cf0615ac9a4a291ec3851ef68648ac5f1af24520d1d07fba",
+    "reader/lock.py": "9f80caf082d53e81703fe4c3ee722310e4b678373870d1a126bbe71bc5761785",
+    "reader/reader_core.py": "bfbb9c263b2472c91bf6255a7826ac979806ee54b31d7f2dc357f9cc14ecf6fc",
+    "reader/reader_model.py": "04e61eb2601b1e30fd6d32b8ae3772d587953ab508d682418fb9184c19af7f7c",
+    "reader/compare.py": "e40ba6fb8f89694ad133bf3f96238bc3bd5744e281138a9bb82835bf75045369",
+    "fusion_transfer/PROTOCOL.md": "8c24290eab58a72bf059134ce357a5aac8d89186360a49f8532cca0888d5b223",
+    "fusion_transfer/run_transfer.py": "d61aae770a90cccdb692d23b304dccff0af58102f5620a10959fd7f72180c3f4",
+    "fusion_transfer/quac.json": "cd4b5b2c5436bbe6c7ef2cf8e778e51698a1e12b85cb4b36bf6e71ed1483fd97",
+    "fusion_transfer/coqa.json": "9e01bdb4bde4ffdc3b0e655b4f59470f43f70e6a58a4a1b70a40ad8e9275596b",
+    "fusion/features.py": "f38d29431d7c940e27755b1f3b8566e3e042fccf49c6022dfe532131e2aa3095",
+    "fusion/fusion_data.py": "fa4e0ee9a85f8b8c77d27f74d524ce9a07b59890b5d3bd0f5ddf813aefa0d63d",
+    "cross_corpus/transfer.py": "6e1f49b57d88e76d3385451a86e58e2e700e4d0d93f8796f75e6d220db964384",
+    "quac/run.py": "392bf1ec6f26df493ab7cfd2d4a9cde56d8594f1c0a2b6f3806efe607fbd1a9e",
+    "use/trees.py": "34c01214529dd1a288e6e9512ee2c7e383da222ad3bdb209d85f972271c0d71b",
+    "decision/fit.py": "b220a2e5178911c4aa5826c05dd4198d51fa86ce124ba3cf4e5498331de41e52",
+    "decision/evaluate.py": "0932279947bc4c38359dd037209d1039681ece4cd6102dd707095aaf8129331d",
+    "decision/packing.py": "e72df71a042cf0de82406c5bc231a937ac9cb45721731dbc3bff43ac6aeca31a",
+    "decision/retrieve.py": "0a99ae64077721bf15afca9499e857b239c3c8f2d03534243eeca0e3ea2fa325",
+    "dense/encoder.py": "12d572ce557b472bf9ae85e15782d6a9ad6ab35827bfaee9a4824069c03d3153",
+    "dense/fetch.py": "5b5820f226d04ee4e56510b37267d403516eb20bfe1b694dca3aeb12b64ce536"
+  },
+  "spectra": {
+    "quac": 4935,
+    "coqa": 2588
+  },
+  "model": "adc3b06f79f797d1c575d5479d6f5efe54a9e3b4"
+}

@@ -1,0 +1,143 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=16pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,amssymb,booktabs,tabularx,xcolor,tikz,hyperref,fancyhdr}
+\setCJKmainfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\setCJKmonofont{Microsoft YaHei}
+\setsansfont{Arial}
+\definecolor{ink}{HTML}{152F3D}
+\definecolor{tint}{HTML}{E5F4EE}
+\definecolor{pine}{HTML}{046959}
+\definecolor{sea}{HTML}{318D82}
+\definecolor{slate}{HTML}{466171}
+\definecolor{clay}{HTML}{A14821}
+\definecolor{linegray}{HTML}{DFE8E9}
+\hypersetup{unicode=true,colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={对话检索，找到一段以后往哪边读？},pdfsubject={多轮文档对话中的邻接方向与引用覆盖}}
+\renewcommand{\headrulewidth}{0.4pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{pine}\bfseries 对话系统研究\quad / \quad 文档问答}
+\fancyhead[R]{\small\sffamily\color{slate}研究札记\quad 2026.12.16}
+\fancyfoot[L]{\small\sffamily\color{slate}公开数据回放\quad\textbullet\quad 未经同行评议}
+\fancyfoot[R]{\small\sffamily\color{pine}\bfseries \thepage\quad / \quad 4}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6.5pt}
+\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.27}
+\linespread{1.20}
+\setlength{\emergencystretch}{2em}
+\newcommand{\topic}[2]{{\sffamily\bfseries\color{pine}#1}\par\vspace{1mm}{\fontsize{20}{26}\selectfont\bfseries\color{ink}#2\par}\vspace{1mm}}
+\newcommand{\sub}[1]{\par\vspace{2mm}{\bfseries\large\color{pine}#1}\par\nobreak}
+\newcommand{\band}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\tinyref}[1]{{\small\color{slate}#1\par}}
+\newcommand{\tcol}[1]{\textcolor{pine}{\textbf{#1}}}
+\newcommand{\mymodel}{Multilingual-E5}
+\newcommand{\pair}[3]{\(\left[#1,#2\right]\)\hspace{0.4em}#3}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{pine}01\quad 文档对话检索}\par\vspace{1mm}
+{\fontsize{23}{33}\selectfont\bfseries 找到一段以后，往哪边读？\par}
+\textbf{一项在 MultiDoc2Dial 两个划分上复算的方向比较}
+
+客服系统从一份办事指南里检索到一个片段。若还可以多读两段，应该往前看、往后看，还是前后各取一段？我们把三种策略的最终预算都固定为十个片段，比较它们能否找齐参考回复引用的全部片段。
+
+\band{\textbf{主要复查结果}\quad 在 19,332 个符合条件的回复轮中，中心加后两段找齐 5,111 轮，前后各一段找齐 4,309 轮。净增 802 轮，约 4.15 个百分点。按整段对话配对重采样，95\% 百分位区间为 3.67 至 4.64 个百分点。}
+
+\sub{同一份检索排名，四种读法}
+\begin{center}
+\begin{tikzpicture}[x=0.00162cm,y=1.04cm,font=\small]
+\foreach \y/\name/\score/\v/\c in {3/只取原始结果/1806/{1,806\quad 9.34\%}/slate,2/中心和前两段/2485/{2,485\quad 12.85\%}/slate,1/前后各一段/4309/{4,309\quad 22.29\%}/sea,0/中心和后两段/5111/{5,111\quad 26.44\%}/pine}{
+\fill[linegray] (0,\y-.17) rectangle (5300,\y+.17);
+\fill[\c] (0,\y-.17) rectangle (\score,\y+.17);
+\node[anchor=east,text=ink] at(-120,\y){\name};
+\node[anchor=west,text=ink] at(5420,\y){\v};
+}
+\end{tikzpicture}
+\end{center}
+\tinyref{条形长度表示完整覆盖轮数，横轴从零开始。分母是同一批多轮客服回复。方向沿文档原顺序，检索器不会看到下一条对话消息。}
+
+\textbf{读图示例。} 若中心是文档第 6 段，三种扩展依次覆盖第 4 至 6 段、第 5 至 7 段、第 6 至 8 段。若完整依据恰在第 7、8 段，第三种扩展才会一次找齐。若依据在第 4、5 段，结论就相反。
+
+\sub{哪些回复获益，哪些会退步？}
+在十段预算下，向后扩展让原来漏掉引用的 1,535 轮找齐了全部引用，也让 733 轮从找齐变为未找齐。若再限制它每轮的用词不超过对称窗口，多段回复净增 644 轮，单段回复净减 35 轮。这个差异值得在实际业务上分别验证。
+
+\tinyref{两份划分都来自同一个英文数据集，且共享文档库。作为复查的官方训练划分没有参与拟合模型。这里只测人工引用片段的覆盖，未测生成答案正确性、用户满意度或线上收益。}
+
+\newpage
+\topic{02\quad 方案与对照}{先检查多轮对话里使用历史的代价}
+
+\textbf{数据。} 使用 \href{https://aclanthology.org/2021.emnlp-main.498/}{MultiDoc2Dial 1.0} 的验证划分做探索。全库有 488 篇文档、35,659 个片段。661 段对话有 4,699 个客服回复，排除首次回复 661 轮以及未紧跟用户的 272 轮，留下 3,766 轮。每轮的引用来自同一篇文档，可有多个片段。文档可以跨轮改变。
+
+\textbf{检索。} 不按真实领域或文档预筛选。索引文本为文档标题与片段正文。对当前话语的 BM25 分数记为 \(s_t\)，历史累计分数为 \(b_t=s_t+0.5b_{t-1}\)，初始为零。每条已经出现的用户与客服话语都参与递推。预测本轮客服回复时，最新可见话语是用户发言，当前客服回复和人工引用均不可见。
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+开发划分，前十段 & 轮数 & 只用当前话语 & 衰减历史 & 等权历史\\
+\midrule
+全部 & 3,766 & 227 & 310 & 310\\
+沿用上一回复的文档 & 2,868 & 148 & 244 & 286\\
+引用文档改变 & 898 & 79 & 66 & 24\\
+仅多段引用 & 1,603 & 12 & 28 & 21\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\tinyref{后两列及当前话语列为找齐全部标注片段的回复轮数。多段组与上两行有交集。引用是否换文档依赖事后人工标注，线上推断不能直接读取。}
+
+\sub{初始假设得到部分支持}
+加入衰减历史比只看当前话语多找齐 83 轮，差为 2.20 个百分点，95\% 区间为 1.52 至 2.90。在换文档子集中，衰减历史反而少找齐 13 轮。两种历史权重在全集都能找齐 310 轮，但只要求命中任意片段时，衰减与等权各有 647 与 529 轮通过。
+
+\band{\textbf{继续检查的原因}\quad 对 1,603 轮多段回复，衰减历史只找齐 28 轮。片段分散在排名中，答案可能依赖紧邻文字。由此增加窗口实验。先看到了这个缺口，随后才固定第二阶段方案。}
+
+\tinyref{公开研究已讨论\href{https://aclanthology.org/2024.findings-acl.792/}{对话中的历史噪声}，也有\href{https://github.com/run-llama/llama_index/blob/main/llama-index-core/llama_index/core/node_parser/text/sentence_window.py}{句子窗口的开源实现}。本文检验在相同预算下扩展方向是否重要。}
+\newpage
+\topic{03\quad 固定方向后复查}{改变文档中的扩展方向，结果能否重复？}
+
+以衰减历史检索的前二十个片段为中心，按命中顺序逐个展开。对称窗口 W 先放中心，再放前一段和后一段。正向 F 放中心及后两段，反向 L 放中心及前两段。跳过重复与越界片段，不跨文档。十个不同片段即停。
+
+\sub{先观察开发划分，再固定复查方案}
+W 在开发划分找齐 810 轮，L 为 458，F 为 963。这一方向差首先在探索中出现。随后固定所有参数，读取此前未用于实验的官方训练划分做复查。共有 3,474 个对话、24,603 条客服回复。排除 3,474 个首次回复及 1,797 个未紧跟用户的回复后保留 19,332 轮。没有训练模型或重新选择方向。
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+复查划分 & 轮数 & W 对称 & F 后两段 & 净差\\
+\midrule
+全部 & 19,332 & 4,309 & 5,111 & $+802$\\
+单段引用 & 10,812 & 3,440 & 3,511 & $+71$\\
+多段引用 & 8,520 & 869 & 1,600 & $+731$\\
+沿用文档 & 15,102 & 3,607 & 4,269 & $+662$\\
+更换文档 & 4,230 & 702 & 842 & $+140$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\tinyref{两种分层分别覆盖全体。四个领域中的十段完整覆盖差也均为正。重采样单位为对话而非单轮，使用固定种子、10,000 次配对重采样与双侧百分位区间。}
+
+\sub{词数会不会解释这项差异？}
+F 的总词数略多于 W。以原始检索每轮用词为共同上限，F 为 4,956 轮，W 为 4,174 轮。再做一次对 F 更严格的事后检查，只限制 F，让它在每轮都不超过 W 的实际用词。超过剩余额度的片段跳过，继续扫描，不补入新片段。
+
+\band{更严格的检查下，F 找齐 \textbf{4,918} 轮，W 仍为 \textbf{4,309} 轮。差为 3.15 个百分点，95\% 区间为 2.65 至 3.64。单段回复从 3,440 降至 3,405，多段回复从 869 升至 1,513。}
+
+\tinyref{词数按正文中的英文字母与数字串计算，未计文档标题。它能控制部分文本开销，无法代替模型分词数或生成时延。}
+\newpage
+\topic{04\quad 失效条件与实现}{为什么不能把简单规则当作普遍规律？}
+
+\sub{打乱文档里的邻接关系}
+开发划分的 1,603 条多段回复中，1,473 条的所有引用在文档中连续。保持搜索结果不变，只在每篇文档内部随机打乱邻接关系，再对称展开。20 次固定种子实验的平均完整覆盖仅为 268.5 轮，范围为 254 至 290。按文档原顺序时为 810 轮。这说明在这批数据上，扩展到了哪几段很重要。
+
+\sub{用真实标注做诊断}
+假设可以看到紧邻用户话语的真实参考位置，仅补后一段能覆盖 2,469 个目标，补前一段则为 1,542。即使只看没有任何前序客服回复的 661 轮，仍有 460 对 1 的差异。标注本身已呈现强方向性。这项诊断使用了真实标签，不能作为在线检索效果。
+
+\sub{两份划分是否重复？}
+在另一划分中，1,741 轮的规范化历史或参考回复与开发集合格轮有完全匹配。去掉这些轮后，正向策略找齐 4,865 轮，对称策略为 3,726 轮，分母为 17,591。这只能排除一种简单的重复解释，仍未排除共享文档与相似模板的影响。
+
+\sub{精确优化为何暂不推荐？}
+我们还为每个检索中心附近的一至三段连续区间赋权，保留前三个中心，动态规划精确挑十个片段，使完全取到的区间权重之和最大。小规模穷举检查了 907,774 个实例。优化能够保证这个给定目标，却不能保证它与真实覆盖一致。
+
+开发划分的精确优化找齐 821 轮，对称窗口找齐 810 轮。相差 0.29 个百分点，95\% 区间为 $[-0.38,0.98]$。加上原检索每轮的词数上限，精确优化仅剩 744 轮，对称窗口为 785 轮。现有证据不足以为更复杂的方案背书。
+
+\band{\textbf{建议}\quad 在有稳定文档顺序的业务中，把对称与正向窗口都列入离线验收。逐轮控制可读文本预算，分别查看单段、多段、话题变化与回答质量。真实业务可能没有相同的文档顺序偏好。}
+
+\tinyref{复现入口为研究包中的 \texttt{dialogue\_history/README.md} 和 \texttt{expand.py}。原始字段与来源见 \href{https://doc2dial.github.io/multidoc2dial/data_readme.html}{MultiDoc2Dial 官方说明}。区间超图的精确优化参见\href{https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2016.6}{已有研究}。本报告不主张算法首创。}
+\end{document}

@@ -1,0 +1,10 @@
+{
+  "results_sha256": "376f1a17da8c024ff1dc73987b9f4adff0bb42a2ed76ee0024137fb32e495d9a",
+  "prediction_sha256": "4eaf9124b3d97eaf282bdb392ee02da2fc22dc2e08f241307d02ff88e417974c",
+  "predictions": 1193,
+  "method_selections": 15509,
+  "comparisons": 24,
+  "turns": 1168,
+  "dialogues": 249,
+  "bounded_cells": 120
+}

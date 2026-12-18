@@ -1,0 +1,143 @@
+{
+  "train_oof_sha256": "de86d35eae7d261b91c67ae451fe413a4f7c3f287afe8bf39773b0022d11b860",
+  "plan_sha256": "8c7cc4126e0dfd46e2e40c6134933f95b1ac620415895a9073999bce58deab10",
+  "slots": [
+    "taxi-departure",
+    "taxi-destination",
+    "taxi-arriveby",
+    "taxi-leaveat"
+  ],
+  "classes": {
+    "taxi-departure": [
+      "NONE",
+      "LITERAL",
+      "COPY:attraction-name",
+      "COPY:hotel-name",
+      "COPY:restaurant-name",
+      "COPY:taxi-departure",
+      "COPY:taxi-destination"
+    ],
+    "taxi-destination": [
+      "NONE",
+      "LITERAL",
+      "COPY:attraction-name",
+      "COPY:hotel-name",
+      "COPY:restaurant-name",
+      "COPY:taxi-departure",
+      "COPY:taxi-destination"
+    ],
+    "taxi-arriveby": [
+      "NONE",
+      "LITERAL",
+      "COPY:restaurant-booktime",
+      "COPY:taxi-leaveat"
+    ],
+    "taxi-leaveat": [
+      "NONE",
+      "LITERAL",
+      "COPY:restaurant-booktime",
+      "COPY:taxi-arriveby",
+      "COPY:train-leaveat"
+    ]
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "training": 42582,
+      "heldout": 14194,
+      "heldout_groups": 2109,
+      "dimensions": [
+        42275,
+        16652,
+        27439,
+        17936,
+        27718,
+        4682,
+        301
+      ],
+      "missing": {
+        "taxi-departure": [],
+        "taxi-destination": [],
+        "taxi-arriveby": [],
+        "taxi-leaveat": [
+          "COPY:taxi-arriveby"
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "training": 42582,
+      "heldout": 14194,
+      "heldout_groups": 2109,
+      "dimensions": [
+        42257,
+        16604,
+        27432,
+        17928,
+        27816,
+        4710,
+        300
+      ],
+      "missing": {
+        "taxi-departure": [
+          "COPY:taxi-departure"
+        ],
+        "taxi-destination": [
+          "COPY:taxi-destination"
+        ],
+        "taxi-arriveby": [],
+        "taxi-leaveat": [
+          "COPY:train-leaveat"
+        ]
+      }
+    },
+    {
+      "fold": 3,
+      "training": 42582,
+      "heldout": 14194,
+      "heldout_groups": 2109,
+      "dimensions": [
+        42364,
+        16690,
+        27499,
+        18038,
+        27901,
+        4752,
+        301
+      ],
+      "missing": {
+        "taxi-departure": [],
+        "taxi-destination": [],
+        "taxi-arriveby": [],
+        "taxi-leaveat": []
+      }
+    },
+    {
+      "fold": 4,
+      "training": 42582,
+      "heldout": 14194,
+      "heldout_groups": 2110,
+      "dimensions": [
+        42254,
+        16633,
+        27518,
+        17949,
+        27820,
+        4708,
+        301
+      ],
+      "missing": {
+        "taxi-departure": [],
+        "taxi-destination": [],
+        "taxi-arriveby": [],
+        "taxi-leaveat": []
+      }
+    }
+  ],
+  "versions": {
+    "sklearn": "1.5.1",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "python": "3.12.7"
+  }
+}

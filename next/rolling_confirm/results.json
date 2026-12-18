@@ -1,0 +1,912 @@
+{
+  "seal": "626f2f321b0d3d89128470c6020edac176f897d56e56897d49ff46ebbc86bd13",
+  "inputs": {
+    "train.json": "7c634ec45b8026e095b5fb8ed74147c4567e9474596ec4ed3866eec2434d1085",
+    "bm25_train.json": "be84271c045c7fcf789addf39127a1884a9dcbc6659bb742b1e229784040d9e1"
+  },
+  "prediction_sha256": "4eaf9124b3d97eaf282bdb392ee02da2fc22dc2e08f241307d02ff88e417974c",
+  "before_scoring": 1193,
+  "upstream_queries": 1443,
+  "libraries": {
+    "1": {
+      "queries": 250,
+      "distinct_paragraphs": 24585,
+      "sentences": 121237
+    },
+    "2": {
+      "queries": 250,
+      "distinct_paragraphs": 39609,
+      "sentences": 209139
+    },
+    "3": {
+      "queries": 245,
+      "distinct_paragraphs": 48477,
+      "sentences": 264967
+    },
+    "4": {
+      "queries": 232,
+      "distinct_paragraphs": 54957,
+      "sentences": 311856
+    },
+    "5": {
+      "queries": 224,
+      "distinct_paragraphs": 59039,
+      "sentences": 340328
+    },
+    "6": {
+      "queries": 218,
+      "distinct_paragraphs": 62337,
+      "sentences": 363519
+    },
+    "7": {
+      "queries": 24,
+      "distinct_paragraphs": 62532,
+      "sentences": 365166
+    }
+  },
+  "summary": {
+    "configurations": {
+      "fixed": {
+        "n": 1168,
+        "dialogs": 249,
+        "reachable": {
+          "catalog": 273,
+          "catalog_and_budget": 218,
+          "pool_and_budget": 138
+        },
+        "alternatives": {
+          "1": 494,
+          "2": 674
+        },
+        "methods": {
+          "F": {
+            "hits": 42,
+            "complete_paragraphs": 1016,
+            "empty": 0,
+            "more_paragraphs": 0,
+            "loses_protected_paragraphs": 0,
+            "sentences": 11680,
+            "words": 246850,
+            "avg_sentences": 10.0,
+            "avg_words": 211.344178
+          },
+          "keep.strict": {
+            "hits": 71,
+            "complete_paragraphs": 3641,
+            "empty": 1,
+            "more_paragraphs": 1117,
+            "loses_protected_paragraphs": 0,
+            "sentences": 9976,
+            "words": 212673,
+            "avg_sentences": 8.541096,
+            "avg_words": 182.083048
+          },
+          "direct": {
+            "hits": 69,
+            "complete_paragraphs": 3689,
+            "empty": 1,
+            "more_paragraphs": 1131,
+            "loses_protected_paragraphs": 84,
+            "sentences": 10040,
+            "words": 212665,
+            "avg_sentences": 8.59589,
+            "avg_words": 182.076199
+          }
+        },
+        "comparisons": {
+          "keep.strict minus F": {
+            "win": 29,
+            "loss": 0,
+            "net": 29,
+            "pp": 2.482877,
+            "ci_dialog": [
+              1.526685,
+              3.556308
+            ],
+            "positive_dialogs": 24
+          },
+          "direct minus F": {
+            "win": 30,
+            "loss": 3,
+            "net": 27,
+            "pp": 2.311644,
+            "ci_dialog": [
+              1.285347,
+              3.424071
+            ],
+            "positive_dialogs": 25
+          },
+          "keep.strict minus direct": {
+            "win": 3,
+            "loss": 1,
+            "net": 2,
+            "pp": 0.171233,
+            "ci_dialog": [
+              -0.169348,
+              0.518135
+            ],
+            "positive_dialogs": 3
+          }
+        }
+      },
+      "rolling": {
+        "n": 1168,
+        "dialogs": 249,
+        "reachable": {
+          "catalog": 607,
+          "catalog_and_budget": 497,
+          "pool_and_budget": 268
+        },
+        "alternatives": {
+          "1": 494,
+          "2": 674
+        },
+        "methods": {
+          "F": {
+            "hits": 64,
+            "complete_paragraphs": 1232,
+            "empty": 0,
+            "more_paragraphs": 0,
+            "loses_protected_paragraphs": 0,
+            "sentences": 11680,
+            "words": 250624,
+            "avg_sentences": 10.0,
+            "avg_words": 214.575342
+          },
+          "keep.strict": {
+            "hits": 129,
+            "complete_paragraphs": 3876,
+            "empty": 1,
+            "more_paragraphs": 1114,
+            "loses_protected_paragraphs": 0,
+            "sentences": 10061,
+            "words": 218257,
+            "avg_sentences": 8.61387,
+            "avg_words": 186.86387
+          },
+          "direct": {
+            "hits": 128,
+            "complete_paragraphs": 3936,
+            "empty": 1,
+            "more_paragraphs": 1129,
+            "loses_protected_paragraphs": 92,
+            "sentences": 10131,
+            "words": 218925,
+            "avg_sentences": 8.673801,
+            "avg_words": 187.435788
+          }
+        },
+        "comparisons": {
+          "keep.strict minus F": {
+            "win": 65,
+            "loss": 0,
+            "net": 65,
+            "pp": 5.565068,
+            "ci_dialog": [
+              4.303797,
+              6.905376
+            ],
+            "positive_dialogs": 57
+          },
+          "direct minus F": {
+            "win": 68,
+            "loss": 4,
+            "net": 64,
+            "pp": 5.479452,
+            "ci_dialog": [
+              4.156064,
+              6.873442
+            ],
+            "positive_dialogs": 60
+          },
+          "keep.strict minus direct": {
+            "win": 5,
+            "loss": 4,
+            "net": 1,
+            "pp": 0.085616,
+            "ci_dialog": [
+              -0.424448,
+              0.599829
+            ],
+            "positive_dialogs": 5
+          }
+        }
+      },
+      "rerank": {
+        "n": 1168,
+        "dialogs": 249,
+        "reachable": {
+          "catalog": 273,
+          "catalog_and_budget": 218,
+          "pool_and_budget": 138
+        },
+        "alternatives": {
+          "1": 494,
+          "2": 674
+        },
+        "methods": {
+          "F": {
+            "hits": 42,
+            "complete_paragraphs": 1016,
+            "empty": 0,
+            "more_paragraphs": 0,
+            "loses_protected_paragraphs": 0,
+            "sentences": 11680,
+            "words": 246850,
+            "avg_sentences": 10.0,
+            "avg_words": 211.344178
+          },
+          "keep.strict": {
+            "hits": 73,
+            "complete_paragraphs": 3643,
+            "empty": 1,
+            "more_paragraphs": 1117,
+            "loses_protected_paragraphs": 0,
+            "sentences": 9975,
+            "words": 212518,
+            "avg_sentences": 8.54024,
+            "avg_words": 181.950342
+          },
+          "direct": {
+            "hits": 70,
+            "complete_paragraphs": 3692,
+            "empty": 1,
+            "more_paragraphs": 1131,
+            "loses_protected_paragraphs": 90,
+            "sentences": 10041,
+            "words": 212658,
+            "avg_sentences": 8.596747,
+            "avg_words": 182.070205
+          }
+        },
+        "comparisons": {
+          "keep.strict minus F": {
+            "win": 31,
+            "loss": 0,
+            "net": 31,
+            "pp": 2.65411,
+            "ci_dialog": [
+              1.668022,
+              3.735144
+            ],
+            "positive_dialogs": 26
+          },
+          "direct minus F": {
+            "win": 32,
+            "loss": 4,
+            "net": 28,
+            "pp": 2.39726,
+            "ci_dialog": [
+              1.307731,
+              3.528475
+            ],
+            "positive_dialogs": 27
+          },
+          "keep.strict minus direct": {
+            "win": 4,
+            "loss": 1,
+            "net": 3,
+            "pp": 0.256849,
+            "ci_dialog": [
+              -0.085985,
+              0.674536
+            ],
+            "positive_dialogs": 4
+          }
+        }
+      },
+      "union": {
+        "n": 1168,
+        "dialogs": 249,
+        "reachable": {
+          "catalog": 607,
+          "catalog_and_budget": 487,
+          "pool_and_budget": 287
+        },
+        "alternatives": {
+          "1": 494,
+          "2": 674
+        },
+        "methods": {
+          "F": {
+            "hits": 42,
+            "complete_paragraphs": 1016,
+            "empty": 0,
+            "more_paragraphs": 0,
+            "loses_protected_paragraphs": 0,
+            "sentences": 11680,
+            "words": 246850,
+            "avg_sentences": 10.0,
+            "avg_words": 211.344178
+          },
+          "keep.strict": {
+            "hits": 126,
+            "complete_paragraphs": 4331,
+            "empty": 0,
+            "more_paragraphs": 1139,
+            "loses_protected_paragraphs": 0,
+            "sentences": 10378,
+            "words": 220444,
+            "avg_sentences": 8.885274,
+            "avg_words": 188.736301
+          },
+          "direct": {
+            "hits": 123,
+            "complete_paragraphs": 4445,
+            "empty": 0,
+            "more_paragraphs": 1154,
+            "loses_protected_paragraphs": 282,
+            "sentences": 10464,
+            "words": 219936,
+            "avg_sentences": 8.958904,
+            "avg_words": 188.30137
+          }
+        },
+        "comparisons": {
+          "keep.strict minus F": {
+            "win": 84,
+            "loss": 0,
+            "net": 84,
+            "pp": 7.191781,
+            "ci_dialog": [
+              5.702118,
+              8.813623
+            ],
+            "positive_dialogs": 71
+          },
+          "direct minus F": {
+            "win": 90,
+            "loss": 9,
+            "net": 81,
+            "pp": 6.934932,
+            "ci_dialog": [
+              5.209201,
+              8.744589
+            ],
+            "positive_dialogs": 71
+          },
+          "keep.strict minus direct": {
+            "win": 10,
+            "loss": 7,
+            "net": 3,
+            "pp": 0.256849,
+            "ci_dialog": [
+              -0.426621,
+              0.951557
+            ],
+            "positive_dialogs": 10
+          }
+        }
+      }
+    },
+    "direct0": {
+      "hits": 133,
+      "words": 210733,
+      "sentences": 9943,
+      "empty": 2
+    },
+    "paired": {
+      "union.keep.strict minus fixed.keep.strict": {
+        "win": 72,
+        "loss": 17,
+        "net": 55,
+        "pp": 4.708904,
+        "ci_dialog": [
+          3.106633,
+          6.375926
+        ]
+      },
+      "rerank.keep.strict minus fixed.keep.strict": {
+        "win": 2,
+        "loss": 0,
+        "net": 2,
+        "pp": 0.171233,
+        "ci_dialog": [
+          0.0,
+          0.431779
+        ]
+      },
+      "union.keep.strict minus rerank.keep.strict": {
+        "win": 71,
+        "loss": 18,
+        "net": 53,
+        "pp": 4.537671,
+        "ci_dialog": [
+          2.948829,
+          6.217617
+        ]
+      },
+      "rolling.keep.strict minus fixed.keep.strict": {
+        "win": 83,
+        "loss": 25,
+        "net": 58,
+        "pp": 4.965753,
+        "ci_dialog": [
+          3.259868,
+          6.73489
+        ]
+      },
+      "union.direct minus fixed.direct": {
+        "win": 79,
+        "loss": 25,
+        "net": 54,
+        "pp": 4.623288,
+        "ci_dialog": [
+          2.852204,
+          6.481501
+        ]
+      },
+      "rerank.direct minus fixed.direct": {
+        "win": 2,
+        "loss": 1,
+        "net": 1,
+        "pp": 0.085616,
+        "ci_dialog": [
+          -0.172861,
+          0.420195
+        ]
+      },
+      "union.direct minus rerank.direct": {
+        "win": 78,
+        "loss": 25,
+        "net": 53,
+        "pp": 4.537671,
+        "ci_dialog": [
+          2.765774,
+          6.371693
+        ]
+      },
+      "rolling.direct minus fixed.direct": {
+        "win": 86,
+        "loss": 27,
+        "net": 59,
+        "pp": 5.05137,
+        "ci_dialog": [
+          3.350453,
+          6.839862
+        ]
+      },
+      "rolling.F minus fixed.F": {
+        "win": 41,
+        "loss": 19,
+        "net": 22,
+        "pp": 1.883562,
+        "ci_dialog": [
+          0.512821,
+          3.288406
+        ]
+      },
+      "rolling.direct minus direct0": {
+        "win": 12,
+        "loss": 17,
+        "net": -5,
+        "pp": -0.428082,
+        "ci_dialog": [
+          -1.361702,
+          0.509338
+        ]
+      },
+      "direct0 minus fixed.direct": {
+        "win": 89,
+        "loss": 25,
+        "net": 64,
+        "pp": 5.479452,
+        "ci_dialog": [
+          3.640946,
+          7.388897
+        ]
+      },
+      "union.direct minus direct0": {
+        "win": 8,
+        "loss": 18,
+        "net": -10,
+        "pp": -0.856164,
+        "ci_dialog": [
+          -1.709402,
+          0.0
+        ]
+      }
+    },
+    "first_available": {
+      "current_user": 167,
+      "fixed": 273,
+      "unavailable": 561,
+      "before_t": 163,
+      "concurrent_others": 4
+    },
+    "catalog_scope": {
+      "fixed_plus_own": 599,
+      "only_previous_rounds": 436,
+      "previous_plus_current_user": 603,
+      "all_synchronized": 607
+    },
+    "hits_by_origin": {
+      "current_user": {
+        "fixed.F": 0,
+        "fixed.keep.strict": 0,
+        "fixed.direct": 0,
+        "rolling.F": 28,
+        "rolling.keep.strict": 49,
+        "rolling.direct": 50,
+        "rerank.F": 0,
+        "rerank.keep.strict": 0,
+        "rerank.direct": 0,
+        "union.F": 0,
+        "union.keep.strict": 45,
+        "union.direct": 48,
+        "direct0": 51
+      },
+      "fixed": {
+        "fixed.F": 42,
+        "fixed.keep.strict": 71,
+        "fixed.direct": 69,
+        "rolling.F": 23,
+        "rolling.keep.strict": 52,
+        "rolling.direct": 50,
+        "rerank.F": 42,
+        "rerank.keep.strict": 73,
+        "rerank.direct": 70,
+        "union.F": 42,
+        "union.keep.strict": 59,
+        "union.direct": 50,
+        "direct0": 53
+      },
+      "unavailable": {
+        "fixed.F": 0,
+        "fixed.keep.strict": 0,
+        "fixed.direct": 0,
+        "rolling.F": 0,
+        "rolling.keep.strict": 0,
+        "rolling.direct": 0,
+        "rerank.F": 0,
+        "rerank.keep.strict": 0,
+        "rerank.direct": 0,
+        "union.F": 0,
+        "union.keep.strict": 0,
+        "union.direct": 0,
+        "direct0": 0
+      },
+      "before_t": {
+        "fixed.F": 0,
+        "fixed.keep.strict": 0,
+        "fixed.direct": 0,
+        "rolling.F": 13,
+        "rolling.keep.strict": 28,
+        "rolling.direct": 28,
+        "rerank.F": 0,
+        "rerank.keep.strict": 0,
+        "rerank.direct": 0,
+        "union.F": 0,
+        "union.keep.strict": 22,
+        "union.direct": 25,
+        "direct0": 29
+      },
+      "concurrent_others": {
+        "fixed.F": 0,
+        "fixed.keep.strict": 0,
+        "fixed.direct": 0,
+        "rolling.F": 0,
+        "rolling.keep.strict": 0,
+        "rolling.direct": 0,
+        "rerank.F": 0,
+        "rerank.keep.strict": 0,
+        "rerank.direct": 0,
+        "union.F": 0,
+        "union.keep.strict": 0,
+        "union.direct": 0,
+        "direct0": 0
+      }
+    },
+    "original_F_vs_rolling_F": {
+      "equal": 105,
+      "absolute_word_difference": 44504,
+      "smaller": 519,
+      "larger": 544
+    },
+    "ceilings": {
+      "all": {
+        "fixed": {
+          "catalog": {
+            "any": 273,
+            "sentences": 237,
+            "words": 226,
+            "both": 218
+          },
+          "pool": {
+            "any": 148,
+            "sentences": 144,
+            "words": 138,
+            "both": 138
+          },
+          "protected": {
+            "any": 148,
+            "sentences": 136,
+            "words": 121,
+            "both": 121
+          }
+        },
+        "rolling": {
+          "catalog": {
+            "any": 607,
+            "sentences": 532,
+            "words": 514,
+            "both": 497
+          },
+          "pool": {
+            "any": 291,
+            "sentences": 281,
+            "words": 270,
+            "both": 268
+          },
+          "protected": {
+            "any": 291,
+            "sentences": 262,
+            "words": 236,
+            "both": 231
+          }
+        },
+        "rerank": {
+          "catalog": {
+            "any": 273,
+            "sentences": 237,
+            "words": 226,
+            "both": 218
+          },
+          "pool": {
+            "any": 148,
+            "sentences": 144,
+            "words": 138,
+            "both": 138
+          },
+          "protected": {
+            "any": 148,
+            "sentences": 136,
+            "words": 121,
+            "both": 121
+          }
+        },
+        "union": {
+          "catalog": {
+            "any": 607,
+            "sentences": 532,
+            "words": 501,
+            "both": 487
+          },
+          "pool": {
+            "any": 315,
+            "sentences": 304,
+            "words": 288,
+            "both": 287
+          },
+          "protected": {
+            "any": 315,
+            "sentences": 273,
+            "words": 247,
+            "both": 243
+          }
+        },
+        "rolling0": {
+          "catalog": {
+            "any": 607,
+            "sentences": 532,
+            "words": 501,
+            "both": 487
+          },
+          "pool": {
+            "any": 291,
+            "sentences": 281,
+            "words": 268,
+            "both": 267
+          },
+          "protected": {
+            "any": 291,
+            "sentences": 262,
+            "words": 239,
+            "both": 235
+          }
+        }
+      },
+      "previously_outside": {
+        "fixed": {
+          "catalog": {
+            "any": 0,
+            "sentences": 0,
+            "words": 0,
+            "both": 0
+          },
+          "pool": {
+            "any": 0,
+            "sentences": 0,
+            "words": 0,
+            "both": 0
+          },
+          "protected": {
+            "any": 0,
+            "sentences": 0,
+            "words": 0,
+            "both": 0
+          }
+        },
+        "rolling": {
+          "catalog": {
+            "any": 334,
+            "sentences": 290,
+            "words": 283,
+            "both": 275
+          },
+          "pool": {
+            "any": 161,
+            "sentences": 155,
+            "words": 151,
+            "both": 149
+          },
+          "protected": {
+            "any": 161,
+            "sentences": 143,
+            "words": 131,
+            "both": 127
+          }
+        },
+        "rerank": {
+          "catalog": {
+            "any": 0,
+            "sentences": 0,
+            "words": 0,
+            "both": 0
+          },
+          "pool": {
+            "any": 0,
+            "sentences": 0,
+            "words": 0,
+            "both": 0
+          },
+          "protected": {
+            "any": 0,
+            "sentences": 0,
+            "words": 0,
+            "both": 0
+          }
+        },
+        "union": {
+          "catalog": {
+            "any": 334,
+            "sentences": 290,
+            "words": 269,
+            "both": 263
+          },
+          "pool": {
+            "any": 163,
+            "sentences": 157,
+            "words": 148,
+            "both": 147
+          },
+          "protected": {
+            "any": 163,
+            "sentences": 133,
+            "words": 124,
+            "both": 120
+          }
+        },
+        "rolling0": {
+          "catalog": {
+            "any": 334,
+            "sentences": 290,
+            "words": 269,
+            "both": 263
+          },
+          "pool": {
+            "any": 161,
+            "sentences": 155,
+            "words": 147,
+            "both": 146
+          },
+          "protected": {
+            "any": 161,
+            "sentences": 143,
+            "words": 133,
+            "both": 129
+          }
+        }
+      }
+    },
+    "waterfall": {
+      "all": {
+        "fixed": {
+          "outside": 895,
+          "hit": 71,
+          "too_many_sentences": 36,
+          "pool_miss": 80,
+          "words_after_sentence_limit": 19,
+          "selection_miss": 50,
+          "lock_miss": 17
+        },
+        "rolling": {
+          "words_after_sentence_limit": 35,
+          "hit": 129,
+          "selection_miss": 102,
+          "outside": 561,
+          "too_many_sentences": 75,
+          "pool_miss": 229,
+          "lock_miss": 37
+        },
+        "rerank": {
+          "outside": 895,
+          "hit": 73,
+          "too_many_sentences": 36,
+          "pool_miss": 80,
+          "words_after_sentence_limit": 19,
+          "selection_miss": 48,
+          "lock_miss": 17
+        },
+        "union": {
+          "words_after_sentence_limit": 45,
+          "hit": 126,
+          "selection_miss": 117,
+          "outside": 561,
+          "too_many_sentences": 75,
+          "pool_miss": 200,
+          "lock_miss": 44
+        }
+      },
+      "previously_outside": {
+        "fixed": {
+          "outside": 895
+        },
+        "rolling": {
+          "words_after_sentence_limit": 15,
+          "outside": 561,
+          "too_many_sentences": 44,
+          "selection_miss": 50,
+          "hit": 77,
+          "lock_miss": 22,
+          "pool_miss": 126
+        },
+        "rerank": {
+          "outside": 895
+        },
+        "union": {
+          "words_after_sentence_limit": 27,
+          "outside": 561,
+          "too_many_sentences": 44,
+          "selection_miss": 53,
+          "hit": 67,
+          "pool_miss": 116,
+          "lock_miss": 27
+        }
+      }
+    },
+    "feasible_paired": {
+      "rolling0 minus fixed within catalog": {
+        "tie": 899,
+        "win": 269
+      },
+      "rolling0 minus fixed within pool": {
+        "tie": 1001,
+        "win": 148,
+        "loss": 19
+      },
+      "union minus fixed within pool": {
+        "tie": 1019,
+        "win": 149
+      },
+      "union minus rolling0 within pool": {
+        "tie": 1148,
+        "win": 20
+      },
+      "rolling minus rolling0 within pool": {
+        "tie": 1157,
+        "loss": 5,
+        "win": 6
+      },
+      "rolling minus rolling0 within catalog": {
+        "tie": 1140,
+        "win": 19,
+        "loss": 9
+      },
+      "union minus fixed within protected": {
+        "tie": 1046,
+        "win": 122
+      }
+    }
+  }
+}

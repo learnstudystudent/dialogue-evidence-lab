@@ -1,0 +1,26 @@
+{
+  "C_exact_rate_among_two_or_more_pages": null,
+  "counts": {
+    "C_exact_among_two_or_more_pages": 0,
+    "exactly_one_output_and_one_provenance_entry": 3054,
+    "multiple_distinct_groups": 0,
+    "multiple_minimal_groups": 0,
+    "rows": 3054,
+    "rows_with_page_provenance": 3054,
+    "rows_without_page_provenance": 0,
+    "single_page": 3054,
+    "three_or_more_pages": 0,
+    "two_or_more_pages": 0
+  },
+  "source": {
+    "bytes": 2418285,
+    "catalog": "https://github.com/facebookresearch/KILT#kilt-data-catalogue",
+    "dataset": "KILT Wizard of Wikipedia",
+    "kilt_license": "https://github.com/facebookresearch/KILT/blob/main/LICENSE",
+    "sha256": "bbf98ea3841f3454e189e69829d6c03149c2e7482b3feda0ea73acf547654c7b",
+    "split": "dev",
+    "url": "https://dl.fbaipublicfiles.com/KILT/wow-dev-kilt.jsonl",
+    "wow_license": "https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/wizard_of_wikipedia/README.md"
+  },
+  "unique_ids": 3054
+}

@@ -1,0 +1,103 @@
+{
+  "classes": [
+    "attraction-address",
+    "attraction-area",
+    "attraction-entrancefee",
+    "attraction-name",
+    "attraction-parking",
+    "attraction-phone",
+    "attraction-postcode",
+    "attraction-type",
+    "hospital-address",
+    "hospital-name",
+    "hospital-phone",
+    "hospital-postcode",
+    "hotel-address",
+    "hotel-area",
+    "hotel-internet",
+    "hotel-name",
+    "hotel-parking",
+    "hotel-phone",
+    "hotel-postcode",
+    "hotel-pricerange",
+    "hotel-ref",
+    "hotel-stars",
+    "hotel-type",
+    "police-address",
+    "police-department",
+    "police-name",
+    "police-phone",
+    "police-postcode",
+    "restaurant-address",
+    "restaurant-area",
+    "restaurant-food",
+    "restaurant-name",
+    "restaurant-phone",
+    "restaurant-postcode",
+    "restaurant-pricerange",
+    "restaurant-ref",
+    "taxi-name",
+    "taxi-phone",
+    "taxi-type",
+    "train-arriveby",
+    "train-duration",
+    "train-leaveat",
+    "train-name",
+    "train-price",
+    "train-ref",
+    "train-trainid"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "training": 42582,
+      "heldout": 14194,
+      "features": 43313,
+      "constants": []
+    },
+    {
+      "fold": 2,
+      "training": 42582,
+      "heldout": 14194,
+      "features": 43413,
+      "constants": [
+        "police-department",
+        "taxi-name",
+        "train-name"
+      ]
+    },
+    {
+      "fold": 3,
+      "training": 42582,
+      "heldout": 14194,
+      "features": 43445,
+      "constants": [
+        "attraction-parking"
+      ]
+    },
+    {
+      "fold": 4,
+      "training": 42582,
+      "heldout": 14194,
+      "features": 43383,
+      "constants": []
+    }
+  ],
+  "dimensions": 47945,
+  "turns": {
+    "train": 56776,
+    "dev": 7374,
+    "test": 7372
+  },
+  "conversations": {
+    "train": 8437,
+    "dev": 1000,
+    "test": 1000
+  },
+  "svm_sha256": "e67efcbb4f8a2c7a0ed338e347bc467464365a7c31ab9107fe1f4086de003035",
+  "protocol_sha256": "1e5f081834f16c7b93fc52cf26474ca966eff2960ba9e52d7d635fb7b8a17b05",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "sklearn": "1.5.1",
+  "python": "3.12.7"
+}

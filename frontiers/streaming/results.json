@@ -1,0 +1,579 @@
+{
+  "url": "https://raw.githubusercontent.com/unspecifiedcoder/streaming-asr-research/a885d2026a930620e4671d460f1eb854f5a722c0/experiments/out/sarvam-streaming/raw-events.jsonl",
+  "sha256": "87a6776d208376be86ac40142bb93914816d5ae1212fc02e90b5a4122a7cb757",
+  "filter_counts": {
+    "raw_rows": 548,
+    "chosen": 205,
+    "included": 201,
+    "partials": 6826,
+    "partial_streams_digit": 0,
+    "partial_tokens_digit": 0,
+    "partial_streams_currency_symbol": 0,
+    "final_streams_digit": 23,
+    "final_tokens_digit": 31,
+    "final_streams_currency_symbol": 0,
+    "multiple_finals_excluded": 4
+  },
+  "fast_ms": 200,
+  "slow_ms": 600,
+  "all": {
+    "episodes": {
+      "streams": 201,
+      "new_prefixes": 7274,
+      "changed": 1995,
+      "final_words": 3523,
+      "ordinary_due": 4119,
+      "unavoidable_erasures": 3620,
+      "final_only": 2012,
+      "violation_edges": 2008,
+      "conflict_streams": 187,
+      "matched": 782
+    },
+    "policies": {
+      "immediate": {
+        "early": 1995,
+        "late": 0,
+        "violations": 1995,
+        "hard": 0,
+        "erasures": 5763,
+        "final_erasures": 2003,
+        "rewrite_events": 2905,
+        "revoked_word_seconds": 8244.584,
+        "mean_final_delay_ms": 0.0,
+        "p95_final_delay_ms": 0.0,
+        "above_minimum_violation_streams": 179
+      },
+      "uniform_fast": {
+        "early": 1483,
+        "late": 0,
+        "violations": 1483,
+        "hard": 0,
+        "erasures": 4111,
+        "final_erasures": 1971,
+        "rewrite_events": 1361,
+        "revoked_word_seconds": 7387.339,
+        "mean_final_delay_ms": 85.582,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 149
+      },
+      "uniform_slow": {
+        "early": 0,
+        "late": 4119,
+        "violations": 4119,
+        "hard": 0,
+        "erasures": 3620,
+        "final_erasures": 1594,
+        "rewrite_events": 1260,
+        "revoked_word_seconds": 5853.272,
+        "mean_final_delay_ms": 249.74,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 198
+      },
+      "agreement2_cap": {
+        "early": 1217,
+        "late": 0,
+        "violations": 1217,
+        "hard": 0,
+        "erasures": 4144,
+        "final_erasures": 1950,
+        "rewrite_events": 1365,
+        "revoked_word_seconds": 7886.1,
+        "mean_final_delay_ms": 12.068,
+        "p95_final_delay_ms": 22.682,
+        "above_minimum_violation_streams": 112
+      },
+      "guard": {
+        "early": 0,
+        "late": 1533,
+        "violations": 1533,
+        "hard": 0,
+        "erasures": 3836,
+        "final_erasures": 1766,
+        "rewrite_events": 1301,
+        "revoked_word_seconds": 6524.036,
+        "mean_final_delay_ms": 155.095,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 154
+      },
+      "deadline": {
+        "early": 894,
+        "late": 0,
+        "violations": 894,
+        "hard": 0,
+        "erasures": 4011,
+        "final_erasures": 1898,
+        "rewrite_events": 1330,
+        "revoked_word_seconds": 7187.693,
+        "mean_final_delay_ms": 92.368,
+        "p95_final_delay_ms": 214.195,
+        "above_minimum_violation_streams": 57
+      },
+      "matching": {
+        "early": 364,
+        "late": 679,
+        "violations": 1043,
+        "hard": 0,
+        "erasures": 3936,
+        "final_erasures": 1836,
+        "rewrite_events": 1320,
+        "revoked_word_seconds": 6902.61,
+        "mean_final_delay_ms": 112.26,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 134
+      },
+      "offline": {
+        "early": 652,
+        "late": 130,
+        "violations": 782,
+        "hard": 0,
+        "erasures": 3935,
+        "final_erasures": 1835,
+        "rewrite_events": 1320,
+        "revoked_word_seconds": 7085.094,
+        "mean_final_delay_ms": 97.661,
+        "p95_final_delay_ms": 214.871,
+        "above_minimum_violation_streams": 0
+      }
+    },
+    "paired_streams": {
+      "matching_vs_guard": {
+        "fewer": 113,
+        "tied": 84,
+        "more": 4,
+        "total_delta": -490
+      },
+      "matching_vs_deadline": {
+        "fewer": 28,
+        "tied": 60,
+        "more": 113,
+        "total_delta": 149
+      },
+      "matching_vs_offline": {
+        "fewer": 0,
+        "tied": 67,
+        "more": 134,
+        "total_delta": 261
+      }
+    }
+  },
+  "en_us": {
+    "episodes": {
+      "streams": 65,
+      "new_prefixes": 2131,
+      "changed": 389,
+      "final_words": 1267,
+      "ordinary_due": 1486,
+      "unavoidable_erasures": 1085,
+      "final_only": 685,
+      "violation_edges": 750,
+      "conflict_streams": 58,
+      "matched": 216
+    },
+    "policies": {
+      "immediate": {
+        "early": 389,
+        "late": 0,
+        "violations": 389,
+        "hard": 0,
+        "erasures": 1549,
+        "final_erasures": 638,
+        "rewrite_events": 620,
+        "revoked_word_seconds": 2427.179,
+        "mean_final_delay_ms": 0.0,
+        "p95_final_delay_ms": 0.0,
+        "above_minimum_violation_streams": 56
+      },
+      "uniform_fast": {
+        "early": 299,
+        "late": 0,
+        "violations": 299,
+        "hard": 0,
+        "erasures": 1220,
+        "final_erasures": 619,
+        "rewrite_events": 346,
+        "revoked_word_seconds": 2174.164,
+        "mean_final_delay_ms": 91.401,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 41
+      },
+      "uniform_slow": {
+        "early": 0,
+        "late": 1486,
+        "violations": 1486,
+        "hard": 0,
+        "erasures": 1085,
+        "final_erasures": 511,
+        "rewrite_events": 322,
+        "revoked_word_seconds": 1721.76,
+        "mean_final_delay_ms": 265.93,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 65
+      },
+      "agreement2_cap": {
+        "early": 257,
+        "late": 0,
+        "violations": 257,
+        "hard": 0,
+        "erasures": 1249,
+        "final_erasures": 622,
+        "rewrite_events": 345,
+        "revoked_word_seconds": 2329.651,
+        "mean_final_delay_ms": 16.531,
+        "p95_final_delay_ms": 133.845,
+        "above_minimum_violation_streams": 23
+      },
+      "guard": {
+        "early": 0,
+        "late": 545,
+        "violations": 545,
+        "hard": 0,
+        "erasures": 1146,
+        "final_erasures": 563,
+        "rewrite_events": 332,
+        "revoked_word_seconds": 1949.979,
+        "mean_final_delay_ms": 158.271,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 50
+      },
+      "deadline": {
+        "early": 227,
+        "late": 0,
+        "violations": 227,
+        "hard": 0,
+        "erasures": 1202,
+        "final_erasures": 608,
+        "rewrite_events": 336,
+        "revoked_word_seconds": 2151.868,
+        "mean_final_delay_ms": 92.947,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 4
+      },
+      "matching": {
+        "early": 139,
+        "late": 151,
+        "violations": 290,
+        "hard": 0,
+        "erasures": 1180,
+        "final_erasures": 586,
+        "rewrite_events": 336,
+        "revoked_word_seconds": 2103.408,
+        "mean_final_delay_ms": 102.787,
+        "p95_final_delay_ms": 215.794,
+        "above_minimum_violation_streams": 37
+      },
+      "offline": {
+        "early": 197,
+        "late": 19,
+        "violations": 216,
+        "hard": 0,
+        "erasures": 1180,
+        "final_erasures": 586,
+        "rewrite_events": 336,
+        "revoked_word_seconds": 2140.564,
+        "mean_final_delay_ms": 93.55,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 0
+      }
+    },
+    "paired_streams": {
+      "matching_vs_guard": {
+        "fewer": 43,
+        "tied": 20,
+        "more": 2,
+        "total_delta": -255
+      },
+      "matching_vs_deadline": {
+        "fewer": 2,
+        "tied": 27,
+        "more": 36,
+        "total_delta": 63
+      },
+      "matching_vs_offline": {
+        "fewer": 0,
+        "tied": 28,
+        "more": 37,
+        "total_delta": 74
+      }
+    }
+  },
+  "hi_in": {
+    "episodes": {
+      "streams": 69,
+      "new_prefixes": 2589,
+      "changed": 439,
+      "final_words": 1352,
+      "final_only": 772,
+      "ordinary_due": 1875,
+      "violation_edges": 667,
+      "conflict_streams": 64,
+      "unavoidable_erasures": 1427,
+      "matched": 250
+    },
+    "policies": {
+      "immediate": {
+        "early": 439,
+        "late": 0,
+        "violations": 439,
+        "hard": 0,
+        "erasures": 2009,
+        "final_erasures": 795,
+        "rewrite_events": 835,
+        "revoked_word_seconds": 3429.265,
+        "mean_final_delay_ms": 0.0,
+        "p95_final_delay_ms": 0.0,
+        "above_minimum_violation_streams": 56
+      },
+      "uniform_fast": {
+        "early": 340,
+        "late": 0,
+        "violations": 340,
+        "hard": 0,
+        "erasures": 1638,
+        "final_erasures": 789,
+        "rewrite_events": 493,
+        "revoked_word_seconds": 3093.488,
+        "mean_final_delay_ms": 85.725,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 43
+      },
+      "uniform_slow": {
+        "early": 0,
+        "late": 1875,
+        "violations": 1875,
+        "hard": 0,
+        "erasures": 1427,
+        "final_erasures": 636,
+        "rewrite_events": 451,
+        "revoked_word_seconds": 2480.589,
+        "mean_final_delay_ms": 250.141,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 68
+      },
+      "agreement2_cap": {
+        "early": 291,
+        "late": 0,
+        "violations": 291,
+        "hard": 0,
+        "erasures": 1659,
+        "final_erasures": 790,
+        "rewrite_events": 501,
+        "revoked_word_seconds": 3328.489,
+        "mean_final_delay_ms": 10.559,
+        "p95_final_delay_ms": 21.604,
+        "above_minimum_violation_streams": 26
+      },
+      "guard": {
+        "early": 0,
+        "late": 563,
+        "violations": 563,
+        "hard": 0,
+        "erasures": 1564,
+        "final_erasures": 740,
+        "rewrite_events": 477,
+        "revoked_word_seconds": 2834.211,
+        "mean_final_delay_ms": 138.373,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 58
+      },
+      "deadline": {
+        "early": 262,
+        "late": 0,
+        "violations": 262,
+        "hard": 0,
+        "erasures": 1628,
+        "final_erasures": 785,
+        "rewrite_events": 490,
+        "revoked_word_seconds": 3064.397,
+        "mean_final_delay_ms": 87.396,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 11
+      },
+      "matching": {
+        "early": 146,
+        "late": 219,
+        "violations": 365,
+        "hard": 0,
+        "erasures": 1611,
+        "final_erasures": 773,
+        "rewrite_events": 488,
+        "revoked_word_seconds": 2990.262,
+        "mean_final_delay_ms": 96.946,
+        "p95_final_delay_ms": 217.145,
+        "above_minimum_violation_streams": 52
+      },
+      "offline": {
+        "early": 231,
+        "late": 19,
+        "violations": 250,
+        "hard": 0,
+        "erasures": 1611,
+        "final_erasures": 773,
+        "rewrite_events": 488,
+        "revoked_word_seconds": 3049.046,
+        "mean_final_delay_ms": 87.954,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 0
+      }
+    },
+    "paired_streams": {
+      "matching_vs_guard": {
+        "fewer": 46,
+        "tied": 22,
+        "more": 1,
+        "total_delta": -198
+      },
+      "matching_vs_deadline": {
+        "fewer": 1,
+        "tied": 18,
+        "more": 50,
+        "total_delta": 103
+      },
+      "matching_vs_offline": {
+        "fewer": 0,
+        "tied": 17,
+        "more": 52,
+        "total_delta": 115
+      }
+    }
+  },
+  "te_in": {
+    "episodes": {
+      "streams": 67,
+      "new_prefixes": 2554,
+      "changed": 1167,
+      "final_words": 904,
+      "final_only": 555,
+      "ordinary_due": 758,
+      "violation_edges": 591,
+      "conflict_streams": 65,
+      "unavoidable_erasures": 1108,
+      "matched": 316
+    },
+    "policies": {
+      "immediate": {
+        "early": 1167,
+        "late": 0,
+        "violations": 1167,
+        "hard": 0,
+        "erasures": 2205,
+        "final_erasures": 570,
+        "rewrite_events": 1450,
+        "revoked_word_seconds": 2388.141,
+        "mean_final_delay_ms": 0.0,
+        "p95_final_delay_ms": 0.0,
+        "above_minimum_violation_streams": 67
+      },
+      "uniform_fast": {
+        "early": 844,
+        "late": 0,
+        "violations": 844,
+        "hard": 0,
+        "erasures": 1253,
+        "final_erasures": 563,
+        "rewrite_events": 522,
+        "revoked_word_seconds": 2119.686,
+        "mean_final_delay_ms": 77.212,
+        "p95_final_delay_ms": 200.0,
+        "above_minimum_violation_streams": 65
+      },
+      "uniform_slow": {
+        "early": 0,
+        "late": 758,
+        "violations": 758,
+        "hard": 0,
+        "erasures": 1108,
+        "final_erasures": 447,
+        "rewrite_events": 487,
+        "revoked_word_seconds": 1650.923,
+        "mean_final_delay_ms": 226.447,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 65
+      },
+      "agreement2_cap": {
+        "early": 669,
+        "late": 0,
+        "violations": 669,
+        "hard": 0,
+        "erasures": 1236,
+        "final_erasures": 538,
+        "rewrite_events": 519,
+        "revoked_word_seconds": 2227.961,
+        "mean_final_delay_ms": 8.069,
+        "p95_final_delay_ms": 18.37,
+        "above_minimum_violation_streams": 63
+      },
+      "guard": {
+        "early": 0,
+        "late": 425,
+        "violations": 425,
+        "hard": 0,
+        "erasures": 1126,
+        "final_erasures": 463,
+        "rewrite_events": 492,
+        "revoked_word_seconds": 1739.845,
+        "mean_final_delay_ms": 175.651,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 46
+      },
+      "deadline": {
+        "early": 405,
+        "late": 0,
+        "violations": 405,
+        "hard": 0,
+        "erasures": 1181,
+        "final_erasures": 505,
+        "rewrite_events": 504,
+        "revoked_word_seconds": 1971.428,
+        "mean_final_delay_ms": 98.992,
+        "p95_final_delay_ms": 343.806,
+        "above_minimum_violation_streams": 42
+      },
+      "matching": {
+        "early": 79,
+        "late": 309,
+        "violations": 388,
+        "hard": 0,
+        "erasures": 1145,
+        "final_erasures": 477,
+        "rewrite_events": 496,
+        "revoked_word_seconds": 1808.941,
+        "mean_final_delay_ms": 148.439,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 45
+      },
+      "offline": {
+        "early": 224,
+        "late": 92,
+        "violations": 316,
+        "hard": 0,
+        "erasures": 1144,
+        "final_erasures": 476,
+        "rewrite_events": 496,
+        "revoked_word_seconds": 1895.484,
+        "mean_final_delay_ms": 117.942,
+        "p95_final_delay_ms": 600.0,
+        "above_minimum_violation_streams": 0
+      }
+    },
+    "paired_streams": {
+      "matching_vs_guard": {
+        "fewer": 24,
+        "tied": 42,
+        "more": 1,
+        "total_delta": -37
+      },
+      "matching_vs_deadline": {
+        "fewer": 25,
+        "tied": 15,
+        "more": 27,
+        "total_delta": -17
+      },
+      "matching_vs_offline": {
+        "fewer": 0,
+        "tied": 22,
+        "more": 45,
+        "total_delta": 72
+      }
+    }
+  }
+}

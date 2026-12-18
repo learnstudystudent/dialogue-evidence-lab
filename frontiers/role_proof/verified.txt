@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+JointRole.lean sha256=0a502ba7759edb10fb0085f0bda60c06ff382ba76ab32aac124b9124ad4c73b6
+'JointRole.single_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRole.singleWitness_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRole.single_joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRole.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRole.witness_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRole.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JointRole
+PASS modules=1 axiom_reports=6

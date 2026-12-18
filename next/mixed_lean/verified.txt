@@ -1,0 +1,88 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+IntervalCode.lean sha256_lf=6fca3b1c06001e111284e70caf0e56453bbfb845204039962c29c0888ea611ce
+replaying IntervalCode
+PASS IntervalCode theorems=24 definitions=0
+VisibleRoof.lean sha256_lf=21d65214db2f32a2bbdd841754edbdae288fc0a3991b5deda0f59bde3351d91a
+replaying VisibleRoof
+PASS VisibleRoof theorems=42 definitions=2
+PathBudget.lean sha256_lf=7221a7ab0ae04d5f74ed13322c594e6cc3cc3574f75bbbd15b078bf5ffd310f8
+replaying PathBudget
+PASS PathBudget theorems=32 definitions=0
+RankCoupling.lean sha256_lf=aa92a826f94d45b87204970e9ea771bf1356b5a028b75e96374e58fba0352865
+replaying RankCoupling
+PASS RankCoupling theorems=32 definitions=0
+IsolatedGain.lean sha256_lf=beacf022a898e9666d394c86720eb8dc2b71f30bd41b6821a881f6642b33b357
+replaying IsolatedGain
+PASS IsolatedGain theorems=38 definitions=0
+RegretBranch.lean sha256_lf=0725261052bd277bd7d391bb26a4924d4dcc0f69c089876bd55000668dfd11b1
+replaying RegretBranch
+PASS RegretBranch theorems=28 definitions=0
+Packing.lean sha256_lf=e6b3f311455bbac55be2c8c9d58f721fce36ed7b7d633691ca9df9bd15b34bbe
+replaying Packing
+PASS Packing theorems=40 definitions=0
+HiddenDraw.lean sha256_lf=eb3b6d61c1adf1a47ca8d4e1a365d082f7bc88c854b66c0c7cb2e8175d2d9544
+replaying HiddenDraw
+'HiddenDraw.avg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.avg_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.prob_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.cap_nonneg' depends on axioms: [propext]
+'HiddenDraw.cap_interior' depends on axioms: [propext, Quot.sound]
+'HiddenDraw.shared_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.shared_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.shared_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.expected_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.attack_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.attack_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.row_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.row_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.attack_prefix_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.packed_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.risk_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.risk_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.risk_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.shift_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.defend_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.defend_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.averaged_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.averaged_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.column_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.weak_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.dual_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.packed_defend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.midpoint_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.averaged_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.risk_plus_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.midpoint_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.exists_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.twice_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.twice_inside' depends on axioms: [propext]
+'HiddenDraw.twice_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.mid_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.midpoint_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.packed_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.mean_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.self_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.variance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.risk_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.atom_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.coin_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.coin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HiddenDraw.tight_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS HiddenDraw theorems=62 definitions=0
+PASS modules=8 unique_theorems=298 checked_definitions=2 axiom_reports=300

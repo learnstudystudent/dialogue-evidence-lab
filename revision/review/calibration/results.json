@@ -1,0 +1,18 @@
+{
+  "counterexamples": "ok",
+  "rank_cases": 5144,
+  "affine": {
+    "trials": 128,
+    "seed": 9107,
+    "supports": 9066,
+    "budgets": 576,
+    "nonzero_terms_cancelled_on_direct_replay": 462
+  },
+  "temporal": {
+    "max_length": 4,
+    "alphabet": "NONE,A,B",
+    "cases": 549216,
+    "certificates": 7464,
+    "completions": 111048
+  }
+}

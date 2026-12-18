@@ -1,0 +1,35 @@
+{
+  "python": "3.12.7",
+  "torch": "2.9.0+cu128",
+  "transformers": "5.4.0",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "batch": 8,
+  "dtype": "float32",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weight_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "generation": {
+    "max_new_tokens": 80,
+    "do_sample": false,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "repetition_penalty": 1.0,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.4.0"
+  },
+  "n": 48,
+  "examples": 2,
+  "input_sha256": "e8f9600292c6b2292ba3f2eee149982fc734495677f9a72f6bfe22334eaa8de2",
+  "code_sha256": {
+    "multi.py": "b6e3dc87c339aee5434cbffb6fa52bdadcb4292a8059064cd8a870c78cb11563",
+    "fetch_qwen.py": "af6be6155b9ba08f23fd93fac12a588b2bbdf6b8606f606012989a884a19b0e9"
+  },
+  "predictions_sha256": "3bb488a7f04ae61f933c271a4f543c9e3aa105d80ed909df6effe66a5a06c26b"
+}

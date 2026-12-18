@@ -1,0 +1,7658 @@
+{
+  "summary": {
+    "all": {
+      "instances": 23,
+      "runs": 161,
+      "raw_closed": 0,
+      "polished_closed": 54,
+      "flex_closed": 100,
+      "denominator_blocked": 77,
+      "one_unit_gap_blocked": 39,
+      "bypass": 26,
+      "bypass_not_blocked": 20,
+      "unsupported_defense": 33,
+      "unsupported_attack": 2,
+      "supported_but_open": 2,
+      "flex_closed_blocked": 46,
+      "two_different_totals": 35,
+      "strict_polish": 103,
+      "strict_flex": 48,
+      "raw_beats_pure": 122,
+      "polished_beats_pure": 124,
+      "flex_beats_pure": 124
+    },
+    "active_cap": {
+      "instances": 21,
+      "runs": 147,
+      "raw_closed": 0,
+      "polished_closed": 51,
+      "flex_closed": 93,
+      "denominator_blocked": 67,
+      "one_unit_gap_blocked": 35,
+      "bypass": 26,
+      "bypass_not_blocked": 20,
+      "unsupported_defense": 26,
+      "unsupported_attack": 1,
+      "supported_but_open": 2,
+      "flex_closed_blocked": 42,
+      "two_different_totals": 28,
+      "strict_polish": 96,
+      "strict_flex": 44,
+      "raw_beats_pure": 115,
+      "polished_beats_pure": 117,
+      "flex_beats_pure": 117
+    },
+    "medium": {
+      "runs": 15,
+      "closed": 0,
+      "bypass": 10,
+      "peak_entries": 9174
+    },
+    "perturbation": {
+      "runs": 24,
+      "flex_closed": 22,
+      "closed_but_suboptimal": 22
+    }
+  },
+  "medium_example": {
+    "pure_choice": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      14,
+      23
+    ],
+    "pure_opt": "1/12",
+    "raw_lower": "23/512",
+    "raw_upper": "19/256",
+    "raw_gain": "7/768",
+    "exact_mixed": "1/16",
+    "exact_gain": "1/48",
+    "exact_rounds": 10,
+    "exact_strategy": [
+      {
+        "probability": "1/2",
+        "selected": [
+          2,
+          11,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "probability": "1/2",
+        "selected": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          23
+        ]
+      }
+    ],
+    "exact_opponent": [
+      {
+        "probability": "1/4",
+        "rival": [
+          2,
+          4,
+          8,
+          11,
+          14,
+          16,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "rival_score": 15,
+        "intervals": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            8,
+            8,
+            1
+          ],
+          [
+            7,
+            9,
+            1
+          ],
+          [
+            7,
+            10,
+            1
+          ],
+          [
+            11,
+            11,
+            2
+          ],
+          [
+            9,
+            12,
+            1
+          ],
+          [
+            14,
+            14,
+            2
+          ],
+          [
+            16,
+            16,
+            1
+          ],
+          [
+            13,
+            17,
+            1
+          ],
+          [
+            15,
+            18,
+            1
+          ],
+          [
+            17,
+            18,
+            1
+          ],
+          [
+            19,
+            20,
+            1
+          ],
+          [
+            19,
+            21,
+            1
+          ],
+          [
+            20,
+            22,
+            1
+          ],
+          [
+            21,
+            23,
+            1
+          ],
+          [
+            23,
+            23,
+            1
+          ],
+          [
+            23,
+            24,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/4",
+        "rival": [
+          2,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          17,
+          20,
+          23
+        ],
+        "rival_score": 15,
+        "intervals": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            7,
+            8,
+            1
+          ],
+          [
+            7,
+            9,
+            1
+          ],
+          [
+            8,
+            10,
+            1
+          ],
+          [
+            9,
+            11,
+            1
+          ],
+          [
+            11,
+            11,
+            1
+          ],
+          [
+            11,
+            12,
+            1
+          ],
+          [
+            14,
+            14,
+            2
+          ],
+          [
+            13,
+            16,
+            1
+          ],
+          [
+            17,
+            17,
+            1
+          ],
+          [
+            15,
+            18,
+            1
+          ],
+          [
+            16,
+            18,
+            1
+          ],
+          [
+            20,
+            20,
+            1
+          ],
+          [
+            19,
+            21,
+            1
+          ],
+          [
+            19,
+            22,
+            1
+          ],
+          [
+            23,
+            23,
+            2
+          ],
+          [
+            21,
+            24,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/4",
+        "rival": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          11,
+          14,
+          16,
+          21,
+          23
+        ],
+        "rival_score": 15,
+        "intervals": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            7,
+            8,
+            1
+          ],
+          [
+            9,
+            9,
+            1
+          ],
+          [
+            7,
+            10,
+            1
+          ],
+          [
+            11,
+            11,
+            2
+          ],
+          [
+            8,
+            12,
+            1
+          ],
+          [
+            14,
+            14,
+            2
+          ],
+          [
+            16,
+            16,
+            1
+          ],
+          [
+            13,
+            17,
+            1
+          ],
+          [
+            15,
+            18,
+            1
+          ],
+          [
+            17,
+            18,
+            1
+          ],
+          [
+            19,
+            20,
+            1
+          ],
+          [
+            21,
+            21,
+            1
+          ],
+          [
+            19,
+            22,
+            1
+          ],
+          [
+            23,
+            23,
+            2
+          ],
+          [
+            20,
+            24,
+            1
+          ]
+        ]
+      },
+      {
+        "probability": "1/4",
+        "rival": [
+          2,
+          4,
+          8,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          23
+        ],
+        "rival_score": 15,
+        "intervals": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            8,
+            8,
+            1
+          ],
+          [
+            7,
+            9,
+            1
+          ],
+          [
+            7,
+            10,
+            1
+          ],
+          [
+            11,
+            11,
+            2
+          ],
+          [
+            9,
+            12,
+            1
+          ],
+          [
+            13,
+            14,
+            1
+          ],
+          [
+            14,
+            14,
+            1
+          ],
+          [
+            14,
+            16,
+            1
+          ],
+          [
+            15,
+            17,
+            1
+          ],
+          [
+            16,
+            18,
+            1
+          ],
+          [
+            17,
+            18,
+            1
+          ],
+          [
+            20,
+            20,
+            1
+          ],
+          [
+            19,
+            21,
+            1
+          ],
+          [
+            19,
+            22,
+            1
+          ],
+          [
+            23,
+            23,
+            2
+          ],
+          [
+            21,
+            24,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "short": {
+    "excluded_no_gain": [
+      "h3d1u1",
+      "h3d1u3",
+      "h3d2u2",
+      "h4d2u0",
+      "h4d2u1",
+      "h4d2u3",
+      "h5d2u2",
+      "h6d2u0",
+      "h6d2u3"
+    ],
+    "retained": [
+      {
+        "id": "h3d1u0",
+        "h": 3,
+        "docs": 1,
+        "variant": 0,
+        "n": 3,
+        "K": 1,
+        "reference": {
+          "mass": 7,
+          "pure": "1/7",
+          "opt": "2/21",
+          "gain": "1/21",
+          "den": 3,
+          "choices": 3,
+          "tables": 4,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "4/63",
+            "polished": "0",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "8/63",
+            "loss": "2/21",
+            "solve_s": 0.0015,
+            "refine_s": 0.0008,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/112",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/8",
+            "loss": "11/112",
+            "solve_s": 0.0021,
+            "refine_s": 0.0008,
+            "flex_s": 0.0013,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/336",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "1/25",
+            "polished": "1/175",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "4/35",
+            "loss": "17/175",
+            "solve_s": 0.0033,
+            "refine_s": 0.0009,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/525",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "1/28",
+            "polished": "0",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/9",
+            "loss": "2/21",
+            "solve_s": 0.0042,
+            "refine_s": 0.0008,
+            "flex_s": 0.0013,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "3/64",
+            "polished": "1/448",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "57/448",
+            "loss": "43/448",
+            "solve_s": 0.0072,
+            "refine_s": 0.0008,
+            "flex_s": 0.0013,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1344",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "3/70",
+            "polished": "1/700",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "13/100",
+            "loss": "67/700",
+            "solve_s": 0.0104,
+            "refine_s": 0.0011,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/2100",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/42",
+            "polished": "0",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/9",
+            "loss": "2/21",
+            "solve_s": 0.0151,
+            "refine_s": 0.0009,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h3d1u2",
+        "h": 3,
+        "docs": 1,
+        "variant": 2,
+        "n": 3,
+        "K": 1,
+        "reference": {
+          "mass": 7,
+          "pure": "1/7",
+          "opt": "2/21",
+          "gain": "1/21",
+          "den": 3,
+          "choices": 3,
+          "tables": 4,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "5/63",
+            "polished": "5/63",
+            "support": [
+              1,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0015,
+            "refine_s": 0.0008,
+            "flex_s": 0.0013,
+            "flex": "5/63",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": false,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/112",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/8",
+            "loss": "11/112",
+            "solve_s": 0.0021,
+            "refine_s": 0.0008,
+            "flex_s": 0.0018,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/336",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "1/25",
+            "polished": "1/175",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "4/35",
+            "loss": "17/175",
+            "solve_s": 0.0033,
+            "refine_s": 0.0009,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/525",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "5/84",
+            "polished": "0",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "11/84",
+            "loss": "2/21",
+            "solve_s": 0.0041,
+            "refine_s": 0.001,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "3/64",
+            "polished": "1/448",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "57/448",
+            "loss": "43/448",
+            "solve_s": 0.0073,
+            "refine_s": 0.0009,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1344",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "3/70",
+            "polished": "1/700",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "13/100",
+            "loss": "67/700",
+            "solve_s": 0.0109,
+            "refine_s": 0.0009,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/2100",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "11/336",
+            "polished": "0",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/8",
+            "loss": "2/21",
+            "solve_s": 0.0154,
+            "refine_s": 0.0008,
+            "flex_s": 0.0014,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h3d2u0",
+        "h": 3,
+        "docs": 2,
+        "variant": 0,
+        "n": 6,
+        "K": 2,
+        "reference": {
+          "mass": 14,
+          "pure": "1/7",
+          "opt": "2/21",
+          "gain": "1/21",
+          "den": 3,
+          "choices": 13,
+          "tables": 16,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "4/63",
+            "polished": "4/63",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.003,
+            "refine_s": 0.0014,
+            "flex_s": 0.0025,
+            "flex": "4/63",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": false,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/16",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0048,
+            "refine_s": 0.0014,
+            "flex_s": 0.0024,
+            "flex": "1/16",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": true,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 5,
+            "raw": "9/175",
+            "polished": "9/175",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0068,
+            "refine_s": 0.0014,
+            "flex_s": 0.0025,
+            "flex": "9/175",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              25
+            ],
+            "obstructed": true,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 6,
+            "raw": "1/21",
+            "polished": "0",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "5/36",
+            "loss": "2/21",
+            "solve_s": 0.0098,
+            "refine_s": 0.0015,
+            "flex_s": 0.0023,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "1/28",
+            "polished": "1/448",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "57/448",
+            "loss": "43/448",
+            "solve_s": 0.0164,
+            "refine_s": 0.0015,
+            "flex_s": 0.0026,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1344",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "3/100",
+            "polished": "1/700",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "43/350",
+            "loss": "67/700",
+            "solve_s": 0.0246,
+            "refine_s": 0.0014,
+            "flex_s": 0.0023,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/2100",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/42",
+            "polished": "0",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "17/144",
+            "loss": "2/21",
+            "solve_s": 0.0366,
+            "refine_s": 0.0015,
+            "flex_s": 0.0023,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h3d2u1",
+        "h": 3,
+        "docs": 2,
+        "variant": 1,
+        "n": 6,
+        "K": 2,
+        "reference": {
+          "mass": 14,
+          "pure": "1/7",
+          "opt": "2/21",
+          "gain": "1/21",
+          "den": 3,
+          "choices": 17,
+          "tables": 16,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "4/63",
+            "polished": "4/63",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0031,
+            "refine_s": 0.0015,
+            "flex_s": 0.0029,
+            "flex": "4/63",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": false,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/16",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.005,
+            "refine_s": 0.0014,
+            "flex_s": 0.0025,
+            "flex": "1/16",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": true,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 5,
+            "raw": "9/175",
+            "polished": "9/175",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0073,
+            "refine_s": 0.0015,
+            "flex_s": 0.0025,
+            "flex": "9/175",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              25
+            ],
+            "obstructed": true,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 6,
+            "raw": "1/21",
+            "polished": "0",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "5/36",
+            "loss": "2/21",
+            "solve_s": 0.0103,
+            "refine_s": 0.0015,
+            "flex_s": 0.0024,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "1/28",
+            "polished": "1/448",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "57/448",
+            "loss": "43/448",
+            "solve_s": 0.0174,
+            "refine_s": 0.0015,
+            "flex_s": 0.0027,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1344",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "3/100",
+            "polished": "1/700",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "43/350",
+            "loss": "67/700",
+            "solve_s": 0.0261,
+            "refine_s": 0.0016,
+            "flex_s": 0.0029,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/2100",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/42",
+            "polished": "0",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "17/144",
+            "loss": "2/21",
+            "solve_s": 0.0384,
+            "refine_s": 0.0016,
+            "flex_s": 0.0025,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h3d2u3",
+        "h": 3,
+        "docs": 2,
+        "variant": 3,
+        "n": 6,
+        "K": 2,
+        "reference": {
+          "mass": 14,
+          "pure": "1/7",
+          "opt": "2/21",
+          "gain": "1/21",
+          "den": 3,
+          "choices": 19,
+          "tables": 16,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "4/63",
+            "polished": "4/63",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0035,
+            "refine_s": 0.0015,
+            "flex_s": 0.0027,
+            "flex": "4/63",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": false,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/16",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0047,
+            "refine_s": 0.0014,
+            "flex_s": 0.0026,
+            "flex": "1/16",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": true,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 5,
+            "raw": "9/175",
+            "polished": "9/175",
+            "support": [
+              2,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "1/7",
+            "loss": "1/7",
+            "solve_s": 0.0069,
+            "refine_s": 0.0014,
+            "flex_s": 0.0025,
+            "flex": "9/175",
+            "flex_loss": "1/7",
+            "units": [
+              1,
+              25
+            ],
+            "obstructed": true,
+            "excess": "1/21",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/7",
+            "attacker_ceiling": "2/21",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/21"
+          },
+          {
+            "L": 6,
+            "raw": "5/126",
+            "polished": "0",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "11/84",
+            "loss": "2/21",
+            "solve_s": 0.0095,
+            "refine_s": 0.0015,
+            "flex_s": 0.0025,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "1/28",
+            "polished": "1/448",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "57/448",
+            "loss": "43/448",
+            "solve_s": 0.0165,
+            "refine_s": 0.0015,
+            "flex_s": 0.0024,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1344",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "17/700",
+            "polished": "1/700",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "41/350",
+            "loss": "67/700",
+            "solve_s": 0.0256,
+            "refine_s": 0.0016,
+            "flex_s": 0.0025,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/2100",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "25/1008",
+            "polished": "0",
+            "support": [
+              3,
+              2
+            ],
+            "bypass": false,
+            "raw_loss": "59/504",
+            "loss": "2/21",
+            "solve_s": 0.0365,
+            "refine_s": 0.0015,
+            "flex_s": 0.0024,
+            "flex": "0",
+            "flex_loss": "2/21",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h4d1u0",
+        "h": 4,
+        "docs": 1,
+        "variant": 0,
+        "n": 6,
+        "K": 2,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "5/36",
+          "gain": "1/36",
+          "den": 6,
+          "choices": 16,
+          "tables": 14,
+          "support": 4
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "2/27",
+            "polished": "2/27",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0041,
+            "refine_s": 0.0021,
+            "flex_s": 0.0037,
+            "flex": "2/27",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": true,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          },
+          {
+            "L": 4,
+            "raw": "5/96",
+            "polished": "1/96",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "5/32",
+            "loss": "7/48",
+            "solve_s": 0.0071,
+            "refine_s": 0.0023,
+            "flex_s": 0.0038,
+            "flex": "0",
+            "flex_loss": "5/36",
+            "units": [
+              6,
+              6
+            ],
+            "obstructed": true,
+            "excess": "1/144",
+            "denoms": [
+              6,
+              6
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "4/75",
+            "polished": "1/150",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "4/25",
+            "loss": "7/50",
+            "solve_s": 0.0095,
+            "refine_s": 0.0022,
+            "flex_s": 0.0039,
+            "flex": "0",
+            "flex_loss": "5/36",
+            "units": [
+              6,
+              6
+            ],
+            "obstructed": true,
+            "excess": "1/900",
+            "denoms": [
+              6,
+              6
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "11/216",
+            "polished": "0",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "35/216",
+            "loss": "5/36",
+            "solve_s": 0.0133,
+            "refine_s": 0.0024,
+            "flex_s": 0.0038,
+            "flex": "0",
+            "flex_loss": "5/36",
+            "units": [
+              6,
+              6
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              6,
+              6
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "1/24",
+            "polished": "1/384",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "31/192",
+            "loss": "9/64",
+            "solve_s": 0.023,
+            "refine_s": 0.0024,
+            "flex_s": 0.0037,
+            "flex": "0",
+            "flex_loss": "5/36",
+            "units": [
+              6,
+              6
+            ],
+            "obstructed": true,
+            "excess": "1/576",
+            "denoms": [
+              6,
+              6
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "13/300",
+            "polished": "1/600",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "97/600",
+            "loss": "7/50",
+            "solve_s": 0.0343,
+            "refine_s": 0.0022,
+            "flex_s": 0.0037,
+            "flex": "0",
+            "flex_loss": "5/36",
+            "units": [
+              6,
+              6
+            ],
+            "obstructed": true,
+            "excess": "1/900",
+            "denoms": [
+              6,
+              6
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "11/288",
+            "polished": "0",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "35/216",
+            "loss": "5/36",
+            "solve_s": 0.0491,
+            "refine_s": 0.0023,
+            "flex_s": 0.0037,
+            "flex": "0",
+            "flex_loss": "5/36",
+            "units": [
+              6,
+              6
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              6,
+              6
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h4d1u1",
+        "h": 4,
+        "docs": 1,
+        "variant": 1,
+        "n": 6,
+        "K": 2,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/12",
+          "gain": "1/12",
+          "den": 2,
+          "choices": 15,
+          "tables": 14,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "2/27",
+            "polished": "1/54",
+            "support": [
+              4,
+              5
+            ],
+            "bypass": false,
+            "raw_loss": "7/54",
+            "loss": "5/54",
+            "solve_s": 0.0035,
+            "refine_s": 0.002,
+            "flex_s": 0.0029,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/108",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "5/96",
+            "polished": "0",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "11/96",
+            "loss": "1/12",
+            "solve_s": 0.0056,
+            "refine_s": 0.0018,
+            "flex_s": 0.0033,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "1/30",
+            "polished": "1/150",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "8/75",
+            "loss": "13/150",
+            "solve_s": 0.0081,
+            "refine_s": 0.0018,
+            "flex_s": 0.003,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/300",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "7/216",
+            "polished": "0",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "11/108",
+            "loss": "1/12",
+            "solve_s": 0.0108,
+            "refine_s": 0.0018,
+            "flex_s": 0.0032,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "1/48",
+            "polished": "0",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "19/192",
+            "loss": "1/12",
+            "solve_s": 0.0195,
+            "refine_s": 0.0018,
+            "flex_s": 0.0029,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "1/60",
+            "polished": "0",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "19/200",
+            "loss": "1/12",
+            "solve_s": 0.0301,
+            "refine_s": 0.0019,
+            "flex_s": 0.003,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/108",
+            "polished": "0",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "13/144",
+            "loss": "1/12",
+            "solve_s": 0.0404,
+            "refine_s": 0.0018,
+            "flex_s": 0.0032,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h4d1u2",
+        "h": 4,
+        "docs": 1,
+        "variant": 2,
+        "n": 6,
+        "K": 2,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/9",
+          "gain": "1/18",
+          "den": 3,
+          "choices": 14,
+          "tables": 14,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "5/54",
+            "polished": "0",
+            "support": [
+              3,
+              4
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/9",
+            "solve_s": 0.0036,
+            "refine_s": 0.0017,
+            "flex_s": 0.0028,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/96",
+            "support": [
+              3,
+              5
+            ],
+            "bypass": false,
+            "raw_loss": "1/8",
+            "loss": "11/96",
+            "solve_s": 0.0062,
+            "refine_s": 0.0018,
+            "flex_s": 0.0029,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/288",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "3/50",
+            "polished": "1/150",
+            "support": [
+              3,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "19/150",
+            "loss": "17/150",
+            "solve_s": 0.0086,
+            "refine_s": 0.0019,
+            "flex_s": 0.0029,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/450",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "1/18",
+            "polished": "0",
+            "support": [
+              3,
+              5
+            ],
+            "bypass": false,
+            "raw_loss": "7/54",
+            "loss": "1/9",
+            "solve_s": 0.0121,
+            "refine_s": 0.0018,
+            "flex_s": 0.003,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "19/384",
+            "polished": "1/384",
+            "support": [
+              3,
+              5
+            ],
+            "bypass": false,
+            "raw_loss": "17/128",
+            "loss": "43/384",
+            "solve_s": 0.02,
+            "refine_s": 0.0018,
+            "flex_s": 0.0029,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1152",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "1/24",
+            "polished": "1/600",
+            "support": [
+              3,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "79/600",
+            "loss": "67/600",
+            "solve_s": 0.0298,
+            "refine_s": 0.0021,
+            "flex_s": 0.003,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1800",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/32",
+            "polished": "0",
+            "support": [
+              3,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "109/864",
+            "loss": "1/9",
+            "solve_s": 0.044,
+            "refine_s": 0.0018,
+            "flex_s": 0.003,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h4d1u3",
+        "h": 4,
+        "docs": 1,
+        "variant": 3,
+        "n": 6,
+        "K": 2,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "5/36",
+          "gain": "1/36",
+          "den": 6,
+          "choices": 20,
+          "tables": 14,
+          "support": 4
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "1/18",
+            "polished": "1/18",
+            "support": [
+              3,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0044,
+            "refine_s": 0.002,
+            "flex_s": 0.0035,
+            "flex": "1/18",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": true,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/16",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0069,
+            "refine_s": 0.0021,
+            "flex_s": 0.0038,
+            "flex": "1/16",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": true,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          },
+          {
+            "L": 5,
+            "raw": "4/75",
+            "polished": "4/75",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0097,
+            "refine_s": 0.0021,
+            "flex_s": 0.0037,
+            "flex": "4/75",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              25
+            ],
+            "obstructed": true,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          },
+          {
+            "L": 6,
+            "raw": "1/18",
+            "polished": "1/18",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0139,
+            "refine_s": 0.0021,
+            "flex_s": 0.0038,
+            "flex": "1/18",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              36
+            ],
+            "obstructed": false,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          },
+          {
+            "L": 8,
+            "raw": "19/384",
+            "polished": "19/384",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0232,
+            "refine_s": 0.0021,
+            "flex_s": 0.0038,
+            "flex": "19/384",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              64
+            ],
+            "obstructed": true,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          },
+          {
+            "L": 10,
+            "raw": "9/200",
+            "polished": "9/200",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.036,
+            "refine_s": 0.0021,
+            "flex_s": 0.0038,
+            "flex": "9/200",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              100
+            ],
+            "obstructed": true,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          },
+          {
+            "L": 12,
+            "raw": "37/864",
+            "polished": "37/864",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0518,
+            "refine_s": 0.0022,
+            "flex_s": 0.0038,
+            "flex": "37/864",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              144
+            ],
+            "obstructed": false,
+            "excess": "1/36",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "5/36",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/36"
+          }
+        ]
+      },
+      {
+        "id": "h4d2u2",
+        "h": 4,
+        "docs": 2,
+        "variant": 2,
+        "n": 12,
+        "K": 4,
+        "reference": {
+          "mass": 12,
+          "pure": "1/6",
+          "opt": "1/8",
+          "gain": "1/24",
+          "den": 2,
+          "choices": 367,
+          "tables": 196,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "7/108",
+            "polished": "1/27",
+            "support": [
+              7,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "17/108",
+            "loss": "17/108",
+            "solve_s": 0.0149,
+            "refine_s": 0.0059,
+            "flex_s": 0.0104,
+            "flex": "7/216",
+            "flex_loss": "17/108",
+            "units": [
+              9,
+              2
+            ],
+            "obstructed": true,
+            "excess": "7/216",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "5/36",
+            "attacker_ceiling": "1/8",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "7/216"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/32",
+            "support": [
+              9,
+              12
+            ],
+            "bypass": false,
+            "raw_loss": "5/32",
+            "loss": "5/32",
+            "solve_s": 0.0235,
+            "refine_s": 0.0062,
+            "flex_s": 0.0118,
+            "flex": "1/32",
+            "flex_loss": "5/32",
+            "units": [
+              16,
+              2
+            ],
+            "obstructed": false,
+            "excess": "1/32",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/8",
+            "attacker_ceiling": "1/8",
+            "missing_defense": false,
+            "missing_attack": false,
+            "flex_excess": "1/32"
+          },
+          {
+            "L": 5,
+            "raw": "7/150",
+            "polished": "2/75",
+            "support": [
+              10,
+              14
+            ],
+            "bypass": false,
+            "raw_loss": "3/20",
+            "loss": "3/20",
+            "solve_s": 0.0354,
+            "refine_s": 0.0067,
+            "flex_s": 0.0125,
+            "flex": "1/40",
+            "flex_loss": "3/20",
+            "units": [
+              25,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/40",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/8",
+            "attacker_ceiling": "1/8",
+            "missing_defense": false,
+            "missing_attack": false,
+            "flex_excess": "1/40"
+          },
+          {
+            "L": 6,
+            "raw": "1/27",
+            "polished": "0",
+            "support": [
+              12,
+              15
+            ],
+            "bypass": false,
+            "raw_loss": "4/27",
+            "loss": "1/8",
+            "solve_s": 0.0514,
+            "refine_s": 0.0072,
+            "flex_s": 0.011,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "29/768",
+            "polished": "29/768",
+            "support": [
+              13,
+              17
+            ],
+            "bypass": true,
+            "raw_loss": "29/192",
+            "loss": "29/192",
+            "solve_s": 0.0886,
+            "refine_s": 0.0027,
+            "flex_s": 0.0071,
+            "flex": "29/768",
+            "flex_loss": "29/192",
+            "units": [
+              64,
+              64
+            ],
+            "obstructed": false,
+            "excess": "5/192",
+            "flex_excess": "5/192"
+          },
+          {
+            "L": 10,
+            "raw": "41/1200",
+            "polished": "41/1200",
+            "support": [
+              13,
+              20
+            ],
+            "bypass": true,
+            "raw_loss": "179/1200",
+            "loss": "179/1200",
+            "solve_s": 0.1373,
+            "refine_s": 0.0026,
+            "flex_s": 0.0075,
+            "flex": "41/1200",
+            "flex_loss": "179/1200",
+            "units": [
+              100,
+              100
+            ],
+            "obstructed": false,
+            "excess": "29/1200",
+            "flex_excess": "29/1200"
+          },
+          {
+            "L": 12,
+            "raw": "7/288",
+            "polished": "7/288",
+            "support": [
+              14,
+              19
+            ],
+            "bypass": true,
+            "raw_loss": "245/1728",
+            "loss": "245/1728",
+            "solve_s": 0.2066,
+            "refine_s": 0.0028,
+            "flex_s": 0.0079,
+            "flex": "7/288",
+            "flex_loss": "245/1728",
+            "units": [
+              144,
+              144
+            ],
+            "obstructed": false,
+            "excess": "29/1728",
+            "flex_excess": "29/1728"
+          }
+        ]
+      },
+      {
+        "id": "h5d1u0",
+        "h": 5,
+        "docs": 1,
+        "variant": 0,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/9",
+          "gain": "1/18",
+          "den": 3,
+          "choices": 41,
+          "tables": 14,
+          "support": 3
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "2/27",
+            "polished": "2/27",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0064,
+            "refine_s": 0.0027,
+            "flex_s": 0.0057,
+            "flex": "2/27",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": false,
+            "excess": "1/18",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "1/9",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/18"
+          },
+          {
+            "L": 4,
+            "raw": "1/24",
+            "polished": "1/96",
+            "support": [
+              6,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "7/48",
+            "loss": "11/96",
+            "solve_s": 0.01,
+            "refine_s": 0.0033,
+            "flex_s": 0.005,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/288",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "1/25",
+            "polished": "1/150",
+            "support": [
+              5,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "7/50",
+            "loss": "17/150",
+            "solve_s": 0.015,
+            "refine_s": 0.0029,
+            "flex_s": 0.0049,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/450",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "1/36",
+            "polished": "0",
+            "support": [
+              6,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "29/216",
+            "loss": "1/9",
+            "solve_s": 0.0205,
+            "refine_s": 0.0028,
+            "flex_s": 0.0051,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "1/48",
+            "polished": "1/384",
+            "support": [
+              6,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "1/8",
+            "loss": "43/384",
+            "solve_s": 0.0361,
+            "refine_s": 0.0032,
+            "flex_s": 0.0052,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1152",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "7/600",
+            "polished": "1/600",
+            "support": [
+              6,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "71/600",
+            "loss": "67/600",
+            "solve_s": 0.0552,
+            "refine_s": 0.0028,
+            "flex_s": 0.0048,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1800",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/108",
+            "polished": "0",
+            "support": [
+              6,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "101/864",
+            "loss": "1/9",
+            "solve_s": 0.0783,
+            "refine_s": 0.0032,
+            "flex_s": 0.0048,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h5d1u1",
+        "h": 5,
+        "docs": 1,
+        "variant": 1,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/12",
+          "gain": "1/12",
+          "den": 2,
+          "choices": 27,
+          "tables": 14,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "7/54",
+            "polished": "1/54",
+            "support": [
+              6,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "11/54",
+            "loss": "5/54",
+            "solve_s": 0.0046,
+            "refine_s": 0.0022,
+            "flex_s": 0.0035,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/108",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "1/12",
+            "polished": "0",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "5/32",
+            "loss": "1/12",
+            "solve_s": 0.0072,
+            "refine_s": 0.0023,
+            "flex_s": 0.0036,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "1/15",
+            "polished": "1/150",
+            "support": [
+              6,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "7/50",
+            "loss": "13/150",
+            "solve_s": 0.0106,
+            "refine_s": 0.0023,
+            "flex_s": 0.0038,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/300",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "1/18",
+            "polished": "0",
+            "support": [
+              6,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "7/54",
+            "loss": "1/12",
+            "solve_s": 0.0145,
+            "refine_s": 0.0022,
+            "flex_s": 0.0037,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "7/192",
+            "polished": "0",
+            "support": [
+              6,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "11/96",
+            "loss": "1/12",
+            "solve_s": 0.0249,
+            "refine_s": 0.0022,
+            "flex_s": 0.004,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "1/30",
+            "polished": "0",
+            "support": [
+              5,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "67/600",
+            "loss": "1/12",
+            "solve_s": 0.0383,
+            "refine_s": 0.0022,
+            "flex_s": 0.0036,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "11/432",
+            "polished": "0",
+            "support": [
+              6,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "91/864",
+            "loss": "1/12",
+            "solve_s": 0.0529,
+            "refine_s": 0.0023,
+            "flex_s": 0.0037,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h5d1u2",
+        "h": 5,
+        "docs": 1,
+        "variant": 2,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/12",
+          "gain": "1/12",
+          "den": 2,
+          "choices": 26,
+          "tables": 14,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "1/27",
+            "polished": "1/54",
+            "support": [
+              3,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "1/9",
+            "loss": "5/54",
+            "solve_s": 0.0054,
+            "refine_s": 0.0023,
+            "flex_s": 0.0037,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/108",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "1/32",
+            "polished": "0",
+            "support": [
+              3,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "5/48",
+            "loss": "1/12",
+            "solve_s": 0.0087,
+            "refine_s": 0.0024,
+            "flex_s": 0.0038,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "2/75",
+            "polished": "1/150",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "1/10",
+            "loss": "13/150",
+            "solve_s": 0.0121,
+            "refine_s": 0.0026,
+            "flex_s": 0.0041,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/300",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "1/54",
+            "polished": "0",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "7/72",
+            "loss": "1/12",
+            "solve_s": 0.0171,
+            "refine_s": 0.0024,
+            "flex_s": 0.0039,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "5/384",
+            "polished": "0",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "3/32",
+            "loss": "1/12",
+            "solve_s": 0.0301,
+            "refine_s": 0.0024,
+            "flex_s": 0.0041,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "7/600",
+            "polished": "0",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "11/120",
+            "loss": "1/12",
+            "solve_s": 0.0459,
+            "refine_s": 0.0027,
+            "flex_s": 0.0039,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "7/864",
+            "polished": "0",
+            "support": [
+              3,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "19/216",
+            "loss": "1/12",
+            "solve_s": 0.0662,
+            "refine_s": 0.0025,
+            "flex_s": 0.0041,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h5d1u3",
+        "h": 5,
+        "docs": 1,
+        "variant": 3,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/12",
+          "gain": "1/12",
+          "den": 2,
+          "choices": 34,
+          "tables": 14,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "1/9",
+            "polished": "1/54",
+            "support": [
+              4,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "4/27",
+            "loss": "5/54",
+            "solve_s": 0.0051,
+            "refine_s": 0.0023,
+            "flex_s": 0.0045,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/108",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "1/12",
+            "polished": "0",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "7/48",
+            "loss": "1/12",
+            "solve_s": 0.0084,
+            "refine_s": 0.0025,
+            "flex_s": 0.004,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "2/25",
+            "polished": "1/150",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "11/75",
+            "loss": "13/150",
+            "solve_s": 0.0124,
+            "refine_s": 0.0024,
+            "flex_s": 0.004,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/300",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "17/216",
+            "polished": "0",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "31/216",
+            "loss": "1/12",
+            "solve_s": 0.0167,
+            "refine_s": 0.0023,
+            "flex_s": 0.0041,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "5/96",
+            "polished": "0",
+            "support": [
+              4,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "47/384",
+            "loss": "1/12",
+            "solve_s": 0.029,
+            "refine_s": 0.0026,
+            "flex_s": 0.0043,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "7/200",
+            "polished": "0",
+            "support": [
+              4,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "13/120",
+            "loss": "1/12",
+            "solve_s": 0.0455,
+            "refine_s": 0.0024,
+            "flex_s": 0.0039,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "13/432",
+            "polished": "0",
+            "support": [
+              4,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "23/216",
+            "loss": "1/12",
+            "solve_s": 0.065,
+            "refine_s": 0.0026,
+            "flex_s": 0.004,
+            "flex": "0",
+            "flex_loss": "1/12",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h5d2u0",
+        "h": 5,
+        "docs": 2,
+        "variant": 0,
+        "n": 12,
+        "K": 6,
+        "reference": {
+          "mass": 12,
+          "pure": "1/12",
+          "opt": "1/24",
+          "gain": "1/24",
+          "den": 2,
+          "choices": 2458,
+          "tables": 196,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "5/108",
+            "polished": "1/108",
+            "support": [
+              2,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "2/27",
+            "loss": "5/108",
+            "solve_s": 0.0249,
+            "refine_s": 0.0085,
+            "flex_s": 0.0138,
+            "flex": "0",
+            "flex_loss": "1/24",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/216",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "7/192",
+            "polished": "0",
+            "support": [
+              3,
+              13
+            ],
+            "bypass": false,
+            "raw_loss": "13/192",
+            "loss": "1/24",
+            "solve_s": 0.0425,
+            "refine_s": 0.0091,
+            "flex_s": 0.0149,
+            "flex": "0",
+            "flex_loss": "1/24",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "2/75",
+            "polished": "2/75",
+            "support": [
+              3,
+              22
+            ],
+            "bypass": true,
+            "raw_loss": "19/300",
+            "loss": "19/300",
+            "solve_s": 0.0656,
+            "refine_s": 0.0034,
+            "flex_s": 0.0101,
+            "flex": "2/75",
+            "flex_loss": "19/300",
+            "units": [
+              25,
+              25
+            ],
+            "obstructed": true,
+            "excess": "13/600",
+            "flex_excess": "13/600"
+          },
+          {
+            "L": 6,
+            "raw": "1/48",
+            "polished": "1/48",
+            "support": [
+              3,
+              27
+            ],
+            "bypass": true,
+            "raw_loss": "25/432",
+            "loss": "25/432",
+            "solve_s": 0.0932,
+            "refine_s": 0.0035,
+            "flex_s": 0.0106,
+            "flex": "1/48",
+            "flex_loss": "25/432",
+            "units": [
+              36,
+              36
+            ],
+            "obstructed": false,
+            "excess": "7/432",
+            "flex_excess": "7/432"
+          },
+          {
+            "L": 8,
+            "raw": "1/96",
+            "polished": "1/96",
+            "support": [
+              3,
+              49
+            ],
+            "bypass": true,
+            "raw_loss": "19/384",
+            "loss": "19/384",
+            "solve_s": 0.1659,
+            "refine_s": 0.0043,
+            "flex_s": 0.0123,
+            "flex": "1/96",
+            "flex_loss": "19/384",
+            "units": [
+              64,
+              64
+            ],
+            "obstructed": false,
+            "excess": "1/128",
+            "flex_excess": "1/128"
+          },
+          {
+            "L": 10,
+            "raw": "1/100",
+            "polished": "1/100",
+            "support": [
+              3,
+              61
+            ],
+            "bypass": true,
+            "raw_loss": "59/1200",
+            "loss": "59/1200",
+            "solve_s": 0.2613,
+            "refine_s": 0.0046,
+            "flex_s": 0.0143,
+            "flex": "1/100",
+            "flex_loss": "59/1200",
+            "units": [
+              100,
+              100
+            ],
+            "obstructed": false,
+            "excess": "3/400",
+            "flex_excess": "3/400"
+          },
+          {
+            "L": 12,
+            "raw": "1/108",
+            "polished": "1/108",
+            "support": [
+              3,
+              76
+            ],
+            "bypass": true,
+            "raw_loss": "43/864",
+            "loss": "43/864",
+            "solve_s": 0.4323,
+            "refine_s": 0.0056,
+            "flex_s": 0.0172,
+            "flex": "1/108",
+            "flex_loss": "43/864",
+            "units": [
+              144,
+              144
+            ],
+            "obstructed": false,
+            "excess": "7/864",
+            "flex_excess": "7/864"
+          }
+        ]
+      },
+      {
+        "id": "h5d2u1",
+        "h": 5,
+        "docs": 2,
+        "variant": 1,
+        "n": 12,
+        "K": 6,
+        "reference": {
+          "mass": 12,
+          "pure": "1/12",
+          "opt": "1/24",
+          "gain": "1/24",
+          "den": 2,
+          "choices": 2500,
+          "tables": 196,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "5/108",
+            "polished": "1/108",
+            "support": [
+              3,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "2/27",
+            "loss": "5/108",
+            "solve_s": 0.0359,
+            "refine_s": 0.012,
+            "flex_s": 0.0198,
+            "flex": "0",
+            "flex_loss": "1/24",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/216",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "1/32",
+            "polished": "0",
+            "support": [
+              3,
+              14
+            ],
+            "bypass": false,
+            "raw_loss": "1/16",
+            "loss": "1/24",
+            "solve_s": 0.0649,
+            "refine_s": 0.0141,
+            "flex_s": 0.0229,
+            "flex": "0",
+            "flex_loss": "1/24",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "3/100",
+            "polished": "3/100",
+            "support": [
+              3,
+              22
+            ],
+            "bypass": true,
+            "raw_loss": "3/50",
+            "loss": "3/50",
+            "solve_s": 0.1056,
+            "refine_s": 0.0052,
+            "flex_s": 0.0162,
+            "flex": "3/100",
+            "flex_loss": "3/50",
+            "units": [
+              25,
+              25
+            ],
+            "obstructed": true,
+            "excess": "11/600",
+            "flex_excess": "11/600"
+          },
+          {
+            "L": 6,
+            "raw": "1/48",
+            "polished": "1/48",
+            "support": [
+              3,
+              28
+            ],
+            "bypass": true,
+            "raw_loss": "25/432",
+            "loss": "25/432",
+            "solve_s": 0.1577,
+            "refine_s": 0.006,
+            "flex_s": 0.0168,
+            "flex": "1/48",
+            "flex_loss": "25/432",
+            "units": [
+              36,
+              36
+            ],
+            "obstructed": false,
+            "excess": "7/432",
+            "flex_excess": "7/432"
+          },
+          {
+            "L": 8,
+            "raw": "1/96",
+            "polished": "1/96",
+            "support": [
+              3,
+              41
+            ],
+            "bypass": true,
+            "raw_loss": "19/384",
+            "loss": "19/384",
+            "solve_s": 0.2802,
+            "refine_s": 0.0059,
+            "flex_s": 0.0179,
+            "flex": "1/96",
+            "flex_loss": "19/384",
+            "units": [
+              64,
+              64
+            ],
+            "obstructed": false,
+            "excess": "1/128",
+            "flex_excess": "1/128"
+          },
+          {
+            "L": 10,
+            "raw": "1/120",
+            "polished": "1/120",
+            "support": [
+              3,
+              58
+            ],
+            "bypass": true,
+            "raw_loss": "29/600",
+            "loss": "29/600",
+            "solve_s": 0.4296,
+            "refine_s": 0.006,
+            "flex_s": 0.0202,
+            "flex": "1/120",
+            "flex_loss": "29/600",
+            "units": [
+              100,
+              100
+            ],
+            "obstructed": false,
+            "excess": "1/150",
+            "flex_excess": "1/150"
+          },
+          {
+            "L": 12,
+            "raw": "7/864",
+            "polished": "7/864",
+            "support": [
+              3,
+              68
+            ],
+            "bypass": true,
+            "raw_loss": "83/1728",
+            "loss": "83/1728",
+            "solve_s": 0.6252,
+            "refine_s": 0.0069,
+            "flex_s": 0.0214,
+            "flex": "7/864",
+            "flex_loss": "83/1728",
+            "units": [
+              144,
+              144
+            ],
+            "obstructed": false,
+            "excess": "11/1728",
+            "flex_excess": "11/1728"
+          }
+        ]
+      },
+      {
+        "id": "h5d2u3",
+        "h": 5,
+        "docs": 2,
+        "variant": 3,
+        "n": 12,
+        "K": 6,
+        "reference": {
+          "mass": 12,
+          "pure": "1/12",
+          "opt": "1/24",
+          "gain": "1/24",
+          "den": 2,
+          "choices": 2506,
+          "tables": 196,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "5/108",
+            "polished": "1/108",
+            "support": [
+              2,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "2/27",
+            "loss": "5/108",
+            "solve_s": 0.0387,
+            "refine_s": 0.0127,
+            "flex_s": 0.0192,
+            "flex": "0",
+            "flex_loss": "1/24",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/216",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "1/32",
+            "polished": "0",
+            "support": [
+              3,
+              15
+            ],
+            "bypass": false,
+            "raw_loss": "11/192",
+            "loss": "1/24",
+            "solve_s": 0.0608,
+            "refine_s": 0.0128,
+            "flex_s": 0.0215,
+            "flex": "0",
+            "flex_loss": "1/24",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "7/300",
+            "polished": "7/300",
+            "support": [
+              3,
+              23
+            ],
+            "bypass": true,
+            "raw_loss": "4/75",
+            "loss": "4/75",
+            "solve_s": 0.0895,
+            "refine_s": 0.0047,
+            "flex_s": 0.0138,
+            "flex": "7/300",
+            "flex_loss": "4/75",
+            "units": [
+              25,
+              25
+            ],
+            "obstructed": true,
+            "excess": "7/600",
+            "flex_excess": "7/600"
+          },
+          {
+            "L": 6,
+            "raw": "1/48",
+            "polished": "1/48",
+            "support": [
+              3,
+              35
+            ],
+            "bypass": true,
+            "raw_loss": "1/18",
+            "loss": "1/18",
+            "solve_s": 0.1274,
+            "refine_s": 0.0055,
+            "flex_s": 0.0151,
+            "flex": "1/48",
+            "flex_loss": "1/18",
+            "units": [
+              36,
+              36
+            ],
+            "obstructed": false,
+            "excess": "1/72",
+            "flex_excess": "1/72"
+          },
+          {
+            "L": 8,
+            "raw": "1/128",
+            "polished": "1/128",
+            "support": [
+              3,
+              46
+            ],
+            "bypass": true,
+            "raw_loss": "3/64",
+            "loss": "3/64",
+            "solve_s": 0.2228,
+            "refine_s": 0.0055,
+            "flex_s": 0.0163,
+            "flex": "1/128",
+            "flex_loss": "3/64",
+            "units": [
+              64,
+              64
+            ],
+            "obstructed": false,
+            "excess": "1/192",
+            "flex_excess": "1/192"
+          },
+          {
+            "L": 10,
+            "raw": "1/240",
+            "polished": "1/240",
+            "support": [
+              3,
+              57
+            ],
+            "bypass": true,
+            "raw_loss": "9/200",
+            "loss": "9/200",
+            "solve_s": 0.3366,
+            "refine_s": 0.0051,
+            "flex_s": 0.017,
+            "flex": "1/240",
+            "flex_loss": "9/200",
+            "units": [
+              100,
+              100
+            ],
+            "obstructed": false,
+            "excess": "1/300",
+            "flex_excess": "1/300"
+          },
+          {
+            "L": 12,
+            "raw": "5/864",
+            "polished": "5/864",
+            "support": [
+              3,
+              74
+            ],
+            "bypass": true,
+            "raw_loss": "5/108",
+            "loss": "5/108",
+            "solve_s": 0.4725,
+            "refine_s": 0.0059,
+            "flex_s": 0.0193,
+            "flex": "5/864",
+            "flex_loss": "5/108",
+            "units": [
+              144,
+              144
+            ],
+            "obstructed": false,
+            "excess": "1/216",
+            "flex_excess": "1/216"
+          }
+        ]
+      },
+      {
+        "id": "h6d1u0",
+        "h": 6,
+        "docs": 1,
+        "variant": 0,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "2/15",
+          "gain": "1/30",
+          "den": 5,
+          "choices": 42,
+          "tables": 22,
+          "support": 4
+        },
+        "active_cap": false,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "1/18",
+            "polished": "1/18",
+            "support": [
+              3,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0104,
+            "refine_s": 0.0042,
+            "flex_s": 0.0077,
+            "flex": "1/18",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": true,
+            "excess": "1/30",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "1/8",
+            "missing_defense": true,
+            "missing_attack": true,
+            "flex_excess": "1/30"
+          },
+          {
+            "L": 4,
+            "raw": "5/96",
+            "polished": "5/96",
+            "support": [
+              3,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0176,
+            "refine_s": 0.0048,
+            "flex_s": 0.008,
+            "flex": "5/96",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": true,
+            "excess": "1/30",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "2/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/30"
+          },
+          {
+            "L": 5,
+            "raw": "7/150",
+            "polished": "7/150",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0264,
+            "refine_s": 0.0046,
+            "flex_s": 0.0086,
+            "flex": "7/150",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              25
+            ],
+            "obstructed": false,
+            "excess": "1/30",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "2/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/30"
+          },
+          {
+            "L": 6,
+            "raw": "5/108",
+            "polished": "5/108",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0388,
+            "refine_s": 0.0045,
+            "flex_s": 0.0084,
+            "flex": "5/108",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              36
+            ],
+            "obstructed": true,
+            "excess": "1/30",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "2/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/30"
+          },
+          {
+            "L": 8,
+            "raw": "3/64",
+            "polished": "3/64",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0647,
+            "refine_s": 0.0045,
+            "flex_s": 0.0085,
+            "flex": "3/64",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              64
+            ],
+            "obstructed": true,
+            "excess": "1/30",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "2/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/30"
+          },
+          {
+            "L": 10,
+            "raw": "1/25",
+            "polished": "0",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "97/600",
+            "loss": "2/15",
+            "solve_s": 0.0984,
+            "refine_s": 0.0045,
+            "flex_s": 0.0081,
+            "flex": "0",
+            "flex_loss": "2/15",
+            "units": [
+              5,
+              5
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              5,
+              5
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "5/144",
+            "polished": "1/864",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "17/108",
+            "loss": "29/216",
+            "solve_s": 0.1416,
+            "refine_s": 0.0046,
+            "flex_s": 0.0077,
+            "flex": "0",
+            "flex_loss": "2/15",
+            "units": [
+              5,
+              5
+            ],
+            "obstructed": true,
+            "excess": "1/1080",
+            "denoms": [
+              5,
+              5
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h6d1u1",
+        "h": 6,
+        "docs": 1,
+        "variant": 1,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/9",
+          "gain": "1/18",
+          "den": 3,
+          "choices": 32,
+          "tables": 22,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "2/27",
+            "polished": "0",
+            "support": [
+              3,
+              5
+            ],
+            "bypass": false,
+            "raw_loss": "4/27",
+            "loss": "1/9",
+            "solve_s": 0.0096,
+            "refine_s": 0.0039,
+            "flex_s": 0.0071,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 4,
+            "raw": "7/96",
+            "polished": "1/96",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "5/32",
+            "loss": "11/96",
+            "solve_s": 0.0165,
+            "refine_s": 0.0042,
+            "flex_s": 0.0068,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/288",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "7/150",
+            "polished": "1/150",
+            "support": [
+              3,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "2/15",
+            "loss": "17/150",
+            "solve_s": 0.0228,
+            "refine_s": 0.004,
+            "flex_s": 0.0064,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/450",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "1/24",
+            "polished": "0",
+            "support": [
+              3,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "5/36",
+            "loss": "1/9",
+            "solve_s": 0.0322,
+            "refine_s": 0.0039,
+            "flex_s": 0.0066,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "5/192",
+            "polished": "1/384",
+            "support": [
+              3,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "25/192",
+            "loss": "43/384",
+            "solve_s": 0.0538,
+            "refine_s": 0.0039,
+            "flex_s": 0.0062,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1152",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "7/300",
+            "polished": "1/600",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "19/150",
+            "loss": "67/600",
+            "solve_s": 0.0843,
+            "refine_s": 0.0044,
+            "flex_s": 0.0067,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": true,
+            "excess": "1/1800",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/54",
+            "polished": "0",
+            "support": [
+              3,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "53/432",
+            "loss": "1/9",
+            "solve_s": 0.1268,
+            "refine_s": 0.0042,
+            "flex_s": 0.0069,
+            "flex": "0",
+            "flex_loss": "1/9",
+            "units": [
+              3,
+              3
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              3,
+              3
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h6d1u2",
+        "h": 6,
+        "docs": 1,
+        "variant": 2,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "1/8",
+          "gain": "1/24",
+          "den": 4,
+          "choices": 34,
+          "tables": 22,
+          "support": 3
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "5/54",
+            "polished": "5/54",
+            "support": [
+              2,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0101,
+            "refine_s": 0.004,
+            "flex_s": 0.0078,
+            "flex": "5/54",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": true,
+            "excess": "1/24",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "1/9",
+            "missing_defense": true,
+            "missing_attack": true,
+            "flex_excess": "1/24"
+          },
+          {
+            "L": 4,
+            "raw": "1/16",
+            "polished": "1/16",
+            "support": [
+              2,
+              10
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0165,
+            "refine_s": 0.0042,
+            "flex_s": 0.0095,
+            "flex": "1/16",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": false,
+            "excess": "1/24",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "1/8",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/24"
+          },
+          {
+            "L": 5,
+            "raw": "3/50",
+            "polished": "3/50",
+            "support": [
+              2,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.024,
+            "refine_s": 0.004,
+            "flex_s": 0.0079,
+            "flex": "3/50",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              25
+            ],
+            "obstructed": true,
+            "excess": "1/24",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "1/8",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/24"
+          },
+          {
+            "L": 6,
+            "raw": "11/216",
+            "polished": "0",
+            "support": [
+              3,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "35/216",
+            "loss": "1/8",
+            "solve_s": 0.0333,
+            "refine_s": 0.004,
+            "flex_s": 0.0073,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              4,
+              4
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              4,
+              4
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "13/384",
+            "polished": "0",
+            "support": [
+              3,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "59/384",
+            "loss": "1/8",
+            "solve_s": 0.0592,
+            "refine_s": 0.0042,
+            "flex_s": 0.0068,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              4,
+              4
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              4,
+              4
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "2/75",
+            "polished": "0",
+            "support": [
+              3,
+              9
+            ],
+            "bypass": false,
+            "raw_loss": "11/75",
+            "loss": "1/8",
+            "solve_s": 0.0891,
+            "refine_s": 0.0042,
+            "flex_s": 0.0071,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              4,
+              4
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              4,
+              4
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "19/864",
+            "polished": "0",
+            "support": [
+              3,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "125/864",
+            "loss": "1/8",
+            "solve_s": 0.1274,
+            "refine_s": 0.0044,
+            "flex_s": 0.0066,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              4,
+              4
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              4,
+              4
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h6d1u3",
+        "h": 6,
+        "docs": 1,
+        "variant": 3,
+        "n": 6,
+        "K": 3,
+        "reference": {
+          "mass": 6,
+          "pure": "1/6",
+          "opt": "2/15",
+          "gain": "1/30",
+          "den": 5,
+          "choices": 42,
+          "tables": 22,
+          "support": 4
+        },
+        "active_cap": false,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "1/18",
+            "polished": "1/18",
+            "support": [
+              2,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0105,
+            "refine_s": 0.0043,
+            "flex_s": 0.0076,
+            "flex": "1/18",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": true,
+            "excess": "1/30",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "2/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/30"
+          },
+          {
+            "L": 4,
+            "raw": "5/96",
+            "polished": "5/96",
+            "support": [
+              3,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0175,
+            "refine_s": 0.0042,
+            "flex_s": 0.0078,
+            "flex": "5/96",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": true,
+            "excess": "1/30",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "2/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/30"
+          },
+          {
+            "L": 5,
+            "raw": "7/150",
+            "polished": "0",
+            "support": [
+              4,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "4/25",
+            "loss": "2/15",
+            "solve_s": 0.0247,
+            "refine_s": 0.0046,
+            "flex_s": 0.0073,
+            "flex": "0",
+            "flex_loss": "2/15",
+            "units": [
+              5,
+              5
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              5,
+              5
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "1/24",
+            "polished": "1/216",
+            "support": [
+              4,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "17/108",
+            "loss": "29/216",
+            "solve_s": 0.0358,
+            "refine_s": 0.0043,
+            "flex_s": 0.0073,
+            "flex": "0",
+            "flex_loss": "2/15",
+            "units": [
+              5,
+              5
+            ],
+            "obstructed": true,
+            "excess": "1/1080",
+            "denoms": [
+              5,
+              5
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "13/384",
+            "polished": "1/384",
+            "support": [
+              4,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "59/384",
+            "loss": "13/96",
+            "solve_s": 0.0589,
+            "refine_s": 0.0044,
+            "flex_s": 0.0076,
+            "flex": "0",
+            "flex_loss": "2/15",
+            "units": [
+              5,
+              5
+            ],
+            "obstructed": true,
+            "excess": "1/480",
+            "denoms": [
+              5,
+              5
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 10,
+            "raw": "13/600",
+            "polished": "0",
+            "support": [
+              4,
+              7
+            ],
+            "bypass": false,
+            "raw_loss": "11/75",
+            "loss": "2/15",
+            "solve_s": 0.0908,
+            "refine_s": 0.0049,
+            "flex_s": 0.0077,
+            "flex": "0",
+            "flex_loss": "2/15",
+            "units": [
+              5,
+              5
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              5,
+              5
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 12,
+            "raw": "1/48",
+            "polished": "1/864",
+            "support": [
+              4,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "7/48",
+            "loss": "29/216",
+            "solve_s": 0.135,
+            "refine_s": 0.0043,
+            "flex_s": 0.0073,
+            "flex": "0",
+            "flex_loss": "2/15",
+            "units": [
+              5,
+              5
+            ],
+            "obstructed": true,
+            "excess": "1/1080",
+            "denoms": [
+              5,
+              5
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          }
+        ]
+      },
+      {
+        "id": "h6d2u1",
+        "h": 6,
+        "docs": 2,
+        "variant": 1,
+        "n": 12,
+        "K": 6,
+        "reference": {
+          "mass": 12,
+          "pure": "1/12",
+          "opt": "1/15",
+          "gain": "1/60",
+          "den": 5,
+          "choices": 2372,
+          "tables": 484,
+          "support": 2
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "1/18",
+            "polished": "1/18",
+            "support": [
+              1,
+              8
+            ],
+            "bypass": false,
+            "raw_loss": "1/12",
+            "loss": "1/12",
+            "solve_s": 0.0509,
+            "refine_s": 0.0155,
+            "flex_s": 0.0309,
+            "flex": "1/18",
+            "flex_loss": "1/12",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": true,
+            "excess": "1/60",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/12",
+            "attacker_ceiling": "1/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/60"
+          },
+          {
+            "L": 4,
+            "raw": "11/192",
+            "polished": "11/192",
+            "support": [
+              1,
+              14
+            ],
+            "bypass": false,
+            "raw_loss": "1/12",
+            "loss": "1/12",
+            "solve_s": 0.0896,
+            "refine_s": 0.0194,
+            "flex_s": 0.0323,
+            "flex": "11/192",
+            "flex_loss": "1/12",
+            "units": [
+              1,
+              16
+            ],
+            "obstructed": true,
+            "excess": "1/60",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/12",
+            "attacker_ceiling": "1/15",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/60"
+          },
+          {
+            "L": 5,
+            "raw": "1/20",
+            "polished": "1/20",
+            "support": [
+              1,
+              18
+            ],
+            "bypass": true,
+            "raw_loss": "1/12",
+            "loss": "1/12",
+            "solve_s": 0.1451,
+            "refine_s": 0.0062,
+            "flex_s": 0.0176,
+            "flex": "1/20",
+            "flex_loss": "1/12",
+            "units": [
+              25,
+              25
+            ],
+            "obstructed": false,
+            "excess": "1/60",
+            "flex_excess": "1/60"
+          },
+          {
+            "L": 6,
+            "raw": "7/144",
+            "polished": "7/144",
+            "support": [
+              1,
+              21
+            ],
+            "bypass": true,
+            "raw_loss": "1/12",
+            "loss": "1/12",
+            "solve_s": 0.2112,
+            "refine_s": 0.0063,
+            "flex_s": 0.0188,
+            "flex": "7/144",
+            "flex_loss": "1/12",
+            "units": [
+              36,
+              36
+            ],
+            "obstructed": true,
+            "excess": "1/60",
+            "flex_excess": "1/60"
+          },
+          {
+            "L": 8,
+            "raw": "35/768",
+            "polished": "35/768",
+            "support": [
+              1,
+              29
+            ],
+            "bypass": true,
+            "raw_loss": "1/12",
+            "loss": "1/12",
+            "solve_s": 0.3852,
+            "refine_s": 0.0067,
+            "flex_s": 0.0229,
+            "flex": "35/768",
+            "flex_loss": "1/12",
+            "units": [
+              64,
+              64
+            ],
+            "obstructed": true,
+            "excess": "1/60",
+            "flex_excess": "1/60"
+          },
+          {
+            "L": 10,
+            "raw": "1/24",
+            "polished": "1/24",
+            "support": [
+              1,
+              31
+            ],
+            "bypass": true,
+            "raw_loss": "1/12",
+            "loss": "1/12",
+            "solve_s": 0.5978,
+            "refine_s": 0.007,
+            "flex_s": 0.0198,
+            "flex": "1/24",
+            "flex_loss": "1/12",
+            "units": [
+              100,
+              100
+            ],
+            "obstructed": false,
+            "excess": "1/60",
+            "flex_excess": "1/60"
+          },
+          {
+            "L": 12,
+            "raw": "67/1728",
+            "polished": "67/1728",
+            "support": [
+              1,
+              37
+            ],
+            "bypass": true,
+            "raw_loss": "1/12",
+            "loss": "1/12",
+            "solve_s": 0.8134,
+            "refine_s": 0.0075,
+            "flex_s": 0.0197,
+            "flex": "67/1728",
+            "flex_loss": "1/12",
+            "units": [
+              144,
+              144
+            ],
+            "obstructed": true,
+            "excess": "1/60",
+            "flex_excess": "1/60"
+          }
+        ]
+      },
+      {
+        "id": "h6d2u2",
+        "h": 6,
+        "docs": 2,
+        "variant": 2,
+        "n": 12,
+        "K": 6,
+        "reference": {
+          "mass": 12,
+          "pure": "1/6",
+          "opt": "1/8",
+          "gain": "1/24",
+          "den": 2,
+          "choices": 1617,
+          "tables": 484,
+          "support": 3
+        },
+        "active_cap": true,
+        "runs": [
+          {
+            "L": 3,
+            "raw": "1/12",
+            "polished": "1/12",
+            "support": [
+              5,
+              6
+            ],
+            "bypass": false,
+            "raw_loss": "1/6",
+            "loss": "1/6",
+            "solve_s": 0.0428,
+            "refine_s": 0.0144,
+            "flex_s": 0.0263,
+            "flex": "1/12",
+            "flex_loss": "1/6",
+            "units": [
+              1,
+              9
+            ],
+            "obstructed": true,
+            "excess": "1/24",
+            "denoms": [
+              1,
+              1
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "defender_floor": "1/6",
+            "attacker_ceiling": "1/8",
+            "missing_defense": true,
+            "missing_attack": false,
+            "flex_excess": "1/24"
+          },
+          {
+            "L": 4,
+            "raw": "7/96",
+            "polished": "0",
+            "support": [
+              5,
+              13
+            ],
+            "bypass": false,
+            "raw_loss": "5/32",
+            "loss": "1/8",
+            "solve_s": 0.0705,
+            "refine_s": 0.0146,
+            "flex_s": 0.0232,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 5,
+            "raw": "11/150",
+            "polished": "1/150",
+            "support": [
+              6,
+              15
+            ],
+            "bypass": false,
+            "raw_loss": "47/300",
+            "loss": "19/150",
+            "solve_s": 0.1028,
+            "refine_s": 0.0144,
+            "flex_s": 0.023,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": true,
+            "excess": "1/600",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 6,
+            "raw": "5/72",
+            "polished": "0",
+            "support": [
+              6,
+              15
+            ],
+            "bypass": false,
+            "raw_loss": "17/108",
+            "loss": "1/8",
+            "solve_s": 0.1448,
+            "refine_s": 0.0137,
+            "flex_s": 0.0238,
+            "flex": "0",
+            "flex_loss": "1/8",
+            "units": [
+              2,
+              2
+            ],
+            "obstructed": false,
+            "excess": "0",
+            "denoms": [
+              2,
+              2
+            ],
+            "over_cap": [
+              false,
+              false
+            ],
+            "flex_excess": "0"
+          },
+          {
+            "L": 8,
+            "raw": "15/256",
+            "polished": "15/256",
+            "support": [
+              7,
+              23
+            ],
+            "bypass": true,
+            "raw_loss": "59/384",
+            "loss": "59/384",
+            "solve_s": 0.2529,
+            "refine_s": 0.0059,
+            "flex_s": 0.0151,
+            "flex": "15/256",
+            "flex_loss": "59/384",
+            "units": [
+              64,
+              64
+            ],
+            "obstructed": false,
+            "excess": "11/384",
+            "flex_excess": "11/384"
+          },
+          {
+            "L": 10,
+            "raw": "21/400",
+            "polished": "21/400",
+            "support": [
+              8,
+              20
+            ],
+            "bypass": true,
+            "raw_loss": "61/400",
+            "loss": "61/400",
+            "solve_s": 0.3883,
+            "refine_s": 0.0052,
+            "flex_s": 0.0145,
+            "flex": "21/400",
+            "flex_loss": "61/400",
+            "units": [
+              100,
+              100
+            ],
+            "obstructed": false,
+            "excess": "11/400",
+            "flex_excess": "11/400"
+          },
+          {
+            "L": 12,
+            "raw": "73/1728",
+            "polished": "73/1728",
+            "support": [
+              8,
+              26
+            ],
+            "bypass": true,
+            "raw_loss": "127/864",
+            "loss": "127/864",
+            "solve_s": 0.5661,
+            "refine_s": 0.0056,
+            "flex_s": 0.0155,
+            "flex": "73/1728",
+            "flex_loss": "127/864",
+            "units": [
+              144,
+              144
+            ],
+            "obstructed": false,
+            "excess": "19/864",
+            "flex_excess": "19/864"
+          }
+        ]
+      }
+    ]
+  },
+  "perturbed": [
+    {
+      "h": 3,
+      "bits": 8,
+      "T": 1850,
+      "M": 7,
+      "tables": 2,
+      "opt": "68241/727975",
+      "pure": "129/925",
+      "D": "34/1295",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "1/28",
+          "polished": "0",
+          "support": [
+            2,
+            2
+          ],
+          "bypass": false,
+          "raw_loss": "1/9",
+          "loss": "2/21",
+          "solve_s": 0.0048,
+          "refine_s": 0.0011,
+          "flex_s": 0.0018,
+          "flex": "0",
+          "flex_loss": "2/21",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "301/2775",
+            "excess": "32164/2183925",
+            "certified": "457/5180"
+          },
+          "polished_original": {
+            "loss": "529/5550",
+            "excess": "6877/4367850",
+            "certified": "68/1295"
+          },
+          "flex_original": {
+            "loss": "529/5550",
+            "excess": "6877/4367850",
+            "certified": "68/1295"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "3/70",
+          "polished": "1/700",
+          "support": [
+            2,
+            2
+          ],
+          "bypass": false,
+          "raw_loss": "13/100",
+          "loss": "67/700",
+          "solve_s": 0.0125,
+          "refine_s": 0.0012,
+          "flex_s": 0.0017,
+          "flex": "0",
+          "flex_loss": "2/21",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "11739/92500",
+            "excess": "2414493/72797500",
+            "certified": "247/2590"
+          },
+          "polished_original": {
+            "loss": "17457/185000",
+            "excess": "90459/145595000",
+            "certified": "1397/25900"
+          },
+          "flex_original": {
+            "loss": "529/5550",
+            "excess": "6877/4367850",
+            "certified": "68/1295"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "1/42",
+          "polished": "0",
+          "support": [
+            2,
+            2
+          ],
+          "bypass": false,
+          "raw_loss": "1/9",
+          "loss": "2/21",
+          "solve_s": 0.0177,
+          "refine_s": 0.001,
+          "flex_s": 0.0016,
+          "flex": "0",
+          "flex_loss": "2/21",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "301/2775",
+            "excess": "32164/2183925",
+            "certified": "593/7770"
+          },
+          "polished_original": {
+            "loss": "529/5550",
+            "excess": "6877/4367850",
+            "certified": "68/1295"
+          },
+          "flex_original": {
+            "loss": "529/5550",
+            "excess": "6877/4367850",
+            "certified": "68/1295"
+          }
+        }
+      ]
+    },
+    {
+      "h": 3,
+      "bits": 40,
+      "T": 7696581394490,
+      "M": 7,
+      "tables": 2,
+      "opt": "1208925819626174046797841/12693721106122381369279015",
+      "pure": "549755813889/3848290697245",
+      "D": "34/5387606976143",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "1/28",
+          "polished": "0",
+          "support": [
+            2,
+            2
+          ],
+          "bypass": false,
+          "raw_loss": "1/9",
+          "loss": "2/21",
+          "solve_s": 0.0048,
+          "refine_s": 0.001,
+          "flex_s": 0.0016,
+          "flex": "0",
+          "flex_loss": "2/21",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "427587855247/3848290697245",
+            "excess": "201487636601583020073868/12693721106122381369279015",
+            "certified": "769658139721/21550427904572"
+          },
+          "polished_original": {
+            "loss": "2199023255569/23089744183470",
+            "excess": "28587302322397/76162326636734288215674090",
+            "certified": "68/5387606976143"
+          },
+          "flex_original": {
+            "loss": "2199023255569/23089744183470",
+            "excess": "28587302322397/76162326636734288215674090",
+            "certified": "68/5387606976143"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "3/70",
+          "polished": "1/700",
+          "support": [
+            2,
+            2
+          ],
+          "bypass": false,
+          "raw_loss": "13/100",
+          "loss": "67/700",
+          "solve_s": 0.0131,
+          "refine_s": 0.0011,
+          "flex_s": 0.0018,
+          "flex": "0",
+          "flex_loss": "2/21",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "50027779063899/384829069724500",
+            "excess": "44125792416030172144205853/1269372110612238136927901500",
+            "certified": "2308974419027/53876069761430"
+          },
+          "polished_original": {
+            "loss": "36833639530563/384829069724500",
+            "excess": "604462909573668366450261/1269372110612238136927901500",
+            "certified": "769658146249/538760697614300"
+          },
+          "flex_original": {
+            "loss": "2199023255569/23089744183470",
+            "excess": "28587302322397/76162326636734288215674090",
+            "certified": "68/5387606976143"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "1/42",
+          "polished": "0",
+          "support": [
+            2,
+            2
+          ],
+          "bypass": false,
+          "raw_loss": "1/9",
+          "loss": "2/21",
+          "solve_s": 0.0171,
+          "refine_s": 0.0011,
+          "flex_s": 0.0017,
+          "flex": "0",
+          "flex_loss": "2/21",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "427587855247/3848290697245",
+            "excess": "201487636601583020073868/12693721106122381369279015",
+            "certified": "769658139857/32325641856858"
+          },
+          "polished_original": {
+            "loss": "2199023255569/23089744183470",
+            "excess": "28587302322397/76162326636734288215674090",
+            "certified": "68/5387606976143"
+          },
+          "flex_original": {
+            "loss": "2199023255569/23089744183470",
+            "excess": "28587302322397/76162326636734288215674090",
+            "certified": "68/5387606976143"
+          }
+        }
+      ]
+    },
+    {
+      "h": 4,
+      "bits": 8,
+      "T": 1577,
+      "M": 6,
+      "tables": 50,
+      "opt": "23001488556/167666215787",
+      "pure": "259/1577",
+      "D": "103/4731",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "11/216",
+          "polished": "0",
+          "support": [
+            5,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "35/216",
+          "loss": "5/36",
+          "solve_s": 0.0149,
+          "refine_s": 0.0027,
+          "flex_s": 0.0042,
+          "flex": "0",
+          "flex_loss": "5/36",
+          "units": [
+            6,
+            6
+          ],
+          "raw_original": {
+            "loss": "4529/28386",
+            "excess": "67495267691/3017991884166",
+            "certified": "39595/340632"
+          },
+          "polished_original": {
+            "loss": "23/166",
+            "excess": "458745335/335332431574",
+            "certified": "103/1577"
+          },
+          "flex_original": {
+            "loss": "23/166",
+            "excess": "458745335/335332431574",
+            "certified": "103/1577"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "13/300",
+          "polished": "1/600",
+          "support": [
+            5,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "97/600",
+          "loss": "7/50",
+          "solve_s": 0.0393,
+          "refine_s": 0.0027,
+          "flex_s": 0.0045,
+          "flex": "0",
+          "flex_loss": "5/36",
+          "units": [
+            6,
+            6
+          ],
+          "raw_original": {
+            "loss": "12563/78850",
+            "excess": "185620352753/8383310789350",
+            "certified": "51401/473100"
+          },
+          "polished_original": {
+            "loss": "5506/39425",
+            "excess": "10359224986/4191655394675",
+            "certified": "63377/946200"
+          },
+          "flex_original": {
+            "loss": "23/166",
+            "excess": "458745335/335332431574",
+            "certified": "103/1577"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "11/288",
+          "polished": "0",
+          "support": [
+            5,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "35/216",
+          "loss": "5/36",
+          "solve_s": 0.056,
+          "refine_s": 0.0027,
+          "flex_s": 0.0046,
+          "flex": "0",
+          "flex_loss": "5/36",
+          "units": [
+            6,
+            6
+          ],
+          "raw_original": {
+            "loss": "36281/227088",
+            "excess": "545171808347/24143935073328",
+            "certified": "47011/454176"
+          },
+          "polished_original": {
+            "loss": "23/166",
+            "excess": "458745335/335332431574",
+            "certified": "103/1577"
+          },
+          "flex_original": {
+            "loss": "23/166",
+            "excess": "458745335/335332431574",
+            "certified": "103/1577"
+          }
+        }
+      ]
+    },
+    {
+      "h": 4,
+      "bits": 40,
+      "T": 6597069766697,
+      "M": 6,
+      "tables": 50,
+      "opt": "7307508186772815882643894601660399628854166028716/52614058944917401420152686171525349048950588455787",
+      "pure": "1099511627779/6597069766697",
+      "D": "103/19791209300091",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "11/216",
+          "polished": "0",
+          "support": [
+            5,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "35/216",
+          "loss": "5/36",
+          "solve_s": 0.0156,
+          "refine_s": 0.0027,
+          "flex_s": 0.0049,
+          "flex": "0",
+          "flex_loss": "5/36",
+          "units": [
+            6,
+            6
+          ],
+          "raw_original": {
+            "loss": "19241453486129/118747255800546",
+            "excess": "21922524560202140198299733580355023593612714715371/947053061008513225562748351087456282881110592204166",
+            "certified": "72567767455915/1424967069606552"
+          },
+          "polished_original": {
+            "loss": "1832519379637/13194139533394",
+            "excess": "34116851892321798507924444306281423095/105228117889834802840305372343050698097901176911574",
+            "certified": "103/6597069766697"
+          },
+          "flex_original": {
+            "loss": "1832519379637/13194139533394",
+            "excess": "34116851892321798507924444306281423095/105228117889834802840305372343050698097901176911574",
+            "certified": "103/6597069766697"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "13/300",
+          "polished": "1/600",
+          "support": [
+            5,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "97/600",
+          "loss": "7/50",
+          "solve_s": 0.0387,
+          "refine_s": 0.0034,
+          "flex_s": 0.0044,
+          "flex": "0",
+          "flex_loss": "5/36",
+          "units": [
+            6,
+            6
+          ],
+          "raw_original": {
+            "loss": "53326313947283/329853488334850",
+            "excess": "59921567131304076570017856640833575647764447002993/2630702947245870071007634308576267452447529422789350",
+            "certified": "85761906997961/1979120930009100"
+          },
+          "polished_original": {
+            "loss": "23089744183426/164926744167425",
+            "excess": "1461501637782840436777071130745509833414295982746/1315351473622935035503817154288133726223764711394675",
+            "certified": "6597069828497/3958241860018200"
+          },
+          "flex_original": {
+            "loss": "1832519379637/13194139533394",
+            "excess": "34116851892321798507924444306281423095/105228117889834802840305372343050698097901176911574",
+            "certified": "103/6597069766697"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "11/288",
+          "polished": "0",
+          "support": [
+            5,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "35/216",
+          "loss": "5/36",
+          "solve_s": 0.0571,
+          "refine_s": 0.0028,
+          "flex_s": 0.0045,
+          "flex": "0",
+          "flex_loss": "5/36",
+          "units": [
+            6,
+            6
+          ],
+          "raw_original": {
+            "loss": "153931627889081/949978046404368",
+            "excess": "175380196482007914617163669085512620949744090451547/7576424488068105804501986808699650263048884737633328",
+            "certified": "72567767463331/1899956092808736"
+          },
+          "polished_original": {
+            "loss": "1832519379637/13194139533394",
+            "excess": "34116851892321798507924444306281423095/105228117889834802840305372343050698097901176911574",
+            "certified": "103/6597069766697"
+          },
+          "flex_original": {
+            "loss": "1832519379637/13194139533394",
+            "excess": "34116851892321798507924444306281423095/105228117889834802840305372343050698097901176911574",
+            "certified": "103/6597069766697"
+          }
+        }
+      ]
+    },
+    {
+      "h": 5,
+      "bits": 8,
+      "T": 1577,
+      "M": 6,
+      "tables": 79,
+      "opt": "108676/990107",
+      "pure": "253/1577",
+      "D": "115/4731",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "1/36",
+          "polished": "0",
+          "support": [
+            6,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "29/216",
+          "loss": "1/9",
+          "solve_s": 0.024,
+          "refine_s": 0.0037,
+          "flex_s": 0.006,
+          "flex": "0",
+          "flex_loss": "1/9",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "1948/14193",
+            "excess": "4654096/169308297",
+            "certified": "7097/56772"
+          },
+          "polished_original": {
+            "loss": "538/4731",
+            "excess": "2690/679953",
+            "certified": "460/4731"
+          },
+          "flex_original": {
+            "loss": "538/4731",
+            "excess": "2690/679953",
+            "certified": "460/4731"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "7/600",
+          "polished": "1/600",
+          "support": [
+            6,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "71/600",
+          "loss": "67/600",
+          "solve_s": 0.0647,
+          "refine_s": 0.0035,
+          "flex_s": 0.0064,
+          "flex": "0",
+          "flex_loss": "1/9",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "23/190",
+            "excess": "2124021/188120330",
+            "certified": "103039/946200"
+          },
+          "polished_original": {
+            "loss": "18023/157700",
+            "excess": "8511967/1881203300",
+            "certified": "93577/946200"
+          },
+          "flex_original": {
+            "loss": "538/4731",
+            "excess": "2690/679953",
+            "certified": "460/4731"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "1/108",
+          "polished": "0",
+          "support": [
+            6,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "101/864",
+          "loss": "1/9",
+          "solve_s": 0.0925,
+          "refine_s": 0.0039,
+          "flex_s": 0.0064,
+          "flex": "0",
+          "flex_loss": "1/9",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "1479/12616",
+            "excess": "1124239/150496264",
+            "certified": "18137/170316"
+          },
+          "polished_original": {
+            "loss": "538/4731",
+            "excess": "2690/679953",
+            "certified": "460/4731"
+          },
+          "flex_original": {
+            "loss": "538/4731",
+            "excess": "2690/679953",
+            "certified": "460/4731"
+          }
+        }
+      ]
+    },
+    {
+      "h": 5,
+      "bits": 40,
+      "T": 6597069766697,
+      "M": 6,
+      "tables": 79,
+      "opt": "156379764211696821498721286274154444/1407417877908898170947469733764406913",
+      "pure": "1099511627773/6597069766697",
+      "D": "115/19791209300091",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "1/36",
+          "polished": "0",
+          "support": [
+            6,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "29/216",
+          "loss": "1/9",
+          "solve_s": 0.024,
+          "refine_s": 0.0037,
+          "flex_s": 0.0061,
+          "flex": "0",
+          "flex_loss": "1/9",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "7971459301468/59373627900273",
+            "excess": "293212057910371950893104967133831376/12666760901180083538527227603879662217",
+            "certified": "6597069772217/237494511601092"
+          },
+          "polished_original": {
+            "loss": "2199023255578/19791209300091",
+            "excess": "3840117309428017230728230/4222253633726694512842409201293220739",
+            "certified": "460/19791209300091"
+          },
+          "flex_original": {
+            "loss": "2199023255578/19791209300091",
+            "excess": "3840117309428017230728230/4222253633726694512842409201293220739",
+            "certified": "460/19791209300091"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "7/600",
+          "polished": "1/600",
+          "support": [
+            6,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "71/600",
+          "loss": "67/600",
+          "solve_s": 0.0631,
+          "refine_s": 0.0035,
+          "flex_s": 0.0059,
+          "flex": "0",
+          "flex_loss": "1/9",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "7806532557301/65970697666970",
+            "excess": "101646846751043344557168694410646389/14074178779088981709474697337644069130",
+            "certified": "46179488458879/3958241860018200"
+          },
+          "polished_original": {
+            "loss": "73667279061863/659706976669700",
+            "excess": "78189882234492340615199220366472927/140741787790889817094746973376440691300",
+            "certified": "6597069858697/3958241860018200"
+          },
+          "flex_original": {
+            "loss": "2199023255578/19791209300091",
+            "excess": "3840117309428017230728230/4222253633726694512842409201293220739",
+            "certified": "460/19791209300091"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "1/108",
+          "polished": "0",
+          "support": [
+            6,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "101/864",
+          "loss": "1/9",
+          "solve_s": 0.0886,
+          "refine_s": 0.0035,
+          "flex_s": 0.0057,
+          "flex": "0",
+          "flex_loss": "1/9",
+          "units": [
+            3,
+            3
+          ],
+          "raw_original": {
+            "loss": "12338963822841/105553116267152",
+            "excess": "130316470171412383642458875117434385/22518686046542370735159515740230510608",
+            "certified": "6597069783257/712483534803276"
+          },
+          "polished_original": {
+            "loss": "2199023255578/19791209300091",
+            "excess": "3840117309428017230728230/4222253633726694512842409201293220739",
+            "certified": "460/19791209300091"
+          },
+          "flex_original": {
+            "loss": "2199023255578/19791209300091",
+            "excess": "3840117309428017230728230/4222253633726694512842409201293220739",
+            "certified": "460/19791209300091"
+          }
+        }
+      ]
+    },
+    {
+      "h": 6,
+      "bits": 8,
+      "T": 1577,
+      "M": 6,
+      "tables": 32,
+      "opt": "1323427234/10026460341",
+      "pure": "258/1577",
+      "D": "92/4731",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "5/108",
+          "polished": "5/108",
+          "support": [
+            3,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "1/6",
+          "loss": "1/6",
+          "solve_s": 0.0293,
+          "refine_s": 0.0037,
+          "flex_s": 0.007,
+          "flex": "5/108",
+          "flex_loss": "1/6",
+          "units": [
+            1,
+            36
+          ],
+          "raw_original": {
+            "loss": "9313/56772",
+            "excess": "1285338845/40105841364",
+            "certified": "21133/170316"
+          },
+          "polished_original": {
+            "loss": "9313/56772",
+            "excess": "1285338845/40105841364",
+            "certified": "21133/170316"
+          },
+          "flex_original": {
+            "loss": "274/1577",
+            "excess": "418646408/10026460341",
+            "certified": "21133/170316"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "1/25",
+          "polished": "0",
+          "support": [
+            4,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "97/600",
+          "loss": "2/15",
+          "solve_s": 0.0793,
+          "refine_s": 0.0039,
+          "flex_s": 0.0063,
+          "flex": "0",
+          "flex_loss": "2/15",
+          "units": [
+            5,
+            5
+          ],
+          "raw_original": {
+            "loss": "2509/15770",
+            "excess": "2717781557/100264603410",
+            "certified": "13931/118275"
+          },
+          "polished_original": {
+            "loss": "1071/7885",
+            "excess": "192210073/50132301705",
+            "certified": "368/4731"
+          },
+          "flex_original": {
+            "loss": "1071/7885",
+            "excess": "192210073/50132301705",
+            "certified": "368/4731"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "5/144",
+          "polished": "1/864",
+          "support": [
+            4,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "17/108",
+          "loss": "29/216",
+          "solve_s": 0.1124,
+          "refine_s": 0.0039,
+          "flex_s": 0.0066,
+          "flex": "0",
+          "flex_loss": "2/15",
+          "units": [
+            5,
+            5
+          ],
+          "raw_original": {
+            "loss": "17585/113544",
+            "excess": "1835276773/80211682728",
+            "certified": "25549/227088"
+          },
+          "polished_original": {
+            "loss": "3451/25232",
+            "excess": "766391039/160423365456",
+            "certified": "107561/1362528"
+          },
+          "flex_original": {
+            "loss": "1071/7885",
+            "excess": "192210073/50132301705",
+            "certified": "368/4731"
+          }
+        }
+      ]
+    },
+    {
+      "h": 6,
+      "bits": 40,
+      "T": 6597069766697,
+      "M": 6,
+      "tables": 32,
+      "opt": "2923003274714310342241082986579059829304511692398/21922524560406841309652560017666341002065624440307",
+      "pure": "1099511627778/6597069766697",
+      "D": "92/19791209300091",
+      "runs": [
+        {
+          "L": 6,
+          "raw": "5/108",
+          "polished": "5/108",
+          "support": [
+            3,
+            8
+          ],
+          "bypass": false,
+          "raw_loss": "1/6",
+          "loss": "1/6",
+          "solve_s": 0.0298,
+          "refine_s": 0.0037,
+          "flex_s": 0.0066,
+          "flex": "5/108",
+          "flex_loss": "1/6",
+          "units": [
+            1,
+            36
+          ],
+          "raw_original": {
+            "loss": "39582418600033/237494511601092",
+            "excess": "8769009824076912702933185474510326547216538981665/263070294724882095715830720211996092024787493283684",
+            "certified": "32985348846733/712483534803276"
+          },
+          "polished_original": {
+            "loss": "39582418600033/237494511601092",
+            "excess": "8769009824076912702933185474510326547216538981665/263070294724882095715830720211996092024787493283684",
+            "certified": "32985348846733/712483534803276"
+          },
+          "flex_original": {
+            "loss": "1099511627794/6597069766697",
+            "excess": "730750818723937490917192321842512819314227154616/21922524560406841309652560017666341002065624440307",
+            "certified": "32985348846733/712483534803276"
+          }
+        },
+        {
+          "L": 10,
+          "raw": "1/25",
+          "polished": "0",
+          "support": [
+            4,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "97/600",
+          "loss": "2/15",
+          "solve_s": 0.0785,
+          "refine_s": 0.004,
+          "flex_s": 0.0063,
+          "flex": "0",
+          "flex_loss": "2/15",
+          "units": [
+            5,
+            5
+          ],
+          "raw_original": {
+            "loss": "10665262789453/65970697666970",
+            "excess": "6211381958713427744785526226943006852594782341363/219225245604068413096525600176663410020656244403070",
+            "certified": "19791209309291/494780232502275"
+          },
+          "polished_original": {
+            "loss": "4398046511151/32985348833485",
+            "excess": "98362871689965467633120220472244447791/109612622802034206548262800088331705010328122201535",
+            "certified": "368/19791209300091"
+          },
+          "flex_original": {
+            "loss": "4398046511151/32985348833485",
+            "excess": "98362871689965467633120220472244447791/109612622802034206548262800088331705010328122201535",
+            "certified": "368/19791209300091"
+          }
+        },
+        {
+          "L": 12,
+          "raw": "5/144",
+          "polished": "1/864",
+          "support": [
+            4,
+            7
+          ],
+          "bypass": false,
+          "raw_loss": "17/108",
+          "loss": "29/216",
+          "solve_s": 0.1114,
+          "refine_s": 0.0038,
+          "flex_s": 0.0064,
+          "flex": "0",
+          "flex_loss": "2/15",
+          "units": [
+            5,
+            5
+          ],
+          "raw_original": {
+            "loss": "74766790688945/474989023202184",
+            "excess": "12666347523630417911462999148774328463093537984713/526140589449764191431661440423992184049574986567368",
+            "certified": "32985348851149/949978046404368"
+          },
+          "polished_original": {
+            "loss": "42514449607793/316659348801456",
+            "excess": "108259380650623467453706723997760971222207432531/116920130988836486984813653427553818677683330348304",
+            "certified": "6597069872681/5699868278426208"
+          },
+          "flex_original": {
+            "loss": "4398046511151/32985348833485",
+            "excess": "98362871689965467633120220472244447791/109612622802034206548262800088331705010328122201535",
+            "certified": "368/19791209300091"
+          }
+        }
+      ]
+    }
+  ],
+  "medium": [
+    {
+      "h": 3,
+      "docs": 8,
+      "variant": 1,
+      "n": 24,
+      "K": 8,
+      "runs": [
+        {
+          "L": 4,
+          "raw": "5/448",
+          "polished": "5/448",
+          "support": [
+            5,
+            13
+          ],
+          "bypass": false,
+          "raw_loss": "1/14",
+          "loss": "1/14",
+          "solve_s": 0.1085,
+          "refine_s": 0.0208,
+          "flex_s": 0.0403,
+          "flex": "5/448",
+          "flex_loss": "1/14",
+          "units": [
+            1,
+            16
+          ],
+          "peak_entries": 580,
+          "peak_pending": 4,
+          "positive_lower": true
+        },
+        {
+          "L": 6,
+          "raw": "1/168",
+          "polished": "1/168",
+          "support": [
+            5,
+            29
+          ],
+          "bypass": true,
+          "raw_loss": "1/14",
+          "loss": "1/14",
+          "solve_s": 0.2457,
+          "refine_s": 0.0079,
+          "flex_s": 0.024,
+          "flex": "1/168",
+          "flex_loss": "1/14",
+          "units": [
+            36,
+            36
+          ],
+          "peak_entries": 764,
+          "peak_pending": 4,
+          "positive_lower": true
+        },
+        {
+          "L": 8,
+          "raw": "1/224",
+          "polished": "1/224",
+          "support": [
+            8,
+            31
+          ],
+          "bypass": true,
+          "raw_loss": "131/1792",
+          "loss": "131/1792",
+          "solve_s": 0.4658,
+          "refine_s": 0.0102,
+          "flex_s": 0.0309,
+          "flex": "1/224",
+          "flex_loss": "131/1792",
+          "units": [
+            64,
+            64
+          ],
+          "peak_entries": 804,
+          "peak_pending": 4,
+          "positive_lower": true
+        }
+      ]
+    },
+    {
+      "h": 4,
+      "docs": 4,
+      "variant": 2,
+      "n": 24,
+      "K": 8,
+      "runs": [
+        {
+          "L": 4,
+          "raw": "3/64",
+          "polished": "1/24",
+          "support": [
+            6,
+            14
+          ],
+          "bypass": false,
+          "raw_loss": "15/128",
+          "loss": "11/96",
+          "solve_s": 0.2322,
+          "refine_s": 0.0399,
+          "flex_s": 0.063,
+          "flex": "1/24",
+          "flex_loss": "11/96",
+          "units": [
+            4,
+            4
+          ],
+          "peak_entries": 902,
+          "peak_pending": 4,
+          "positive_lower": true
+        },
+        {
+          "L": 6,
+          "raw": "31/864",
+          "polished": "31/864",
+          "support": [
+            9,
+            33
+          ],
+          "bypass": true,
+          "raw_loss": "95/864",
+          "loss": "95/864",
+          "solve_s": 0.5832,
+          "refine_s": 0.0196,
+          "flex_s": 0.0599,
+          "flex": "31/864",
+          "flex_loss": "95/864",
+          "units": [
+            36,
+            36
+          ],
+          "peak_entries": 1009,
+          "peak_pending": 4,
+          "positive_lower": true
+        },
+        {
+          "L": 8,
+          "raw": "11/384",
+          "polished": "11/384",
+          "support": [
+            12,
+            44
+          ],
+          "bypass": true,
+          "raw_loss": "163/1536",
+          "loss": "163/1536",
+          "solve_s": 0.9014,
+          "refine_s": 0.0175,
+          "flex_s": 0.0541,
+          "flex": "11/384",
+          "flex_loss": "163/1536",
+          "units": [
+            64,
+            64
+          ],
+          "peak_entries": 985,
+          "peak_pending": 4,
+          "positive_lower": true
+        }
+      ]
+    },
+    {
+      "h": 5,
+      "docs": 4,
+      "variant": 0,
+      "n": 24,
+      "K": 12,
+      "runs": [
+        {
+          "L": 4,
+          "raw": "5/96",
+          "polished": "19/384",
+          "support": [
+            9,
+            16
+          ],
+          "bypass": false,
+          "raw_loss": "11/128",
+          "loss": "1/12",
+          "solve_s": 0.302,
+          "refine_s": 0.0508,
+          "flex_s": 0.0993,
+          "flex": "19/384",
+          "flex_loss": "1/12",
+          "units": [
+            2,
+            16
+          ],
+          "peak_entries": 1409,
+          "peak_pending": 6,
+          "positive_lower": true
+        },
+        {
+          "L": 6,
+          "raw": "35/864",
+          "polished": "35/864",
+          "support": [
+            13,
+            36
+          ],
+          "bypass": true,
+          "raw_loss": "35/432",
+          "loss": "35/432",
+          "solve_s": 0.5904,
+          "refine_s": 0.0162,
+          "flex_s": 0.0494,
+          "flex": "35/864",
+          "flex_loss": "35/432",
+          "units": [
+            36,
+            36
+          ],
+          "peak_entries": 1544,
+          "peak_pending": 6,
+          "positive_lower": true
+        },
+        {
+          "L": 8,
+          "raw": "15/512",
+          "polished": "15/512",
+          "support": [
+            15,
+            62
+          ],
+          "bypass": true,
+          "raw_loss": "19/256",
+          "loss": "19/256",
+          "solve_s": 1.0931,
+          "refine_s": 0.0205,
+          "flex_s": 0.062,
+          "flex": "15/512",
+          "flex_loss": "19/256",
+          "units": [
+            64,
+            64
+          ],
+          "peak_entries": 1478,
+          "peak_pending": 6,
+          "positive_lower": true
+        }
+      ]
+    },
+    {
+      "h": 6,
+      "docs": 4,
+      "variant": 1,
+      "n": 24,
+      "K": 12,
+      "runs": [
+        {
+          "L": 4,
+          "raw": "5/128",
+          "polished": "5/128",
+          "support": [
+            8,
+            16
+          ],
+          "bypass": false,
+          "raw_loss": "17/128",
+          "loss": "17/128",
+          "solve_s": 0.5445,
+          "refine_s": 0.1026,
+          "flex_s": 0.197,
+          "flex": "5/128",
+          "flex_loss": "17/128",
+          "units": [
+            16,
+            16
+          ],
+          "peak_entries": 2911,
+          "peak_pending": 8,
+          "positive_lower": true
+        },
+        {
+          "L": 6,
+          "raw": "31/864",
+          "polished": "31/864",
+          "support": [
+            12,
+            36
+          ],
+          "bypass": true,
+          "raw_loss": "113/864",
+          "loss": "113/864",
+          "solve_s": 1.2617,
+          "refine_s": 0.0423,
+          "flex_s": 0.1228,
+          "flex": "31/864",
+          "flex_loss": "113/864",
+          "units": [
+            36,
+            36
+          ],
+          "peak_entries": 3302,
+          "peak_pending": 8,
+          "positive_lower": true
+        },
+        {
+          "L": 8,
+          "raw": "15/512",
+          "polished": "15/512",
+          "support": [
+            16,
+            61
+          ],
+          "bypass": true,
+          "raw_loss": "33/256",
+          "loss": "33/256",
+          "solve_s": 2.2745,
+          "refine_s": 0.0407,
+          "flex_s": 0.1336,
+          "flex": "15/512",
+          "flex_loss": "33/256",
+          "units": [
+            64,
+            64
+          ],
+          "peak_entries": 3057,
+          "peak_pending": 8,
+          "positive_lower": true
+        }
+      ]
+    },
+    {
+      "h": 6,
+      "docs": 5,
+      "variant": 1,
+      "n": 30,
+      "K": 15,
+      "runs": [
+        {
+          "L": 4,
+          "raw": "19/480",
+          "polished": "1/40",
+          "support": [
+            12,
+            16
+          ],
+          "bypass": false,
+          "raw_loss": "11/96",
+          "loss": "11/96",
+          "solve_s": 1.3092,
+          "refine_s": 0.2913,
+          "flex_s": 0.5748,
+          "flex": "671/27360",
+          "flex_loss": "11/96",
+          "units": [
+            16,
+            57
+          ],
+          "peak_entries": 8874,
+          "peak_pending": 8,
+          "positive_lower": true
+        },
+        {
+          "L": 6,
+          "raw": "13/540",
+          "polished": "13/540",
+          "support": [
+            12,
+            36
+          ],
+          "bypass": true,
+          "raw_loss": "119/1080",
+          "loss": "119/1080",
+          "solve_s": 3.1591,
+          "refine_s": 0.097,
+          "flex_s": 0.2953,
+          "flex": "13/540",
+          "flex_loss": "119/1080",
+          "units": [
+            36,
+            36
+          ],
+          "peak_entries": 8558,
+          "peak_pending": 8,
+          "positive_lower": true
+        },
+        {
+          "L": 8,
+          "raw": "1/48",
+          "polished": "1/48",
+          "support": [
+            18,
+            64
+          ],
+          "bypass": true,
+          "raw_loss": "53/480",
+          "loss": "53/480",
+          "solve_s": 6.1145,
+          "refine_s": 0.108,
+          "flex_s": 0.3293,
+          "flex": "1/48",
+          "flex_loss": "53/480",
+          "units": [
+            64,
+            64
+          ],
+          "peak_entries": 9174,
+          "peak_pending": 8,
+          "positive_lower": true
+        }
+      ]
+    }
+  ],
+  "cap_example": {
+    "optimum": "165/1742",
+    "runs": [
+      {
+        "L": 4,
+        "raw": "77/1248",
+        "polished": "17/2496",
+        "support": [
+          2,
+          2
+        ],
+        "bypass": false,
+        "raw_loss": "77/624",
+        "loss": "121/1248",
+        "solve_s": 0.0104,
+        "refine_s": 0.0024,
+        "flex_s": 0.0044,
+        "flex": "17/2496",
+        "flex_loss": "121/1248",
+        "units": [
+          16,
+          16
+        ]
+      },
+      {
+        "L": 6,
+        "raw": "55/936",
+        "polished": "1/468",
+        "support": [
+          2,
+          2
+        ],
+        "bypass": false,
+        "raw_loss": "121/936",
+        "loss": "5/52",
+        "solve_s": 0.0195,
+        "refine_s": 0.0025,
+        "flex_s": 0.0041,
+        "flex": "0",
+        "flex_loss": "165/1742",
+        "units": [
+          67,
+          67
+        ]
+      }
+    ]
+  },
+  "cost_bits": [
+    {
+      "bits": 9,
+      "peak": 2103,
+      "gap": "5/144",
+      "train_gap_s": [
+        0.2667,
+        0.2591,
+        0.26
+      ]
+    },
+    {
+      "bits": 129,
+      "peak": 2103,
+      "gap": "5/144",
+      "train_gap_s": [
+        0.2682,
+        0.2671,
+        0.268
+      ]
+    },
+    {
+      "bits": 513,
+      "peak": 2103,
+      "gap": "5/144",
+      "train_gap_s": [
+        0.273,
+        0.2781,
+        0.2703
+      ]
+    },
+    {
+      "bits": 2049,
+      "peak": 2103,
+      "gap": "5/144",
+      "train_gap_s": [
+        0.2845,
+        0.2829,
+        0.2796
+      ]
+    }
+  ]
+}

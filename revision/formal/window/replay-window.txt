@@ -1,0 +1,34 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Deletion.lean sha256=37097c66580e3ce29358d41a5ecd6579be72b6d39c53e46353d15782c32619cd
+'Window.signature_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Deletion
+Prefix.lean sha256=65df6055937350bb84a7059f2eb5dbba277c8c91a6dfe898632882bd2a573246
+'Window.entries_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Prefix
+Scan.lean sha256=f6b0d1ecf552dee60c5f3b659b1e92f4e70be83bb6753ccbba86273198194edb
+'Window.success_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.error_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Scan
+Needed.lean sha256=e473033df8f92fc17ee3407a87039551b1d19a455735a06f5357ab87b21f1d0e
+'Window.required_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.asked_exact' depends on axioms: [propext, Quot.sound]
+replaying Needed
+Policy.lean sha256=326156de6a49b659e68b555932786e43fe432b88d65a017e91f7e8e2dd45ecd9
+'Window.run_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.strategy_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.indistinguishable' depends on axioms: [propext]
+replaying Policy
+Optimal.lean sha256=4ee4ca868b9a343b89d0974a7dcdc425c7fbfb2f614eee141b266e09ef26952e
+'Window.independent_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.independent_locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.must_ask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.instance_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.product_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Optimal
+Positions.lean sha256=126cce1d8b627faa717ad81062310c32ff8198118a8ce45173970be7847f3b55
+'Window.valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.decoder_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Positions
+PASS modules=7 axiom_reports=18

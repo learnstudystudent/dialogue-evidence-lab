@@ -1,0 +1,455 @@
+{
+  "q15_compact": {
+    "alternatives_checked": 207,
+    "budgets": {
+      "0": {
+        "all_disputed": {
+          "questions": 80,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 12,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 49,
+          "wrong_behavior": 2,
+          "wrong_table": 6
+        },
+        "multi_round": 2,
+        "no_question": 53,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 12,
+          "wrong_table": 16
+        },
+        "one_certificate": {
+          "questions": 49,
+          "wrong_behavior": 2,
+          "wrong_table": 7
+        },
+        "recompute": {
+          "questions": 51,
+          "wrong_behavior": 0,
+          "wrong_table": 5
+        },
+        "uniform_expected": {
+          "questions": 49.0,
+          "wrong_behavior": 3.0,
+          "wrong_table": 7.0
+        }
+      },
+      "1": {
+        "all_disputed": {
+          "questions": 80,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 13,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 51,
+          "wrong_behavior": 2,
+          "wrong_table": 5
+        },
+        "multi_round": 2,
+        "no_question": 52,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 13,
+          "wrong_table": 16
+        },
+        "one_certificate": {
+          "questions": 51,
+          "wrong_behavior": 2,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 4
+        },
+        "uniform_expected": {
+          "questions": 51.0,
+          "wrong_behavior": 3.0,
+          "wrong_table": 6.0
+        }
+      },
+      "2": {
+        "all_disputed": {
+          "questions": 80,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 13,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 51,
+          "wrong_behavior": 2,
+          "wrong_table": 5
+        },
+        "multi_round": 2,
+        "no_question": 52,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 13,
+          "wrong_table": 16
+        },
+        "one_certificate": {
+          "questions": 51,
+          "wrong_behavior": 2,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 4
+        },
+        "uniform_expected": {
+          "questions": 51.0,
+          "wrong_behavior": 3.0,
+          "wrong_table": 6.0
+        }
+      },
+      "all": {
+        "all_disputed": {
+          "questions": 80,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 13,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 51,
+          "wrong_behavior": 2,
+          "wrong_table": 5
+        },
+        "multi_round": 2,
+        "no_question": 52,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 13,
+          "wrong_table": 16
+        },
+        "one_certificate": {
+          "questions": 51,
+          "wrong_behavior": 2,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 4
+        },
+        "uniform_expected": {
+          "questions": 51.0,
+          "wrong_behavior": 3.0,
+          "wrong_table": 6.0
+        }
+      }
+    },
+    "in_product": 93,
+    "n": 93
+  },
+  "q40": {
+    "alternatives_checked": 211,
+    "budgets": {
+      "0": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 5,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 4
+        },
+        "multi_round": 0,
+        "no_question": 55,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 3,
+          "wrong_table": 11
+        },
+        "one_certificate": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 52.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.0
+        }
+      },
+      "1": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 5,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 4
+        },
+        "multi_round": 0,
+        "no_question": 54,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 3,
+          "wrong_table": 11
+        },
+        "one_certificate": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 53.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.0
+        }
+      },
+      "2": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 5,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 4
+        },
+        "multi_round": 0,
+        "no_question": 54,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 3,
+          "wrong_table": 11
+        },
+        "one_certificate": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 53.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.0
+        }
+      },
+      "all": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 5,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 4
+        },
+        "multi_round": 0,
+        "no_question": 54,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 3,
+          "wrong_table": 11
+        },
+        "one_certificate": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 53,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 53.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.0
+        }
+      }
+    },
+    "in_product": 96,
+    "n": 96
+  },
+  "q40_compact": {
+    "alternatives_checked": 211,
+    "budgets": {
+      "0": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 0,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 50,
+          "wrong_behavior": 0,
+          "wrong_table": 5
+        },
+        "multi_round": 0,
+        "no_question": 55,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "one_certificate": {
+          "questions": 50,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 50,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 50.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.5
+        }
+      },
+      "1": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 0,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 5
+        },
+        "multi_round": 0,
+        "no_question": 54,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "one_certificate": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 52.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.5
+        }
+      },
+      "2": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 0,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 5
+        },
+        "multi_round": 0,
+        "no_question": 54,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "one_certificate": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 52.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.5
+        }
+      },
+      "all": {
+        "all_disputed": {
+          "questions": 81,
+          "wrong_behavior": 0,
+          "wrong_table": 0
+        },
+        "corrected_answers": 0,
+        "covered_errors": 0,
+        "most_disagreement": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 5
+        },
+        "multi_round": 0,
+        "no_question": 54,
+        "none": {
+          "questions": 0,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "one_certificate": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "recompute": {
+          "questions": 52,
+          "wrong_behavior": 0,
+          "wrong_table": 6
+        },
+        "uniform_expected": {
+          "questions": 52.0,
+          "wrong_behavior": 0.0,
+          "wrong_table": 5.5
+        }
+      }
+    },
+    "in_product": 96,
+    "n": 96
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "examples": [
+    {
+      "family": "star",
+      "m": 2,
+      "assignments": 256,
+      "raw": 2,
+      "h": 2,
+      "kappa": 2,
+      "tails": 3,
+      "heads": 3
+    },
+    {
+      "family": "star",
+      "m": 3,
+      "assignments": 1024,
+      "raw": 2,
+      "h": 2,
+      "kappa": 2,
+      "tails": 4,
+      "heads": 4
+    },
+    {
+      "family": "hub",
+      "m": 2,
+      "assignments": 5632,
+      "raw": 1,
+      "h": 4,
+      "kappa": 3,
+      "tails": 4,
+      "heads": 4,
+      "true_cut": 6,
+      "exact_k_only": 5,
+      "shortest_only": 2
+    },
+    {
+      "family": "hub",
+      "m": 3,
+      "assignments": 37888,
+      "raw": 1,
+      "h": 5,
+      "kappa": 3,
+      "tails": 5,
+      "heads": 5,
+      "true_cut": 8,
+      "exact_k_only": 7,
+      "shortest_only": 2
+    }
+  ],
+  "hardness_graphs": 1099,
+  "exhaustive": {
+    "graph_budgets": 59849,
+    "directions": 119698,
+    "covers": 641466,
+    "raw_min_cover_failures": 31,
+    "strict_vs_both_ends": 1,
+    "strict_vs_closure": 0,
+    "reverse_improves": 45
+  }
+}

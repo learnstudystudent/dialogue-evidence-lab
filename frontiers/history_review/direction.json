@@ -1,0 +1,174 @@
+{
+  "train": {
+    "counts": {
+      "agents": 24603,
+      "dialogues": 3474,
+      "excluded_empty": 0,
+      "excluded_first_agent": 3474,
+      "excluded_not_after_user": 1797,
+      "user_prefixes": 23399
+    },
+    "disjoint": {
+      "capped_by_B_words": {
+        "B": 323,
+        "F": 823,
+        "F_gain_over_W": 211,
+        "F_loss_to_W": 73,
+        "L": 298,
+        "W": 685
+      },
+      "ten_spans": {
+        "B": 323,
+        "F": 842,
+        "F_gain_over_W": 209,
+        "F_loss_to_W": 69,
+        "L": 313,
+        "W": 702
+      },
+      "turns": 4230
+    },
+    "intersect": {
+      "capped_by_B_words": {
+        "B": 1483,
+        "F": 4133,
+        "F_gain_over_W": 1317,
+        "F_loss_to_W": 673,
+        "L": 2102,
+        "W": 3489
+      },
+      "ten_spans": {
+        "B": 1483,
+        "F": 4269,
+        "F_gain_over_W": 1326,
+        "F_loss_to_W": 664,
+        "L": 2172,
+        "W": 3607
+      },
+      "turns": 15102
+    },
+    "main": {
+      "capped_by_B_words": {
+        "B": 1806,
+        "F": 4956,
+        "F_gain_over_W": 1528,
+        "F_loss_to_W": 746,
+        "L": 2400,
+        "W": 4174
+      },
+      "ten_spans": {
+        "B": 1806,
+        "F": 5111,
+        "F_gain_over_W": 1535,
+        "F_loss_to_W": 733,
+        "L": 2485,
+        "W": 4309
+      },
+      "turns": 19332
+    },
+    "no_previous_source": {
+      "capped_by_B_words": {
+        "B": 0,
+        "F": 0,
+        "F_gain_over_W": 0,
+        "F_loss_to_W": 0,
+        "L": 0,
+        "W": 0
+      },
+      "ten_spans": {
+        "B": 0,
+        "F": 0,
+        "F_gain_over_W": 0,
+        "F_loss_to_W": 0,
+        "L": 0,
+        "W": 0
+      },
+      "turns": 0
+    }
+  },
+  "validation": {
+    "counts": {
+      "agents": 4699,
+      "dialogues": 661,
+      "excluded_empty": 0,
+      "excluded_first_agent": 661,
+      "excluded_not_after_user": 272,
+      "user_prefixes": 4496
+    },
+    "disjoint": {
+      "capped_by_B_words": {
+        "B": 66,
+        "F": 167,
+        "F_gain_over_W": 55,
+        "F_loss_to_W": 20,
+        "L": 64,
+        "W": 132
+      },
+      "ten_spans": {
+        "B": 66,
+        "F": 171,
+        "F_gain_over_W": 54,
+        "F_loss_to_W": 20,
+        "L": 65,
+        "W": 137
+      },
+      "turns": 898
+    },
+    "intersect": {
+      "capped_by_B_words": {
+        "B": 244,
+        "F": 770,
+        "F_gain_over_W": 253,
+        "F_loss_to_W": 136,
+        "L": 385,
+        "W": 653
+      },
+      "ten_spans": {
+        "B": 244,
+        "F": 792,
+        "F_gain_over_W": 252,
+        "F_loss_to_W": 133,
+        "L": 393,
+        "W": 673
+      },
+      "turns": 2868
+    },
+    "main": {
+      "capped_by_B_words": {
+        "B": 310,
+        "F": 937,
+        "F_gain_over_W": 308,
+        "F_loss_to_W": 156,
+        "L": 449,
+        "W": 785
+      },
+      "ten_spans": {
+        "B": 310,
+        "F": 963,
+        "F_gain_over_W": 306,
+        "F_loss_to_W": 153,
+        "L": 458,
+        "W": 810
+      },
+      "turns": 3766
+    },
+    "no_previous_source": {
+      "capped_by_B_words": {
+        "B": 0,
+        "F": 0,
+        "F_gain_over_W": 0,
+        "F_loss_to_W": 0,
+        "L": 0,
+        "W": 0
+      },
+      "ten_spans": {
+        "B": 0,
+        "F": 0,
+        "F_gain_over_W": 0,
+        "F_loss_to_W": 0,
+        "L": 0,
+        "W": 0
+      },
+      "turns": 0
+    }
+  }
+}

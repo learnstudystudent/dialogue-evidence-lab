@@ -1,0 +1,49 @@
+{
+  "python": "3.12.7",
+  "input_sha256": "9890142004e699a5ec19ba3894fe20de2204075e3be905b49beccb3fe2862e45",
+  "n": 48,
+  "batch": 8,
+  "model": "qwen",
+  "code_sha256": {
+    "stimuli.py": "e903058646bb87c2232108b76dcd9232ccdd5a4ffeb3fdf69de0467dfb8fac9c",
+    "predict.py": "446e89435ea2b1aed6a22beac65e4aeacc9da8d698da557a1c562b7211b99135",
+    "fetch_qwen.py": "af6be6155b9ba08f23fd93fac12a588b2bbdf6b8606f606012989a884a19b0e9"
+  },
+  "torch": "2.9.0+cu128",
+  "transformers": "5.4.0",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "sha256": {
+    "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+    "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+  },
+  "dtype": "float32",
+  "generation": {
+    "max_new_tokens": 16,
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.4.0"
+  },
+  "prompt_examples": 3,
+  "label_token_ids": {
+    "D": 35,
+    "F": 37,
+    "?": 30
+  },
+  "runtime_seconds_including_load": 13.752,
+  "predictions_sha256": "1a3759e94fc4838b8e8d4a69a1152b2a8542a4ba5e858fdd028b6acafc7f91f7"
+}

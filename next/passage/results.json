@@ -1,0 +1,1521 @@
+{
+  "precommitted": {
+    "passage/PROTOCOL.md": "e85fa9e97b2dcd850d9cc839c88fce08c643211ef3f7cd79988a807dc8a3bb46",
+    "fresh/inputs.py": "7b92e1c3bb732e30178960e5dbc90fd1393da1e4ae8b7fafba664607b1967113",
+    "fresh/predict.py": "582f26c40ed93b2213d4d73aa2c5c0e651dae1f0ce09a9339f7849e1396b140a",
+    "fresh/experiment.py": "0811b78f164af2144c0b04c526dbe5bbd659dd624c10f133dc8c8a5de7669257",
+    "fresh/lock.json": "2a7065972b656f5fecd981f6c8be63ea58b9d79338c73a3e7a323e33de3e27ce",
+    "fresh/results.json": "187d30fc8d13353015ec5613c32c6dd11a4c9e2af1c1d883cd187ab0ac934b5f"
+  },
+  "checks": {
+    "common_groups": 105999,
+    "different_XG_scores": 0,
+    "prediction_sha256": "39a4c3daed3c631c860874aa3eefdaa76a32f53c2ed1b95344232ea39cd158a4"
+  },
+  "results": {
+    "static.ten": {
+      "n": 399,
+      "dialogs": 86,
+      "cap_word_sum": null,
+      "hits": {
+        "X.D": 21,
+        "X.I": 22,
+        "X.G": 22,
+        "O.D": 13,
+        "F": 18,
+        "B5": 20,
+        "P.XG": 36,
+        "P.XI": 39,
+        "P.OG": 27,
+        "P.OI": 27,
+        "Oonly.G": 26,
+        "P.Bmax": 31,
+        "P.Bsum": 28,
+        "Full.XG": 36,
+        "Full.XI": 39,
+        "Full.OG": 26,
+        "All.Bmax": 16,
+        "All.Bsum": 29
+      },
+      "word_sum": {
+        "X.D": 85433,
+        "X.I": 86600,
+        "X.G": 87831,
+        "O.D": 84705,
+        "F": 87392,
+        "B5": 84965,
+        "P.XG": 87543,
+        "P.XI": 87700,
+        "P.OG": 88918,
+        "P.OI": 87971,
+        "Oonly.G": 88024,
+        "P.Bmax": 94988,
+        "P.Bsum": 91694,
+        "Full.XG": 87523,
+        "Full.XI": 87499,
+        "Full.OG": 88590,
+        "All.Bmax": 134955,
+        "All.Bsum": 99545
+      },
+      "sentence_sum": {
+        "X.D": 3990,
+        "X.I": 3990,
+        "X.G": 3990,
+        "O.D": 3990,
+        "F": 3990,
+        "B5": 3990,
+        "P.XG": 3878,
+        "P.XI": 3885,
+        "P.OG": 3885,
+        "P.OI": 3888,
+        "Oonly.G": 3842,
+        "P.Bmax": 3869,
+        "P.Bsum": 3953,
+        "Full.XG": 3882,
+        "Full.XI": 3885,
+        "Full.OG": 3884,
+        "All.Bmax": 3990,
+        "All.Bsum": 3990
+      },
+      "reachable": {
+        "catalog_budget": 73,
+        "O_old": 42,
+        "X_old": 54,
+        "O_touched": 47,
+        "X_touched": 58
+      },
+      "extra_vs_old_pool": {
+        "P.XG": {
+          "any_extra": 83,
+          "sentences": 125,
+          "hits_needing_extra": 3
+        },
+        "P.XI": {
+          "any_extra": 85,
+          "sentences": 131,
+          "hits_needing_extra": 3
+        },
+        "P.OG": {
+          "any_extra": 81,
+          "sentences": 138,
+          "hits_needing_extra": 3
+        },
+        "P.OI": {
+          "any_extra": 81,
+          "sentences": 140,
+          "hits_needing_extra": 3
+        },
+        "Oonly.G": {
+          "any_extra": 89,
+          "sentences": 152,
+          "hits_needing_extra": 3
+        },
+        "P.Bmax": {
+          "any_extra": 50,
+          "sentences": 68,
+          "hits_needing_extra": 0
+        },
+        "P.Bsum": {
+          "any_extra": 70,
+          "sentences": 118,
+          "hits_needing_extra": 1
+        },
+        "Full.XG": {
+          "any_extra": 93,
+          "sentences": 146,
+          "hits_needing_extra": 3
+        },
+        "Full.XI": {
+          "any_extra": 89,
+          "sentences": 138,
+          "hits_needing_extra": 3
+        },
+        "Full.OG": {
+          "any_extra": 96,
+          "sentences": 168,
+          "hits_needing_extra": 3
+        },
+        "All.Bmax": {
+          "any_extra": 399,
+          "sentences": 3127,
+          "hits_needing_extra": 0
+        },
+        "All.Bsum": {
+          "any_extra": 301,
+          "sentences": 1011,
+          "hits_needing_extra": 3
+        }
+      },
+      "comparisons": {
+        "P.XG-X.D": {
+          "win": 16,
+          "loss": 1,
+          "net": 15,
+          "pp": 3.759398,
+          "ci_dialog": [
+            1.804124,
+            5.822785
+          ]
+        },
+        "P.XG-X.I": {
+          "win": 16,
+          "loss": 2,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.526718,
+            5.665025
+          ]
+        },
+        "P.XG-X.G": {
+          "win": 16,
+          "loss": 2,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.522843,
+            5.665025
+          ]
+        },
+        "P.XG-O.D": {
+          "win": 23,
+          "loss": 0,
+          "net": 23,
+          "pp": 5.764411,
+          "ci_dialog": [
+            3.456577,
+            8.270677
+          ]
+        },
+        "P.XG-F": {
+          "win": 22,
+          "loss": 4,
+          "net": 18,
+          "pp": 4.511278,
+          "ci_dialog": [
+            2.307692,
+            6.896552
+          ]
+        },
+        "P.XG-B5": {
+          "win": 20,
+          "loss": 4,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            1.99005,
+            6.234414
+          ]
+        },
+        "P.XG-P.XI": {
+          "win": 3,
+          "loss": 6,
+          "net": -3,
+          "pp": -0.75188,
+          "ci_dialog": [
+            -2.061856,
+            0.507614
+          ]
+        },
+        "P.XG-P.OG": {
+          "win": 11,
+          "loss": 2,
+          "net": 9,
+          "pp": 2.255639,
+          "ci_dialog": [
+            0.498753,
+            4.228954
+          ]
+        },
+        "P.XG-P.OI": {
+          "win": 9,
+          "loss": 0,
+          "net": 9,
+          "pp": 2.255639,
+          "ci_dialog": [
+            0.990099,
+            3.759398
+          ]
+        },
+        "P.XG-Oonly.G": {
+          "win": 12,
+          "loss": 2,
+          "net": 10,
+          "pp": 2.506266,
+          "ci_dialog": [
+            0.742574,
+            4.522881
+          ]
+        },
+        "P.XG-P.Bmax": {
+          "win": 12,
+          "loss": 7,
+          "net": 5,
+          "pp": 1.253133,
+          "ci_dialog": [
+            -0.761421,
+            3.448276
+          ]
+        },
+        "P.XG-P.Bsum": {
+          "win": 13,
+          "loss": 5,
+          "net": 8,
+          "pp": 2.005013,
+          "ci_dialog": [
+            0.240964,
+            4.020101
+          ]
+        },
+        "P.XG-Full.XG": {
+          "win": 0,
+          "loss": 0,
+          "net": 0,
+          "pp": 0.0,
+          "ci_dialog": [
+            0.0,
+            0.0
+          ]
+        },
+        "P.XG-Full.XI": {
+          "win": 3,
+          "loss": 6,
+          "net": -3,
+          "pp": -0.75188,
+          "ci_dialog": [
+            -2.061856,
+            0.507614
+          ]
+        },
+        "P.XG-Full.OG": {
+          "win": 12,
+          "loss": 2,
+          "net": 10,
+          "pp": 2.506266,
+          "ci_dialog": [
+            0.966125,
+            4.404336
+          ]
+        },
+        "P.XG-All.Bmax": {
+          "win": 22,
+          "loss": 2,
+          "net": 20,
+          "pp": 5.012531,
+          "ci_dialog": [
+            2.689487,
+            7.575758
+          ]
+        },
+        "P.XG-All.Bsum": {
+          "win": 14,
+          "loss": 7,
+          "net": 7,
+          "pp": 1.754386,
+          "ci_dialog": [
+            -0.246914,
+            3.778338
+          ]
+        },
+        "Full.XG-Full.XI": {
+          "win": 3,
+          "loss": 6,
+          "net": -3,
+          "pp": -0.75188,
+          "ci_dialog": [
+            -2.061856,
+            0.507614
+          ]
+        },
+        "Full.XG-Full.OG": {
+          "win": 12,
+          "loss": 2,
+          "net": 10,
+          "pp": 2.506266,
+          "ci_dialog": [
+            0.966125,
+            4.404336
+          ]
+        },
+        "P.XI-X.I": {
+          "win": 18,
+          "loss": 1,
+          "net": 17,
+          "pp": 4.260652,
+          "ci_dialog": [
+            2.227585,
+            6.5
+          ]
+        },
+        "P.OG-O.D": {
+          "win": 15,
+          "loss": 1,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.488834,
+            5.778894
+          ]
+        },
+        "Oonly.G-O.D": {
+          "win": 14,
+          "loss": 1,
+          "net": 13,
+          "pp": 3.258145,
+          "ci_dialog": [
+            1.262547,
+            5.502392
+          ]
+        },
+        "P.Bmax-All.Bmax": {
+          "win": 15,
+          "loss": 0,
+          "net": 15,
+          "pp": 3.759398,
+          "ci_dialog": [
+            2.01005,
+            5.693069
+          ]
+        },
+        "P.Bsum-All.Bsum": {
+          "win": 1,
+          "loss": 2,
+          "net": -1,
+          "pp": -0.250627,
+          "ci_dialog": [
+            -1.210727,
+            0.510237
+          ]
+        }
+      }
+    },
+    "static.F": {
+      "n": 399,
+      "dialogs": 86,
+      "cap_word_sum": 87392,
+      "hits": {
+        "X.D": 17,
+        "X.I": 20,
+        "X.G": 18,
+        "O.D": 13,
+        "F": 18,
+        "B5": 20,
+        "P.XG": 31,
+        "P.XI": 32,
+        "P.OG": 26,
+        "P.OI": 25,
+        "Oonly.G": 27,
+        "P.Bmax": 31,
+        "P.Bsum": 27,
+        "Full.XG": 31,
+        "Full.XI": 32,
+        "Full.OG": 25,
+        "All.Bmax": 14,
+        "All.Bsum": 26
+      },
+      "word_sum": {
+        "X.D": 77061,
+        "X.I": 78194,
+        "X.G": 79053,
+        "O.D": 77158,
+        "F": 87392,
+        "B5": 81811,
+        "P.XG": 74953,
+        "P.XI": 75263,
+        "P.OG": 75062,
+        "P.OI": 75701,
+        "Oonly.G": 74382,
+        "P.Bmax": 77562,
+        "P.Bsum": 76936,
+        "Full.XG": 75136,
+        "Full.XI": 75220,
+        "Full.OG": 75161,
+        "All.Bmax": 84838,
+        "All.Bsum": 80676
+      },
+      "sentence_sum": {
+        "X.D": 3945,
+        "X.I": 3964,
+        "X.G": 3862,
+        "O.D": 3944,
+        "F": 3990,
+        "B5": 3856,
+        "P.XG": 3549,
+        "P.XI": 3542,
+        "P.OG": 3572,
+        "P.OI": 3582,
+        "Oonly.G": 3527,
+        "P.Bmax": 3607,
+        "P.Bsum": 3760,
+        "Full.XG": 3558,
+        "Full.XI": 3547,
+        "Full.OG": 3574,
+        "All.Bmax": 3966,
+        "All.Bsum": 3973
+      },
+      "reachable": {
+        "catalog_budget": 72,
+        "O_old": 42,
+        "X_old": 54,
+        "O_touched": 47,
+        "X_touched": 58
+      },
+      "extra_vs_old_pool": {
+        "P.XG": {
+          "any_extra": 68,
+          "sentences": 106,
+          "hits_needing_extra": 3
+        },
+        "P.XI": {
+          "any_extra": 73,
+          "sentences": 114,
+          "hits_needing_extra": 3
+        },
+        "P.OG": {
+          "any_extra": 73,
+          "sentences": 122,
+          "hits_needing_extra": 3
+        },
+        "P.OI": {
+          "any_extra": 73,
+          "sentences": 130,
+          "hits_needing_extra": 3
+        },
+        "Oonly.G": {
+          "any_extra": 79,
+          "sentences": 131,
+          "hits_needing_extra": 3
+        },
+        "P.Bmax": {
+          "any_extra": 47,
+          "sentences": 69,
+          "hits_needing_extra": 1
+        },
+        "P.Bsum": {
+          "any_extra": 66,
+          "sentences": 111,
+          "hits_needing_extra": 2
+        },
+        "Full.XG": {
+          "any_extra": 81,
+          "sentences": 136,
+          "hits_needing_extra": 3
+        },
+        "Full.XI": {
+          "any_extra": 79,
+          "sentences": 129,
+          "hits_needing_extra": 3
+        },
+        "Full.OG": {
+          "any_extra": 82,
+          "sentences": 141,
+          "hits_needing_extra": 3
+        },
+        "All.Bmax": {
+          "any_extra": 398,
+          "sentences": 3039,
+          "hits_needing_extra": 0
+        },
+        "All.Bsum": {
+          "any_extra": 330,
+          "sentences": 1195,
+          "hits_needing_extra": 1
+        }
+      },
+      "comparisons": {
+        "P.XG-X.D": {
+          "win": 15,
+          "loss": 1,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.515152,
+            5.670103
+          ]
+        },
+        "P.XG-X.I": {
+          "win": 13,
+          "loss": 2,
+          "net": 11,
+          "pp": 2.756892,
+          "ci_dialog": [
+            0.987654,
+            4.77414
+          ]
+        },
+        "P.XG-X.G": {
+          "win": 15,
+          "loss": 2,
+          "net": 13,
+          "pp": 3.258145,
+          "ci_dialog": [
+            1.234568,
+            5.445545
+          ]
+        },
+        "P.XG-O.D": {
+          "win": 18,
+          "loss": 0,
+          "net": 18,
+          "pp": 4.511278,
+          "ci_dialog": [
+            2.493766,
+            6.818182
+          ]
+        },
+        "P.XG-F": {
+          "win": 17,
+          "loss": 4,
+          "net": 13,
+          "pp": 3.258145,
+          "ci_dialog": [
+            1.187578,
+            5.582555
+          ]
+        },
+        "P.XG-B5": {
+          "win": 15,
+          "loss": 4,
+          "net": 11,
+          "pp": 2.756892,
+          "ci_dialog": [
+            0.765306,
+            4.878206
+          ]
+        },
+        "P.XG-P.XI": {
+          "win": 3,
+          "loss": 4,
+          "net": -1,
+          "pp": -0.250627,
+          "ci_dialog": [
+            -1.526718,
+            1.010101
+          ]
+        },
+        "P.XG-P.OG": {
+          "win": 7,
+          "loss": 2,
+          "net": 5,
+          "pp": 1.253133,
+          "ci_dialog": [
+            0.0,
+            2.55102
+          ]
+        },
+        "P.XG-P.OI": {
+          "win": 6,
+          "loss": 0,
+          "net": 6,
+          "pp": 1.503759,
+          "ci_dialog": [
+            0.493827,
+            2.736318
+          ]
+        },
+        "P.XG-Oonly.G": {
+          "win": 6,
+          "loss": 2,
+          "net": 4,
+          "pp": 1.002506,
+          "ci_dialog": [
+            0.0,
+            2.250141
+          ]
+        },
+        "P.XG-P.Bmax": {
+          "win": 12,
+          "loss": 12,
+          "net": 0,
+          "pp": 0.0,
+          "ci_dialog": [
+            -2.36236,
+            2.39837
+          ]
+        },
+        "P.XG-P.Bsum": {
+          "win": 11,
+          "loss": 7,
+          "net": 4,
+          "pp": 1.002506,
+          "ci_dialog": [
+            -0.757576,
+            2.849741
+          ]
+        },
+        "P.XG-Full.XG": {
+          "win": 0,
+          "loss": 0,
+          "net": 0,
+          "pp": 0.0,
+          "ci_dialog": [
+            0.0,
+            0.0
+          ]
+        },
+        "P.XG-Full.XI": {
+          "win": 3,
+          "loss": 4,
+          "net": -1,
+          "pp": -0.250627,
+          "ci_dialog": [
+            -1.526718,
+            1.010101
+          ]
+        },
+        "P.XG-Full.OG": {
+          "win": 8,
+          "loss": 2,
+          "net": 6,
+          "pp": 1.503759,
+          "ci_dialog": [
+            0.248139,
+            2.926829
+          ]
+        },
+        "P.XG-All.Bmax": {
+          "win": 20,
+          "loss": 3,
+          "net": 17,
+          "pp": 4.260652,
+          "ci_dialog": [
+            1.960664,
+            6.818182
+          ]
+        },
+        "P.XG-All.Bsum": {
+          "win": 12,
+          "loss": 7,
+          "net": 5,
+          "pp": 1.253133,
+          "ci_dialog": [
+            -0.512821,
+            3.170732
+          ]
+        },
+        "Full.XG-Full.XI": {
+          "win": 3,
+          "loss": 4,
+          "net": -1,
+          "pp": -0.250627,
+          "ci_dialog": [
+            -1.526718,
+            1.010101
+          ]
+        },
+        "Full.XG-Full.OG": {
+          "win": 8,
+          "loss": 2,
+          "net": 6,
+          "pp": 1.503759,
+          "ci_dialog": [
+            0.248139,
+            2.926829
+          ]
+        },
+        "P.XI-X.I": {
+          "win": 15,
+          "loss": 3,
+          "net": 12,
+          "pp": 3.007519,
+          "ci_dialog": [
+            1.237624,
+            4.871795
+          ]
+        },
+        "P.OG-O.D": {
+          "win": 14,
+          "loss": 1,
+          "net": 13,
+          "pp": 3.258145,
+          "ci_dialog": [
+            1.507443,
+            5.19802
+          ]
+        },
+        "Oonly.G-O.D": {
+          "win": 15,
+          "loss": 1,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.719902,
+            5.497382
+          ]
+        },
+        "P.Bmax-All.Bmax": {
+          "win": 18,
+          "loss": 1,
+          "net": 17,
+          "pp": 4.260652,
+          "ci_dialog": [
+            2.289931,
+            6.361323
+          ]
+        },
+        "P.Bsum-All.Bsum": {
+          "win": 2,
+          "loss": 1,
+          "net": 1,
+          "pp": 0.250627,
+          "ci_dialog": [
+            -0.511509,
+            1.193389
+          ]
+        }
+      }
+    },
+    "rolling.ten": {
+      "n": 399,
+      "dialogs": 86,
+      "cap_word_sum": null,
+      "hits": {
+        "X.D": 45,
+        "X.I": 43,
+        "X.G": 43,
+        "O.D": 26,
+        "F": 22,
+        "B5": 30,
+        "P.XG": 68,
+        "P.XI": 69,
+        "P.OG": 49,
+        "P.OI": 53,
+        "Oonly.G": 49,
+        "P.Bmax": 58,
+        "P.Bsum": 66,
+        "Full.XG": 67,
+        "Full.XI": 67,
+        "Full.OG": 50,
+        "All.Bmax": 29,
+        "All.Bsum": 68
+      },
+      "word_sum": {
+        "X.D": 84865,
+        "X.I": 86341,
+        "X.G": 86891,
+        "O.D": 79587,
+        "F": 86841,
+        "B5": 84105,
+        "P.XG": 86290,
+        "P.XI": 86448,
+        "P.OG": 86365,
+        "P.OI": 85647,
+        "Oonly.G": 85429,
+        "P.Bmax": 93090,
+        "P.Bsum": 90770,
+        "Full.XG": 86155,
+        "Full.XI": 86285,
+        "Full.OG": 85943,
+        "All.Bmax": 136510,
+        "All.Bsum": 97986
+      },
+      "sentence_sum": {
+        "X.D": 3990,
+        "X.I": 3990,
+        "X.G": 3990,
+        "O.D": 3990,
+        "F": 3990,
+        "B5": 3990,
+        "P.XG": 3867,
+        "P.XI": 3854,
+        "P.OG": 3874,
+        "P.OI": 3869,
+        "Oonly.G": 3842,
+        "P.Bmax": 3872,
+        "P.Bsum": 3952,
+        "Full.XG": 3871,
+        "Full.XI": 3850,
+        "Full.OG": 3876,
+        "All.Bmax": 3990,
+        "All.Bsum": 3990
+      },
+      "reachable": {
+        "catalog_budget": 160,
+        "O_old": 83,
+        "X_old": 107,
+        "O_touched": 92,
+        "X_touched": 117
+      },
+      "extra_vs_old_pool": {
+        "P.XG": {
+          "any_extra": 66,
+          "sentences": 110,
+          "hits_needing_extra": 4
+        },
+        "P.XI": {
+          "any_extra": 66,
+          "sentences": 111,
+          "hits_needing_extra": 3
+        },
+        "P.OG": {
+          "any_extra": 91,
+          "sentences": 162,
+          "hits_needing_extra": 3
+        },
+        "P.OI": {
+          "any_extra": 93,
+          "sentences": 162,
+          "hits_needing_extra": 3
+        },
+        "Oonly.G": {
+          "any_extra": 96,
+          "sentences": 175,
+          "hits_needing_extra": 3
+        },
+        "P.Bmax": {
+          "any_extra": 43,
+          "sentences": 66,
+          "hits_needing_extra": 1
+        },
+        "P.Bsum": {
+          "any_extra": 60,
+          "sentences": 105,
+          "hits_needing_extra": 3
+        },
+        "Full.XG": {
+          "any_extra": 74,
+          "sentences": 135,
+          "hits_needing_extra": 4
+        },
+        "Full.XI": {
+          "any_extra": 73,
+          "sentences": 137,
+          "hits_needing_extra": 3
+        },
+        "Full.OG": {
+          "any_extra": 103,
+          "sentences": 198,
+          "hits_needing_extra": 3
+        },
+        "All.Bmax": {
+          "any_extra": 399,
+          "sentences": 2893,
+          "hits_needing_extra": 4
+        },
+        "All.Bsum": {
+          "any_extra": 302,
+          "sentences": 987,
+          "hits_needing_extra": 9
+        }
+      },
+      "comparisons": {
+        "P.XG-X.D": {
+          "win": 27,
+          "loss": 4,
+          "net": 23,
+          "pp": 5.764411,
+          "ci_dialog": [
+            3.376405,
+            8.247423
+          ]
+        },
+        "P.XG-X.I": {
+          "win": 28,
+          "loss": 3,
+          "net": 25,
+          "pp": 6.265664,
+          "ci_dialog": [
+            3.731343,
+            8.997429
+          ]
+        },
+        "P.XG-X.G": {
+          "win": 31,
+          "loss": 6,
+          "net": 25,
+          "pp": 6.265664,
+          "ci_dialog": [
+            3.571201,
+            9.043928
+          ]
+        },
+        "P.XG-O.D": {
+          "win": 42,
+          "loss": 0,
+          "net": 42,
+          "pp": 10.526316,
+          "ci_dialog": [
+            7.614147,
+            13.533835
+          ]
+        },
+        "P.XG-F": {
+          "win": 48,
+          "loss": 2,
+          "net": 46,
+          "pp": 11.528822,
+          "ci_dialog": [
+            8.353808,
+            14.87816
+          ]
+        },
+        "P.XG-B5": {
+          "win": 40,
+          "loss": 2,
+          "net": 38,
+          "pp": 9.52381,
+          "ci_dialog": [
+            6.483791,
+            12.781955
+          ]
+        },
+        "P.XG-P.XI": {
+          "win": 9,
+          "loss": 10,
+          "net": -1,
+          "pp": -0.250627,
+          "ci_dialog": [
+            -2.284264,
+            1.772152
+          ]
+        },
+        "P.XG-P.OG": {
+          "win": 27,
+          "loss": 8,
+          "net": 19,
+          "pp": 4.761905,
+          "ci_dialog": [
+            2.227723,
+            7.474404
+          ]
+        },
+        "P.XG-P.OI": {
+          "win": 21,
+          "loss": 6,
+          "net": 15,
+          "pp": 3.759398,
+          "ci_dialog": [
+            1.736973,
+            5.867971
+          ]
+        },
+        "P.XG-Oonly.G": {
+          "win": 26,
+          "loss": 7,
+          "net": 19,
+          "pp": 4.761905,
+          "ci_dialog": [
+            2.444839,
+            7.23192
+          ]
+        },
+        "P.XG-P.Bmax": {
+          "win": 26,
+          "loss": 16,
+          "net": 10,
+          "pp": 2.506266,
+          "ci_dialog": [
+            -0.244499,
+            5.289673
+          ]
+        },
+        "P.XG-P.Bsum": {
+          "win": 18,
+          "loss": 16,
+          "net": 2,
+          "pp": 0.501253,
+          "ci_dialog": [
+            -1.847211,
+            2.962963
+          ]
+        },
+        "P.XG-Full.XG": {
+          "win": 1,
+          "loss": 0,
+          "net": 1,
+          "pp": 0.250627,
+          "ci_dialog": [
+            0.0,
+            0.771208
+          ]
+        },
+        "P.XG-Full.XI": {
+          "win": 10,
+          "loss": 9,
+          "net": 1,
+          "pp": 0.250627,
+          "ci_dialog": [
+            -1.772152,
+            2.272727
+          ]
+        },
+        "P.XG-Full.OG": {
+          "win": 26,
+          "loss": 8,
+          "net": 18,
+          "pp": 4.511278,
+          "ci_dialog": [
+            2.0,
+            7.213994
+          ]
+        },
+        "P.XG-All.Bmax": {
+          "win": 47,
+          "loss": 8,
+          "net": 39,
+          "pp": 9.774436,
+          "ci_dialog": [
+            6.632653,
+            12.944162
+          ]
+        },
+        "P.XG-All.Bsum": {
+          "win": 21,
+          "loss": 21,
+          "net": 0,
+          "pp": 0.0,
+          "ci_dialog": [
+            -2.722772,
+            2.791878
+          ]
+        },
+        "Full.XG-Full.XI": {
+          "win": 9,
+          "loss": 9,
+          "net": 0,
+          "pp": 0.0,
+          "ci_dialog": [
+            -2.0,
+            1.995012
+          ]
+        },
+        "Full.XG-Full.OG": {
+          "win": 26,
+          "loss": 9,
+          "net": 17,
+          "pp": 4.260652,
+          "ci_dialog": [
+            1.711387,
+            7.000439
+          ]
+        },
+        "P.XI-X.I": {
+          "win": 30,
+          "loss": 4,
+          "net": 26,
+          "pp": 6.516291,
+          "ci_dialog": [
+            3.535354,
+            9.725686
+          ]
+        },
+        "P.OG-O.D": {
+          "win": 26,
+          "loss": 3,
+          "net": 23,
+          "pp": 5.764411,
+          "ci_dialog": [
+            3.100775,
+            8.629442
+          ]
+        },
+        "Oonly.G-O.D": {
+          "win": 26,
+          "loss": 3,
+          "net": 23,
+          "pp": 5.764411,
+          "ci_dialog": [
+            3.11749,
+            8.62069
+          ]
+        },
+        "P.Bmax-All.Bmax": {
+          "win": 33,
+          "loss": 4,
+          "net": 29,
+          "pp": 7.26817,
+          "ci_dialog": [
+            4.591837,
+            10.075567
+          ]
+        },
+        "P.Bsum-All.Bsum": {
+          "win": 11,
+          "loss": 13,
+          "net": -2,
+          "pp": -0.501253,
+          "ci_dialog": [
+            -2.813389,
+            1.75
+          ]
+        }
+      }
+    },
+    "rolling.F": {
+      "n": 399,
+      "dialogs": 86,
+      "cap_word_sum": 86841,
+      "hits": {
+        "X.D": 35,
+        "X.I": 37,
+        "X.G": 35,
+        "O.D": 24,
+        "F": 22,
+        "B5": 28,
+        "P.XG": 67,
+        "P.XI": 69,
+        "P.OG": 53,
+        "P.OI": 52,
+        "Oonly.G": 51,
+        "P.Bmax": 51,
+        "P.Bsum": 49,
+        "Full.XG": 67,
+        "Full.XI": 69,
+        "Full.OG": 51,
+        "All.Bmax": 29,
+        "All.Bsum": 50
+      },
+      "word_sum": {
+        "X.D": 76042,
+        "X.I": 77099,
+        "X.G": 77257,
+        "O.D": 73167,
+        "F": 86841,
+        "B5": 80836,
+        "P.XG": 74211,
+        "P.XI": 74136,
+        "P.OG": 73868,
+        "P.OI": 73922,
+        "Oonly.G": 73262,
+        "P.Bmax": 76782,
+        "P.Bsum": 77116,
+        "Full.XG": 73984,
+        "Full.XI": 74299,
+        "Full.OG": 73617,
+        "All.Bmax": 83825,
+        "All.Bsum": 80237
+      },
+      "sentence_sum": {
+        "X.D": 3945,
+        "X.I": 3967,
+        "X.G": 3870,
+        "O.D": 3957,
+        "F": 3990,
+        "B5": 3852,
+        "P.XG": 3534,
+        "P.XI": 3528,
+        "P.OG": 3579,
+        "P.OI": 3567,
+        "Oonly.G": 3535,
+        "P.Bmax": 3551,
+        "P.Bsum": 3754,
+        "Full.XG": 3535,
+        "Full.XI": 3542,
+        "Full.OG": 3587,
+        "All.Bmax": 3980,
+        "All.Bsum": 3980
+      },
+      "reachable": {
+        "catalog_budget": 155,
+        "O_old": 82,
+        "X_old": 106,
+        "O_touched": 90,
+        "X_touched": 115
+      },
+      "extra_vs_old_pool": {
+        "P.XG": {
+          "any_extra": 62,
+          "sentences": 100,
+          "hits_needing_extra": 4
+        },
+        "P.XI": {
+          "any_extra": 60,
+          "sentences": 105,
+          "hits_needing_extra": 4
+        },
+        "P.OG": {
+          "any_extra": 86,
+          "sentences": 154,
+          "hits_needing_extra": 3
+        },
+        "P.OI": {
+          "any_extra": 90,
+          "sentences": 166,
+          "hits_needing_extra": 3
+        },
+        "Oonly.G": {
+          "any_extra": 89,
+          "sentences": 161,
+          "hits_needing_extra": 3
+        },
+        "P.Bmax": {
+          "any_extra": 37,
+          "sentences": 59,
+          "hits_needing_extra": 2
+        },
+        "P.Bsum": {
+          "any_extra": 60,
+          "sentences": 108,
+          "hits_needing_extra": 4
+        },
+        "Full.XG": {
+          "any_extra": 69,
+          "sentences": 120,
+          "hits_needing_extra": 4
+        },
+        "Full.XI": {
+          "any_extra": 73,
+          "sentences": 130,
+          "hits_needing_extra": 4
+        },
+        "Full.OG": {
+          "any_extra": 98,
+          "sentences": 190,
+          "hits_needing_extra": 3
+        },
+        "All.Bmax": {
+          "any_extra": 399,
+          "sentences": 2753,
+          "hits_needing_extra": 3
+        },
+        "All.Bsum": {
+          "any_extra": 324,
+          "sentences": 1132,
+          "hits_needing_extra": 4
+        }
+      },
+      "comparisons": {
+        "P.XG-X.D": {
+          "win": 33,
+          "loss": 1,
+          "net": 32,
+          "pp": 8.02005,
+          "ci_dialog": [
+            5.513784,
+            10.628142
+          ]
+        },
+        "P.XG-X.I": {
+          "win": 31,
+          "loss": 1,
+          "net": 30,
+          "pp": 7.518797,
+          "ci_dialog": [
+            4.846939,
+            10.344828
+          ]
+        },
+        "P.XG-X.G": {
+          "win": 35,
+          "loss": 3,
+          "net": 32,
+          "pp": 8.02005,
+          "ci_dialog": [
+            5.511516,
+            10.714508
+          ]
+        },
+        "P.XG-O.D": {
+          "win": 43,
+          "loss": 0,
+          "net": 43,
+          "pp": 10.776942,
+          "ci_dialog": [
+            7.881773,
+            13.784677
+          ]
+        },
+        "P.XG-F": {
+          "win": 47,
+          "loss": 2,
+          "net": 45,
+          "pp": 11.278195,
+          "ci_dialog": [
+            8.20886,
+            14.563227
+          ]
+        },
+        "P.XG-B5": {
+          "win": 41,
+          "loss": 2,
+          "net": 39,
+          "pp": 9.774436,
+          "ci_dialog": [
+            6.800885,
+            12.918691
+          ]
+        },
+        "P.XG-P.XI": {
+          "win": 7,
+          "loss": 9,
+          "net": -2,
+          "pp": -0.501253,
+          "ci_dialog": [
+            -2.34375,
+            1.256281
+          ]
+        },
+        "P.XG-P.OG": {
+          "win": 22,
+          "loss": 8,
+          "net": 14,
+          "pp": 3.508772,
+          "ci_dialog": [
+            1.0,
+            6.218905
+          ]
+        },
+        "P.XG-P.OI": {
+          "win": 20,
+          "loss": 5,
+          "net": 15,
+          "pp": 3.759398,
+          "ci_dialog": [
+            1.550288,
+            6.068602
+          ]
+        },
+        "P.XG-Oonly.G": {
+          "win": 24,
+          "loss": 8,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            1.333245,
+            6.862932
+          ]
+        },
+        "P.XG-P.Bmax": {
+          "win": 28,
+          "loss": 12,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            1.246883,
+            6.930693
+          ]
+        },
+        "P.XG-P.Bsum": {
+          "win": 26,
+          "loss": 8,
+          "net": 18,
+          "pp": 4.511278,
+          "ci_dialog": [
+            1.808786,
+            7.286432
+          ]
+        },
+        "P.XG-Full.XG": {
+          "win": 0,
+          "loss": 0,
+          "net": 0,
+          "pp": 0.0,
+          "ci_dialog": [
+            0.0,
+            0.0
+          ]
+        },
+        "P.XG-Full.XI": {
+          "win": 7,
+          "loss": 9,
+          "net": -2,
+          "pp": -0.501253,
+          "ci_dialog": [
+            -2.34375,
+            1.256281
+          ]
+        },
+        "P.XG-Full.OG": {
+          "win": 24,
+          "loss": 8,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            1.515152,
+            6.699752
+          ]
+        },
+        "P.XG-All.Bmax": {
+          "win": 45,
+          "loss": 7,
+          "net": 38,
+          "pp": 9.52381,
+          "ci_dialog": [
+            6.403941,
+            12.623762
+          ]
+        },
+        "P.XG-All.Bsum": {
+          "win": 26,
+          "loss": 9,
+          "net": 17,
+          "pp": 4.260652,
+          "ci_dialog": [
+            1.732673,
+            6.930948
+          ]
+        },
+        "Full.XG-Full.XI": {
+          "win": 7,
+          "loss": 9,
+          "net": -2,
+          "pp": -0.501253,
+          "ci_dialog": [
+            -2.34375,
+            1.256281
+          ]
+        },
+        "Full.XG-Full.OG": {
+          "win": 24,
+          "loss": 8,
+          "net": 16,
+          "pp": 4.010025,
+          "ci_dialog": [
+            1.515152,
+            6.699752
+          ]
+        },
+        "P.XI-X.I": {
+          "win": 33,
+          "loss": 1,
+          "net": 32,
+          "pp": 8.02005,
+          "ci_dialog": [
+            5.19802,
+            11.195929
+          ]
+        },
+        "P.OG-O.D": {
+          "win": 32,
+          "loss": 3,
+          "net": 29,
+          "pp": 7.26817,
+          "ci_dialog": [
+            4.488696,
+            10.096213
+          ]
+        },
+        "Oonly.G-O.D": {
+          "win": 30,
+          "loss": 3,
+          "net": 27,
+          "pp": 6.766917,
+          "ci_dialog": [
+            4.040404,
+            9.620253
+          ]
+        },
+        "P.Bmax-All.Bmax": {
+          "win": 26,
+          "loss": 4,
+          "net": 22,
+          "pp": 5.513784,
+          "ci_dialog": [
+            2.631406,
+            8.395109
+          ]
+        },
+        "P.Bsum-All.Bsum": {
+          "win": 7,
+          "loss": 8,
+          "net": -1,
+          "pp": -0.250627,
+          "ci_dialog": [
+            -2.020202,
+            1.500094
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "rev": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b",
+  "repo": "budzianowski/multiwoz",
+  "raw": "https://raw.githubusercontent.com/budzianowski/multiwoz/fe0c8e65cfcd8462bd33c86e35f21addc84ca82b/",
+  "files": {
+    "train/dialogues_001.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_001.json",
+      "size": 10678768,
+      "sha": "1ab08d377750e83493095b0eb1249df81a99ba21",
+      "sha256": "895a8109bf01fa5ecf15ccdbd2dfe1628bd923f6b61dcd2e26b10ee5076a1596"
+    },
+    "train/dialogues_002.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_002.json",
+      "size": 10779713,
+      "sha": "d182eae43341a44ebe3807ed61e829d73dc34a84",
+      "sha256": "2f3ea771d4e01cb2780357738cff7f7496b87d34c221cc240df74501312438d3"
+    },
+    "train/dialogues_003.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_003.json",
+      "size": 9980098,
+      "sha": "2544e4c90a5eeef4c290fe2cf0c4c4d70c4f69ff",
+      "sha256": "da24961d28486be2d8462ee4d86a809db819d588ba90ae1a783383d95eb85daa"
+    },
+    "train/dialogues_004.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_004.json",
+      "size": 10267341,
+      "sha": "ec487da741ebc423770ae2d09c9cb5c70b81bd1f",
+      "sha256": "30c1172db1071c853b16215d1946de908d68d2b6ff8da7801de307000a179106"
+    },
+    "train/dialogues_005.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_005.json",
+      "size": 10518980,
+      "sha": "34d733cbc334bb39c79e6f06652b1d1aa997307e",
+      "sha256": "eaf58716df5de99524b3e0e7edf477b74749512788a6a51f53f2bdd76768d39a"
+    },
+    "train/dialogues_006.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_006.json",
+      "size": 10567400,
+      "sha": "8d390b5dac386dd87c927eafaec63699fde304ea",
+      "sha256": "8e75fd543b1964bc5e7118085d977f479c98fcdf6d606b971f67a45fb1745c83"
+    },
+    "train/dialogues_007.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_007.json",
+      "size": 10362425,
+      "sha": "ee6a677c78d8416779840e2dd306d668851061b6",
+      "sha256": "02323f8298439d713c6d7d226f4bd7ec246ec993ee11911b54f98cb8a598f206"
+    },
+    "train/dialogues_008.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_008.json",
+      "size": 10207271,
+      "sha": "cf849daab0a6f0caa3f543a6f6d171e443a80dce",
+      "sha256": "1129fbed480352ae304f0ae5b4915c194e9619c43f1577ccb0d450e10d24ea98"
+    },
+    "train/dialogues_009.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_009.json",
+      "size": 10168917,
+      "sha": "ee088d84d2c274c6f3fb3e119346bfd3321c986e",
+      "sha256": "87d9e43b1ba51a4a4688703da79d3a09b14d8013570545da24c597daa18e2f45"
+    },
+    "train/dialogues_010.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_010.json",
+      "size": 10539061,
+      "sha": "8b6252a34be01fa9500511dc5cc30121cb1ac7f7",
+      "sha256": "e7ad0d5da2909b08197295e45fe4695b9dc2f67d458374b2aab8db5094e97b26"
+    },
+    "train/dialogues_011.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_011.json",
+      "size": 10326640,
+      "sha": "c24eb2c071e3d2ab3f12f742eb591a2526d0c19f",
+      "sha256": "82e2d2900a037b866a01d05974734dd419e89b329fe29ef93b35eea96d27feb8"
+    },
+    "train/dialogues_012.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_012.json",
+      "size": 10584880,
+      "sha": "89937591b044fa964a0430480cd9f91dfc681a6a",
+      "sha256": "b6bf292325db67682dd7b6fafbf1051cc2262e92f7c37cab213e975888594bb2"
+    },
+    "train/dialogues_013.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_013.json",
+      "size": 10471034,
+      "sha": "c39aa0c69fda70278ff37de94f2189f2bb3f9e69",
+      "sha256": "c33fe4b3952c016e1e1645f472a7097f93dfb476a19940fd9386865ef9adf685"
+    },
+    "train/dialogues_014.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_014.json",
+      "size": 10260484,
+      "sha": "d0399d022e916ae79b40df7adb92cb17fe97ad57",
+      "sha256": "ce33dbbf93a40d0dcc671a9d6a2ed1f987914f5b5f05f6df493a5b342efda954"
+    },
+    "train/dialogues_015.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_015.json",
+      "size": 10423185,
+      "sha": "e1db3d9ab1475ffffd725d1e8326f7b1df2adf38",
+      "sha256": "d895c0439bc2ad89ef1689896e3be630eadebc33dae77b42a426fd16a271718e"
+    },
+    "train/dialogues_016.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_016.json",
+      "size": 10218682,
+      "sha": "079e9f5881429c398626c8615cb979b67c46329d",
+      "sha256": "3e6bc0bca4262022ccbce0d5ce3150e536e7d21aeb9fbdef9e83cced4dfd124b"
+    },
+    "train/dialogues_017.json": {
+      "path": "data/MultiWOZ_2.2/train/dialogues_017.json",
+      "size": 5020445,
+      "sha": "2cdad94fbcbf80c21e67cb57d40eece195fe3181",
+      "sha256": "b6ab2cd9b6e8983364526845b7cbec1749338209bf7ac2313c25e1e2226ebab5"
+    },
+    "dev/dialogues_001.json": {
+      "path": "data/MultiWOZ_2.2/dev/dialogues_001.json",
+      "size": 11771811,
+      "sha": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+      "sha256": "e7ddb563e4da5766ea820cc826dead77e7ca219c19b761e218d62d9c999a252e"
+    },
+    "dev/dialogues_002.json": {
+      "path": "data/MultiWOZ_2.2/dev/dialogues_002.json",
+      "size": 10708830,
+      "sha": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+      "sha256": "ede6a2c17fd6c5846214b8cabc1ef8f7cc8be01cfbacaa162bcafec9e87724e9"
+    },
+    "test/dialogues_001.json": {
+      "path": "data/MultiWOZ_2.2/test/dialogues_001.json",
+      "size": 11781808,
+      "sha": "fd420005cc9dc259892f541b001d9d48608bd38d",
+      "sha256": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386"
+    },
+    "test/dialogues_002.json": {
+      "path": "data/MultiWOZ_2.2/test/dialogues_002.json",
+      "size": 10771758,
+      "sha": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+      "sha256": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185"
+    },
+    "README.md": {
+      "path": "data/MultiWOZ_2.2/README.md",
+      "size": 7230,
+      "sha": "1e78846af6b9bce251d025e229be66ed21564379",
+      "sha256": "a9b2c9bb4ca61fdf1eb64a3c5d421271b14ffcc45029852fd26c71ca32302c9e"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "size": 1086,
+      "sha": "112676056d81319c99d2ecac0ef8031acba32070",
+      "sha256": "d84d5c0261e1cfc4b4f10f16497feb217800ae6bf89240ee5622a75f659f5124"
+    }
+  }
+}

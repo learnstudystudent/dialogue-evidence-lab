@@ -1,0 +1,73 @@
+{
+  "examples": [
+    {
+      "cuts": 2,
+      "end": [
+        1,
+        3,
+        3
+      ],
+      "k": 1,
+      "maximin": [
+        0
+      ],
+      "maximin_regret": 2,
+      "minimax": [
+        1
+      ],
+      "optimal_regret": 1,
+      "start": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "cuts": 2,
+      "end": [
+        0,
+        5,
+        7,
+        7
+      ],
+      "k": 2,
+      "maximin": [
+        1,
+        2
+      ],
+      "maximin_regret": 3,
+      "minimax": [
+        1,
+        3
+      ],
+      "optimal_regret": 2,
+      "start": [
+        6,
+        9,
+        0,
+        4
+      ]
+    }
+  ],
+  "feasibility": {
+    "feasible": 113,
+    "infeasible": 157,
+    "zero_mass": 37
+  },
+  "small": {
+    "absolute_coverage_lp": 314,
+    "cut_minimax_checks": 7,
+    "cut_rounds": 7,
+    "exact_regret_cases": 117,
+    "extreme_witnesses": 672,
+    "pairwise_lp_bounds": 336,
+    "rival_lp": 2320,
+    "valid_domains": 28
+  },
+  "wider": {
+    "absolute_lp_checks": 900,
+    "domains": 90,
+    "width_four_lower": 0,
+    "width_four_upper": 1
+  }
+}

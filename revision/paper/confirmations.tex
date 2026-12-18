@@ -1,0 +1,396 @@
+\documentclass[11pt]{article}
+\newcommand{\PaperTitle}{Which Fields Must a Dialogue Agent Confirm?}
+\newcommand{\RunningTitle}{Minimum confirmation under future revisions}
+\newcommand{\PaperNo}{01}
+\input{design}
+\newcommand{\loc}{\sigma}
+\newcommand{\alt}{\mathcal P}
+\newcommand{\sh}{\mathcal U}
+\newcommand{\V}{\mathcal V}
+\newcommand{\haz}{\mathcal H}
+\newcommand{\cost}{\operatorname{cost}}
+\begin{document}
+\hero{Which Fields Must a Dialogue\\Agent Confirm?}
+\tagline{The computational cost of keeping a draft correct under later edits}
+
+\boxnote{\key{Abstract.} A proposed interpretation can give a correct answer now and still fail after the next instruction. We study the cheapest set of field interpretations whose confirmation protects designated outputs against independent alternative readings and a bounded number of common edits. In exact acyclic affine systems, an output discrepancy admits a noncancelling path witness. Unlimited edits reduce to a minimum cut. With restricted access, every fixed positive edit budget gives an NP-complete decision problem, even with only one more available edit than the budget. If every disputed field can be changed by a common edit at the current state, all budgets are polynomial. Between these regimes, a parameter computed from short paths gives an exact algorithm and independently replayable certificates.}
+
+\topic{One question now, two if the user can revise either field}
+Suppose the draft orders 100 units. Stock tracks the order and the only displayed quantity is the shortage. Two readings remain open. The user may have asked to raise the order to 110, and may have fixed stock at 100. Each reading alone leaves the displayed shortage at zero. Their combination produces a shortage of ten.
+
+\begin{center}
+\begin{tikzpicture}
+\node[ordinary] (a) at (0,0) {Order $x$\\default 100};
+\node[ordinary] (b) at (4.45,0) {Stock $y$\\default $x$};
+\node[priv] (c) at (9.25,0) {Shortage $t$\\$x-y$};
+\draw[arr] (a) -- node[lbl,above]{tracks} (b);
+\draw[arr] (b) -- node[lbl,above]{$-1$} (c);
+\draw[arr] (a.south) -- ++(0,-.54) -| node[pos=.25,lbl]{$+1$} (c.south);
+\end{tikzpicture}
+\end{center}
+
+Confirming either default suffices for the present display, provided the answer affirms the draft. If a later common instruction may set either field, each unresolved reading can cause a discrepancy by itself. Set the order to 110 to expose fixed stock. Set stock to 100 to expose the alternative order. Both fields now require confirmation.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xl@{}}
+\toprule
+\textbf{Allowed common revisions} & \textbf{Minimum confirmation}\\
+\midrule
+No common edit, or no binding limit on their number & Polynomial time\\
+Any fixed $k\ge 1$, potentially restricted access & NP-complete decision\\
+Every disputed site admits a nonzero common activation & Polynomial for all $k$\\
+General instance with short-path cover parameter $\kappa$ & $2^\kappa\poly(N)$ time\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\capline{A field check costs one unit in this example. The general results allow nonnegative rational costs. Interpreting a sentence and obtaining an accurate user response are separate assumptions.}
+
+\newtopic{1}{A contract for dialogue revisions}
+Let $V$ be a finite set of fields. A draft has current solution $b$ and direct coefficients $A$. In a shared topological ordering, its equations are
+\[
+ x_j=b_j+\sum_{i<j}A_{ij}(x_i-b_i).
+\]
+A change to a parent propagates by its signed coefficient. A fixed value replaces the entire incoming equation. To restore a rule after a pin, evaluate its original intercept at the \emph{current} baseline and keep its original slopes. A zero numerical change can therefore have a nontrivial effect on later outputs.
+
+\topic{Private alternatives and common instructions}
+Each event $e$ at site $j=\loc(e)$ replaces exactly one equation by
+\[
+ x_j=b_j+r_e+\sum_{i<j}A^e_{ij}(x_i-b_i).
+\]
+The union of all allowed edges respects the same order. A private event in $\alt$ is a competing reading of the draft. A shared event in $\sh$ is a later instruction applied to both readings. A test $S\subseteq\alt\cup\sh$ selects at most one event per site. Every such choice is admissible subject to $|S\cap\sh|\le k$. A later absolute assignment overwriting a dispute on the same site erases it on both sides. This explains why a single event per site suffices in that use case.
+
+Write $F(S)$ for the values at a nonempty set of displayed fields $T$. The discrepancy is
+\[
+ \Delta(S)=F(S)-F(S\cap\sh).
+\]
+The choices include the empty set. The model also permits an unlimited budget, denoted by $k=\infty$. Expectations over user intent play no role in this definition.
+
+\topic{What the optimization buys}
+Let $V_P$ be the sites with private alternatives. A confirmation set $D\subseteq V_P$ removes every private option at its sites and leaves all shared options available. With $c_j\ge0$, the optimization is
+\[
+  \min_D\sum_{j\in D}c_j \quad
+  \text{such that }\Delta(S)=0\quad\text{for every remaining admissible }S.
+\]
+A feasible set is called \emph{sufficient}. All algebraic statements use exact arithmetic over a field, with rational values in the numerical examples. Complexity bounds refer to finite rational inputs of total binary length $N$.
+
+\boxnote{\key{Feedback matters.} This is a certificate for the current draft. If a user corrects a proposed binding, recenter the equations on the new draft and optimize again. Repeating a cheapest certificate need not minimize the cost of an entire adaptive interview.}
+
+A separate task compares two fixed complete interpretations. Its two graphs may have different topological orders. Appendix A gives a direct test for that case. In the main problem the alternatives at distinct sites must combine independently.
+
+\newtopic{2}{When a path is a real counterexample}
+Let $H=(I-A)^{-1}$, including its unit diagonal. A local residual at $i$ propagates to $j$ with coefficient $H_{ij}$. For a site $i$ and a subsequent event $e$ at $j$, put
+\[
+ W_{ie}=\sum_{h<j}H_{ih}(A^e_{hj}-A_{hj}).
+\]
+It vanishes unless $i<j$. Crucially, its dependence on the preceding event is only through the site $i$. For a nonempty sequence $L=(e_1,\ldots,e_\ell)$ of increasing sites define
+\[
+ g_t(L)=r_{e_1}\prod_{a=1}^{\ell-1} W_{\loc(e_a),e_{a+1}}\ H_{\loc(e_\ell),t}.
+\]
+A chain is \emph{marked} if it uses a private event. Nonzero means that this product is nonzero for at least one displayed field.
+
+\begin{lemma}[Expansion and minimality]
+For every admissible $S$, let each subset inherit the site order. Then
+\[
+ \Delta_t(S)=\sum_{\substack{L\subseteq S\\L\cap\alt\ne\varnothing}}g_t(L).
+\]
+On any downward-closed family, a discrepancy exists exactly when a nonzero marked chain exists. Every inclusion-minimal such chain is an executable discrepancy.
+\end{lemma}
+\begin{proof}
+At a chosen event let $z_e$ be its new right-hand side minus the original right-hand side evaluated at the same inputs. All deviations are sums of these local injections propagated by $H$. Thus
+\[
+ z_e=r_e+\sum_{f\in S:\,\loc(f)<\loc(e)}z_f W_{\loc(f),e}.
+\]
+Recursive substitution enumerates increasing subsequences exactly once. Subtracting the shared-only response cancels exactly the terms with no private event. A nonzero sum has a nonzero summand. Conversely, take an inclusion-minimal nonzero marked subchain. All its proper marked terms vanish as vectors. Its full term is the observed difference.
+\end{proof}
+
+\topic{Cancellation is an operational issue}
+Take $x_1=0,\ x_2=x_1$ and display $x_2$. The private pins $x_1\gets1$ and $x_2\gets0$ have a joint chain coefficient of $-1$. Running both gives difference zero because the singleton contribution is $+1$. The singleton is the correct test to replay.
+
+\begin{prop}[Cheapest discrepancy]
+For nonnegative event prices, order labels by total price and then number of events. Scan the sites in topological order, retaining the best chain for each site, marked flag and shared count. A terminal marked label of minimum rank gives a cheapest real discrepancy.
+\end{prop}
+The continuation options are identical at equal states. Deleting events cannot raise cost and strictly shortens a chain. The winner is therefore minimal. The count can be capped at $|V|$ or omitted for an unrestricted budget. This also gives a polynomial test of sufficiency for any proposed $D$.
+
+\newtopic{3}{The graph of disputed fields}
+Compress every stretch of shared events between two private events. Count one unit per shared action and zero per private action. Minimize only over segments with nonzero factors in Section 2. An impossible segment has length $+\infty$.
+
+\begin{center}
+\begin{tikzpicture}
+\node[nodep] (s) at (0,0) {$\src$};
+\node[priv] (i) at (3.5,0) {Private $i$};
+\node[priv] (j) at (8,0) {Private $j$};
+\node[nodep] (t) at (11.4,0) {$\snk$};
+\draw[arr] (s)--node[lbl,above]{$s_i$}node[lbl,below]{start}(i);
+\draw[arr] (i)--node[lbl,above]{$L_{ij}$}node[lbl,below]{shared events}(j);
+\draw[arr] (j)--node[lbl,above]{$d_j$}node[lbl,below]{readout}(t);
+\end{tikzpicture}
+\end{center}
+
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+\textbf{Arc} & \textbf{Segment included in its length}\\
+\midrule
+$\src\to j$ & From a nonzero initial residual to a first private event at $j$. Starting at $j$ itself is allowed.\\
+$i\to j$ & From a private event already at $i$ to the next private event at $j$. Only shared events occur internally.\\
+$j\to\snk$ & After the last private event at $j$ to a nonzero target readout, allowing a shared suffix.\\
+\bottomrule
+\end{tabularx}
+
+There is no direct source-to-sink arc. Delete infinite arcs. A site can be traversed by a shared event inside one of the compressed arcs even after its private vertex is deleted.
+
+\begin{theorem}[Exact reduction]
+$D$ is sufficient if and only if deleting the private vertices in $D$ leaves no $\src$--$\snk$ path of length at most $k$. Unbounded $k$ means that every finite path must be cut.
+\end{theorem}
+\begin{proof}
+Split a nonzero marked chain at its private positions $i_1,\ldots,i_q$. Its shared count is at least
+\[
+ s_{i_1}+\sum_{a=1}^{q-1}L_{i_ai_{a+1}}+d_{i_q}.
+\]
+Conversely, choose a shortest realizing segment for each arc. At each private junction the incoming segment determines which private event is selected. Its outgoing factors depend only on the site. All internal positions are disjoint and strictly ordered. These segments concatenate to a nonzero chain at the stated cost. Apply Lemma 1 after deletion.
+\end{proof}
+
+For $k=0$, retain only zero-length arcs. For $k=\infty$, ignore arc lengths. In either case, split each private vertex into an entry and exit with an edge of capacity $c_j$. Give all other arcs capacity $1+\sum_j c_j$. An ordinary minimum cut is optimal.
+
+\boxnote{\key{Forced fields.} A site belongs to every sufficient set exactly when $s_j+d_j$ is finite and at most $k$. Its one-private path forces it. Otherwise, confirming all the other fields is sufficient. Write $F$ for these forced sites and remove them before computing the next parameter.}
+
+\topic{Constructing the graph}
+Run an acyclic shortest-path pass from the artificial source, recording arrivals at private events without extending them. For each private site repeat the pass from just after that site. Only shared intermediate events may extend a pass. This computes all the segment lengths, together with realizing actions, in a polynomial number of operations. A predecessor pointer per reachable state suffices if explicit tests are needed.
+
+\newtopic{4}{The cost of restricting future access}
+All distances below are in the private graph after deleting $F$. Let $\xi_i$ be the shortest source-to-$i$ distance and $\delta_i$ the shortest $i$-to-sink distance, allowing other private vertices. Keep the direct arc lengths $s_j,L_{ij},d_j$ separate from these distances.
+
+\topic{A shortcut supplied by a common edit}
+If a shared action at $i$ has nonzero residual, replace the full private prefix through $i$ by that one action. It can feed any continuation from $i$. Thus $s_j\le1+L_{ij}$ for every finite outgoing arc to a private $j$. A menu of two distinct absolute levels at $i$ suffices, since at most one equals $b_i$. A weaker numerical inequality can hold even without this permission.
+
+\topic{Which pairs can obstruct the shortcut?}
+For a finite integer $k$ form the forward violation graph $D^+$ on remaining private sites. Keep an original arc $i\to j$ of length $L_{ij}$ exactly when
+\begin{equation}
+ \xi_i+L_{ij}+\delta_j<k
+ \quad\text{and}\quad s_j>1+\xi_i+L_{ij}.
+\end{equation}
+Let $C^+$ be the undirected graph containing $\{i,v\}$ whenever there is a \emph{nonempty} directed path $i\leadsto v$ in $D^+$ whose shortest length satisfies
+\begin{equation}
+ \xi_i+\operatorname{dist}_{D^+}(i,v)+\delta_v<k.
+\end{equation}
+Use the original lengths in this calculation. Equivalently these pairs can be joined by a segment of violating arcs lying on a strictly short source-to-sink path.
+
+Reverse the compressed graph and exchange source and sink to obtain $C^-$. In original coordinates the second inequality of (1) becomes $d_i>1+L_{ij}+\delta_j$. Reversal concerns paths in the compressed graph only. No causal or temporal order in the original equations is reversed.
+
+\begin{theorem}[Two directions and one parameter]\label{thm:main}
+Let $\tau$ denote minimum cardinality vertex cover and set
+\[
+ \kappa=\min\big\{\tau(C^+),\tau(C^-)\big\}.
+\]
+Minimum-cost confirmation can be solved in $O(2^\kappa\poly(N))$ time. The exponent counts exceptional sites, regardless of the number of available field readings or the numerical budget. If each private site admits a shared nonzero activation, $\kappa=0$ for every $k$.
+\end{theorem}
+
+\boxnote{\key{Why pairs matter.} With three private sites on a length-zero path $i\to b\to v$, only $i$ can start and only $v$ can end. At $k=1$ both arcs violate (1). Covering the two arcs by $b$ leaves $i$ and $v$ connected through a retained $b$. Condition (2) includes the missing pair $\{i,v\}$.}
+
+\topic{Units matter}
+The cost $c_j$ measures the burden of a confirmation and may be fractional. The lengths measure numbers of shared instructions. Replacing these counts by arbitrary real prices would remove the unit of slack used in the next proof. When $k$ covers every shared site, Section 3 gives the faster unbounded solution directly.
+
+\newtopic{5}{Proof of the parameterized algorithm}
+\topic{Choose the sites on which to branch}
+Construct both conflict graphs by acyclic shortest paths. For $r=0,1,\ldots$, test for a vertex cover of size at most $r$ in \emph{each} direction, stopping at the first success. At an uncovered edge branch on either endpoint and decrease the remaining allowance. Interleaving the directions costs $O(\sum_{r=0}^\kappa 2^r\poly(N))$. Use the winning orientation and write $E$ for its cover. Call all other remaining sites ordinary.
+
+Partition the solutions into $2^{|E|}$ branches, one for each subset $B\subseteq E$ whose private options are retained. Pay for $E\setminus B$ and delete them. Disallow further payments for vertices in $B$. If a feasible path uses only $B$ internally, reject the branch. Otherwise eliminate $B$ by replacing paths with internal vertices in $B$ by their shortest lengths. Denote the new arc lengths by $s',L',d'$. Remove and pay for all ordinary sites $v$ with $s'_v+d'_v\le k$. Segment interiors contain no other ordinary vertices, so these reductions remain valid after any later deletion.
+
+\begin{lemma}[No slack remains]
+After these steps the remaining graph has no source-to-sink path of length strictly below $k$.
+\end{lemma}
+\begin{proof}
+Suppose there were such a path of length $a<k$. It must contain at least two ordinary sites. Expand its compressed segments. Let $i,v$ be its last two ordinary sites. The portion between them has internal vertices only in $B$. Every arc $u\to w$ on this portion satisfies the first inequality of (1), since the entire path is short.
+
+If any such arc fails the second inequality, replace the full prefix ending at $w$ by the direct source segment of length $s_w\le1+\xi_u+L_{uw}$. This adds at most one. The remaining path through $v$ contains no ordinary vertex except $v$. Hence $s'_v+d'_v\le a+1\le k$, contradicting its survival. This step uses integrality.
+
+Otherwise the portion is a nonempty path in $D^+$. Its prefix and suffix witness (2). Both ordinary endpoints lie outside the cover, a contradiction. The reversed orientation has the same proof.
+\end{proof}
+
+\begin{center}
+\begin{tikzpicture}
+\node[nodep] (s) at (0,0) {$\src$};
+\node[nodep] (i) at (2.3,0) {$i$};
+\node[priv] (u) at (4.5,0) {$u$};
+\node[priv] (w) at (6.9,0) {$w$};
+\node[nodep] (v) at (9.2,0) {$v$};
+\node[nodep] (z) at (11.45,0) {$\snk$};
+\draw[arr] (s)--(i);\draw[arr,dashed] (i)--(u);\draw[bad] (u)--(w);
+\draw[arr,dashed] (w)--(v);\draw[arr] (v)--(z);
+\draw[arr] (s) to[bend left=18] node[lbl,above]{replace prefix by $s_w$} (w);
+\end{tikzpicture}
+\end{center}
+\capline{If the indicated arc admits the shortcut, the new path contains just one ordinary vertex, $v$. Either interior endpoint can coincide with its adjacent ordinary site.}
+
+\topic{Finish with an ordinary cut}
+Let $p,d$ be the remaining shortest distances from the source and to the sink. If no feasible path remains, no additional payment is needed. Otherwise the shortest length is $k$. Keep exactly the arcs $x\to y$ of length $\ell$ with $p(x)+\ell+d(y)=k$. Every such arc satisfies $p(y)=p(x)+\ell$, since a smaller value would yield a shorter complete path. Thus all surviving source-to-sink paths have length $k$ by telescoping. Every feasible path is retained. A minimum vertex cut on this fixed graph is optimal for the branch. Comparing branch costs proves Theorem~\ref{thm:main}. The cover search and the branch enumeration are additive costs.
+
+\newtopic{6}{How much can the parameter shrink?}
+Discard the length test in (2) and use all comparable pairs in the reachability order of $D^+$. The complement of any antichain is a valid cover. If $n'$ sites remain and the order has width $w$, the best such exponent is $h=n'-w$. This also bounds $\kappa$ by the number of sites without a shared nonzero activation. Indeed, the tails of violating arcs cover all comparable pairs and each tail lacks that activation. The heads form another cover.
+
+\topic{A polynomial alternative to computing the parameter}
+Make left and right copies of all sites and put an edge $i_Lv_R$ for every strictly comparable pair $i\prec v$. A matching of size $m$ chains the sites into $n'-m$ disjoint paths, so an antichain has size at most $n'-m$. A minimum bipartite vertex cover has size $m$ by the integral unit-capacity flow construction. At least $n'-m$ sites have neither copy covered and form an antichain. This proves equality and gives an exact $2^h\poly(N)$ algorithm. The length-filtered comparison in (2) need not be transitive.
+
+\topic{A strict separation at budget two}
+Let $L$ and $R$ each contain $m\ge2$ private sites. Add three more private sites $a,x,b$. All sites in $L\cup\{a\}$ have start length zero and all sites in $R\cup\{b\}$ have terminal length zero. The following are the only internal arcs.
+\begin{center}
+\begin{tikzpicture}
+\node[ordinary] (l) at (0,1) {$L$ \quad $m$ sites};
+\node[nodep] (a) at (0,-.45) {$a$};
+\node[priv] (x) at (4.5,.3) {$x$};
+\node[ordinary] (r) at (9,1) {$R$ \quad $m$ sites};
+\node[nodep] (b) at (9,-.45) {$b$};
+\draw[bad] (l)--node[lbl,above]{$1$ each}(x);
+\draw[bad] (x)--node[lbl,above]{$1$ each}(r);
+\draw[bad] (a)--node[lbl,below]{$0$}(x);
+\draw[bad] (x)--node[lbl,below]{$0$}(b);
+\end{tikzpicture}
+\end{center}
+Every arc violates (1) in both orientations. The widest antichain has size $m+1$, giving $h=m+2$. Every $L$-to-$R$ segment already costs two, so no such pair satisfies (2). The three vertices $a,x,b$ cover the remaining pairs. Three disjoint edges $\{\ell_1,x\},\{\ell_2,b\},\{a,r_1\}$ give the matching lower bound. Hence $\kappa=3$.
+
+Realize each unit arc by a distinct shared relay, each zero arc by a direct coefficient, starts by private residuals and ends by a fixed sum. All inactive event equations are zero. A private activation adds its incoming terms and its residual. At $m=40$, the instance has 83 private and 80 shared sites. The implementation checks eight branches instead of the $2^{42}$ assignments suggested by the order parameter. The unique unit-cost solution is $\{x\}$.
+
+\capline{This is a separation of structural parameters. The larger enumeration was never run. Simpler reductions may also solve this particular family.}
+
+\topic{Extracting the smaller parameter can itself be hard}
+Orient any graph $J$ by a total order. Give its arcs length one. Add a private start $p$ and a private end $q$, zero arcs $p\to q$, $p\to i$ and $i\to q$ for each original $i$, and only $s_p=d_q=0$ finite. At $k=2$ all internal arcs violate (1) in both directions. The two conflict graphs are $J$ joined to an adjacent pair of universal vertices, since two original arcs cost two. Thus $\kappa=\tau(J)+2$. This concerns the stated parameter before any additional pruning. It explains the bounded cover search in Section 5.
+
+\newtopic{7}{Hardness even with binary assignments}
+\begin{theorem}
+For every fixed integer $k\ge1$, deciding whether a sufficient set of cost at most $B$ exists is NP-complete. This holds for one target, unit field costs, exactly $k+1$ shared events, and at most one event at any site. Only pins to 0 or 1 are needed, with indegree at most two and nominal coefficients in $\{0,1,-1\}$.
+\end{theorem}
+\begin{proof}
+Membership follows by guessing the sites and testing for a remaining marked chain. Forming $H$ is polynomial in the bit model. Every acyclic path uses each input coefficient at most once, so a product of the input denominators clears every path product. The logarithm of the number of paths is polynomial. Sums, shortest paths and rational capacities thus have polynomial bit lengths.
+
+Start from vertex cover. Replace each edge $u w$ by $u\,p_e\,q_e\,w$ with fresh internal vertices. The original vertices, the $p_e$ and the $q_e$ form three independent parts. With a fixed set of original vertices selected, one new vertex per edge is necessary and sufficient except that an uncovered original edge needs two. Adding one endpoint of each uncovered edge proves that the optimum increases by exactly the original edge count.
+
+For this tripartite graph with parts $A,B,C$, give each vertex one private site $x_i$. Add shared sites $u_1,\ldots,u_k,v$. Their nominal equations are zero. The selected equations are
+\[
+\begin{aligned}
+ u_1&=1,& u_i&=u_{i-1}\quad(2\le i\le k),& x_a&=1\quad(a\in A),\\
+ x_b&=u_k+\sum_{a\sim b}x_a,&
+ x_c&=\sum_{a\sim c}x_a+\sum_{b\sim c}x_b,&
+ v&=\sum_{b\in B}x_b .
+\end{aligned}
+\]
+Use lowercase indices from their corresponding parts. The fixed readout is $v+\sum_{c\in C}x_c$. The shared-only side is zero. Any uncovered edge gives output one by choosing its endpoints and the shared events below.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Uncovered pair}&\textbf{Shared events selected}&\textbf{Cost in shared actions}\\
+\midrule
+$A,B$&$v$&$1$\\
+$B,C$&$u_1,\ldots,u_k$&$k$\\
+$A,C$&none&$0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Conversely, after a vertex cover is confirmed, surviving private sites form an independent set. Each $x_c$ is zero. A nonzero $x_b$ needs the entire $u$ chain, leaving no budget for $v$. Thus the sufficient sets are exactly the vertex covers.
+
+For every optional equation $r_j+\sum_{i<j}w_{ij}d_i$ introduce
+\[
+ q_j=\sum_{i<j}w_{ij}d_i,\qquad x_j=-q_j,\qquad d_j=x_j+q_j.
+\]
+Allow only the event $x_j\gets r_j$ with its original role. A skipped event passes zero and a selected event passes $r_j+q_j$. Expand each sum into binary additions. This realizes every test with the required pins, signed coefficients and degree bound.
+\end{proof}
+
+\newtopic{8}{Checking a claimed optimum}
+\topic{Upper and lower bounds use different evidence}
+Given a proposed solution, an independent verification pass removes its private events and checks for any surviving marked chain. This tests sufficiency. An optimality claim also has to rule out every cheaper set, including sets in branches that did not win.
+
+Take a branch with paid exceptional set $E\setminus B$. Its retained sites in $B$ are unchargeable. An actual harmful test with private sites entirely in $B$ disproves the branch. Otherwise use a collection of actual harmful tests $S_r$ with masses $w_r>0$, avoiding every paid exceptional site. Demand that
+\[
+ \sum_{r:\,j\text{ is private in }S_r}w_r\le c_j
+ \qquad\text{for every }j\notin E.
+\]
+Every feasible solution must hit every test in a chargeable site. Summing the inequalities yields the branch lower bound $\sum_{j\in E\setminus B}c_j+\sum_r w_r$. The paid exceptional cost alone can sometimes rule out the branch.
+
+\topic{Why a matching certificate exists}
+The initial and branch-specific forced sites each provide a test whose only chargeable private site is itself. Give it the site's price. Decompose the residual cut's maximum flow into paths and expand the compressed segments. A path gives a nonzero marked chain. Shrink it to a minimal marked subchain before replaying the actual equations. This operation can only decrease congestion. If it leaves no chargeable site, the branch is infeasible. Otherwise the packed tests attain the claimed branch cost. For zero-cost sites a zero contribution needs no test.
+
+\boxnote{\key{Audit rule.} Cover every branch, check every claimed test by direct substitution, verify capacities and compare branch lower bounds to a feasible solution. The checker need not trust the routine that selected the exceptional sites or computed the cut.}
+
+\topic{A bounded-cost fallback}
+When exponential search is undesirable, keep the shared count as a layer of a marked reachability graph. At each private site put one payment edge per incoming count. Private choices merge immediately after that edge. Shared transitions bypass payment, increment the count, and preserve the mark. A cut on this graph yields a sufficient set by taking the union of its paid sites.
+
+Any optimal original solution pays for at most $k+1$ copies of each site in the layered graph. Thus the union costs at most $(k+1)$ times optimum. Shrink flow paths to actual tests and divide all masses by the larger of one and their maximum congestion relative to positive field prices. The scaling factor is at most $k+1$. Zero-capacity private edges carry no flow. This gives a directly verifiable interval even when the two bounds do not coincide.
+
+\capline{The preview uses a default cap of eight exceptional sites. A result whose bounds differ is labelled as an upper bound. The exact API can explicitly remove this cap.}
+
+\newtopic{9}{Checks against original equations}
+The reference implementation uses rational arithmetic. Small-instance oracles evaluate both systems directly for every legal choice and enumerate confirmation subsets where stated. These checks target different statements and have overlapping inputs. They should not be summed as independent samples.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xrl@{}}
+\toprule
+\textbf{Check}&\textbf{Count}&\textbf{Unit}\\
+\midrule
+Marked-chain solver on three-site models & 29,160 & constrained searches\\
+Random signed replacements & 84,721 & configurations\\
+Pins and restorations & 16,614 & configurations\\
+Unlimited minimum confirmation & 12,564 & weighted instances\\
+Budget solver and fallback & 4,232 & instances\\
+Forward predecessor reduction & 5,333 & budget instances\\
+Short-path covers, compared with enumeration & 108,396 & confirmation subsets\\
+Reachability orders on six ordered vertices & 32,768 & directed graphs\\
+Two fixed systems, small and randomized & 86,330 & pairs and policies\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\topic{A single permission can change the optimum by a factor of 64}
+In the draft, a gate pinned to zero would normally sum 64 zero inputs. Each input may privately be one. The gate may privately return to its summation rule. With no common release, confirming the gate suffices, and the private release combined with any input change proves a cost of at least one. If a future common action can restore the gate, each input can cause a discrepancy alone. All 64 inputs must be confirmed. They also suffice because the private release then has no effect. The same construction works with any positive number of inputs.
+
+\topic{A large separation can be rare}
+On 500 generated quotient graphs at three budgets each, the conflict-cover parameter was zero 1,260 times and at most four throughout. Reversing the graph gave a strictly smaller cover in 31 cases. Filtering reachability by the remaining budget gave no strict improvement over the order parameter in that particular random suite. Section 6 supplies an explicit family where the difference is unbounded. Neither check estimates a deployment distribution.
+
+\topic{What the machine checked}
+The Lean development connects the original affine equations to the marked expansion, to the feasibility condition after a given partition, and to the shortest-path cut condition. Separate proofs cover the integer vertex-cover construction and binary pin simulation. The proof of complexity, the algorithms for computing the cover and maximum flow, and the Python implementation are outside these formal statements.
+
+\capline{Run \code{python -B -m phase3.suite --full} to reproduce the checks.\\Results are in \code{reports/phase3/verification.json}. The formal forward criterion is in \code{formal/antichain}.}
+
+\newtopic{A}{Two fixed interpretations}
+Consider complete states with baseline vectors $b,c$ and strict total effects $B=H-I$ and $C=H'-I$. Each state is acyclic, with possibly different orders. A follow-up pins an editable subset $S$ to a common vector $u$ of absolute values. The following result concerns overwrites, with any existing pins retained until overwritten.
+
+Call an edge $i\to j$ common if $B_{ij}=C_{ij}\ne0$. A certificate consists of a common suffix $j\leadsto t$ to a target, possibly of length zero, with one of two beginnings. Either $b_j\ne c_j$, or a preceding edge $i\to j$ has $B_{ij}\ne C_{ij}$. Its support is every vertex except the terminal $t$. All support vertices must be editable.
+
+\begin{theorem}[Minimal distinguishing sets]
+Certificate supports and distinguishing follow-up supports have identical inclusion-minimal elements. This remains true when each editable field is allowed any two prescribed distinct absolute levels. Consequently existence agrees on every downward-closed support policy.
+\end{theorem}
+\begin{proof}
+A pinned target agrees automatically. Otherwise, after pinning $S$, the first system's value at $t$ is $b_t$ plus a sum over nonempty $U\subseteq S$. The summand is zero unless there is a strict-effect path $i_1,\ldots,i_m,t$ visiting $U$ exactly. Such a path orders $U$ uniquely by acyclicity. The term is
+\[
+ (-1)^{m-1}(u_{i_1}-b_{i_1}) B_{i_1i_2}\cdots B_{i_mt}.
+\]
+This follows by successively substituting the residual needed at each pinned site to cancel earlier effects. The second system has the analogous expansion.
+
+If $S$ includes no certificate, trace any such path backwards from $t$. The first unequal edge would give a certificate. If all edges agree, unequal starting values would give one as well. Hence the two expansions coincide in both directions.
+
+Now take an inclusion-minimal certificate with support $W$. Every term on a proper subset agrees. For a common path with unequal starting values, the full term differs by a nonzero constant. For an unequal first edge, its source $i$ does not occur in the common suffix, by acyclicity of the system containing the edge. A path in the other system starting at $i$ must visit the remaining vertices in the unique order imposed by that suffix. If no such path exists, its full term has zero slope in $u_i$. In either case the slope difference is nonzero. Fix the other levels and try the two levels of $i$. At least one separates. This proves both minimality claims.
+\end{proof}
+For nonnegative additive costs minimize price and then support size by a reverse scan of the common graph, appending a baseline or incoming-edge discrepancy. After the strict effects are available the path phase takes $O(|V|+|B|_0+|C|_0)$ arithmetic operations. Listing all minimal supports can require exponential output. A larger support can hide an existing difference.
+
+\boxnote{\key{An invisible error.} Two states may differ on the number of tables while the displayed number of trips is explicitly pinned. If the only future actions are absolute overwrites, the trips are equal initially and remain equal after every such assignment. Even an exhaustive behavioral test of this display cannot establish that all of the user's instructions were recorded.}
+
+\newtopic{B}{What is established and what remains open}
+\topic{Scope of the contribution}
+Dataflow revision, joint interventions and the use of algebraic path products all have substantial prior literature [1--3]. Even the existence of general polynomial tests for two fixed systems has algebraic precedents [4]. Our fixed-pair result supplies an explicit common-suffix description of the minimal supports. The marked expansion exploits a site-specific factorization. Neither the elementary two-level interpolation fact nor the path product alone is a priority claim.
+
+The unbounded cut uses a same-state merge related to regular path resilience [5]. In a bounded problem, merging across count states can splice incompatible paths. The final shortest-path reduction is classical [6]. The steps to scrutinize here are the specific $k+1$-event hardness construction, the activation condition, and the short-pair cover that removes slack before that reduction. Other parameterizations of length-bounded cuts exist [7]. We have not established priority over the full literature.
+
+\topic{Limitations and open problems}
+Signed exact cancellation is essential to several constructions. Numerical tolerances, correlated alternatives, and edits to topology that destroy the common order need separate treatment. For example, forcing a pair of private events to occur together invalidates the subchain argument in Section 2. No approximation guarantee is asserted for noisy floating-point comparisons. The labelling and feedback experiments are reported separately in the companion study of partial corrections.
+
+We leave open whether one can approximate the restricted problem with a factor independent of $k$ under the same input restrictions, or obtain an exact parameterization that avoids enumerating as many exceptional sites. The present lower bound does not exclude either possibility.
+
+\topic{Selected primary sources}
+{\small
+\refitem{[1] Andreas et al., TACL 2020.}{https://aclanthology.org/2020.tacl-1.36/}{Task-Oriented Dialogue as Dataflow Synthesis.}
+\refitem{[2] Nandy, Maathuis and Richardson.}{https://arxiv.org/abs/1407.2451}{Estimating the effect of joint interventions from observational data in sparse high-dimensional settings.}
+\refitem{[3] Mahajan, Rao and Sreenivasaiah, MFCS 2012.}{https://www.cse.iitm.ac.in/~bvrr/conf/mfcs12.pdf\#page=6}{Monomials in Read-Once/Twice Formulas and Branching Programs, Lemmas 2--3.}
+\refitem{[4] Gurjar, Korwar, Saxena and Thierauf, CCC 2015.}{https://doi.org/10.4230/LIPIcs.CCC.2015.323}{Deterministic Identity Testing for Sum of Read-once Oblivious Arithmetic Branching Programs.}
+\refitem{[5] Amarilli et al., arXiv 2412.09411v4.}{https://arxiv.org/abs/2412.09411v4}{Resilience for Regular Path Queries, Lemma 3.19 and proof of Theorem 3.15.}
+\refitem{[6] Baier et al., ICALP 2006.}{https://page.math.tu-berlin.de/~skutella/ICALP06-final.pdf\#page=7}{Length-Bounded Cuts and Flows, Theorem 5 and discussion.}
+\refitem{[7] Knop and Dvo\v{r}\'ak, arXiv 1511.02801.}{https://arxiv.org/abs/1511.02801}{Parameterized complexity of length-bounded cuts and multi-cuts.}
+}
+\end{document}

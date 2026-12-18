@@ -1,0 +1,539 @@
+{
+  "learned": {
+    "history": {
+      "all_low": {
+        "asked": 1641,
+        "corrections": 142,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 246,
+        "positive_asked": 1457,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 582,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 0.993826199774,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 1641,
+        "corrections": 142,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 246,
+        "positive_asked": 1457,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 582,
+        "wrong": 9
+      },
+      "threshold": 0.993826199774,
+      "window": {
+        "asked": 1641,
+        "corrections": 142,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 246,
+        "positive_asked": 1457,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 582,
+        "wrong": 9
+      }
+    },
+    "last": {
+      "all_low": {
+        "asked": 1641,
+        "corrections": 142,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 246,
+        "positive_asked": 1457,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 582,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 0.990908268978,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 1365,
+        "corrections": 138,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 153,
+        "positive_asked": 1181,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 545,
+        "wrong": 9
+      },
+      "stop_delta": {
+        "asked": {
+          "observed": -276,
+          "p025": -339,
+          "p975": -220
+        },
+        "wrong": {
+          "observed": 0,
+          "p025": 0,
+          "p975": 0
+        }
+      },
+      "threshold": 0.990908268978,
+      "window": {
+        "asked": 1206,
+        "corrections": 138,
+        "no_action_asked": 124,
+        "no_action_wrong": 0,
+        "over_three": 135,
+        "positive_asked": 1082,
+        "positive_wrong": 10,
+        "sessions_asked": 280,
+        "turns": 483,
+        "wrong": 10
+      },
+      "window_delta": {
+        "asked": {
+          "observed": -435,
+          "p025": -509,
+          "p975": -366
+        },
+        "wrong": {
+          "observed": 1,
+          "p025": 0,
+          "p975": 3
+        }
+      }
+    },
+    "undo": {
+      "all_low": {
+        "asked": 1641,
+        "corrections": 142,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 246,
+        "positive_asked": 1457,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 582,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 0.993826199774,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 1638,
+        "corrections": 142,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 245,
+        "positive_asked": 1454,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 582,
+        "wrong": 9
+      },
+      "threshold": 0.993826199774,
+      "window": {
+        "asked": 1638,
+        "corrections": 142,
+        "no_action_asked": 184,
+        "no_action_wrong": 0,
+        "over_three": 245,
+        "positive_asked": 1454,
+        "positive_wrong": 9,
+        "sessions_asked": 307,
+        "turns": 582,
+        "wrong": 9
+      }
+    }
+  },
+  "logistic": {
+    "history": {
+      "all_low": {
+        "asked": 1574,
+        "corrections": 143,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 222,
+        "positive_asked": 1420,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 605,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 0.991858721047,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 1574,
+        "corrections": 143,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 222,
+        "positive_asked": 1420,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 605,
+        "wrong": 9
+      },
+      "threshold": 0.991858721047,
+      "window": {
+        "asked": 1574,
+        "corrections": 143,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 222,
+        "positive_asked": 1420,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 605,
+        "wrong": 9
+      }
+    },
+    "last": {
+      "all_low": {
+        "asked": 1574,
+        "corrections": 143,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 222,
+        "positive_asked": 1420,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 605,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 0.990973103206,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 1311,
+        "corrections": 139,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 139,
+        "positive_asked": 1157,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 564,
+        "wrong": 9
+      },
+      "stop_delta": {
+        "asked": {
+          "observed": -263,
+          "p025": -324,
+          "p975": -208
+        },
+        "wrong": {
+          "observed": 0,
+          "p025": 0,
+          "p975": 0
+        }
+      },
+      "threshold": 0.990973103206,
+      "window": {
+        "asked": 1263,
+        "corrections": 139,
+        "no_action_asked": 135,
+        "no_action_wrong": 0,
+        "over_three": 133,
+        "positive_asked": 1128,
+        "positive_wrong": 9,
+        "sessions_asked": 288,
+        "turns": 542,
+        "wrong": 9
+      },
+      "window_delta": {
+        "asked": {
+          "observed": -311,
+          "p025": -374,
+          "p975": -252
+        },
+        "wrong": {
+          "observed": 0,
+          "p025": 0,
+          "p975": 0
+        }
+      }
+    },
+    "undo": {
+      "all_low": {
+        "asked": 1574,
+        "corrections": 143,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 222,
+        "positive_asked": 1420,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 605,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 0.991858721047,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 1570,
+        "corrections": 143,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 220,
+        "positive_asked": 1416,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 604,
+        "wrong": 9
+      },
+      "threshold": 0.991858721047,
+      "window": {
+        "asked": 1570,
+        "corrections": 143,
+        "no_action_asked": 154,
+        "no_action_wrong": 0,
+        "over_three": 220,
+        "positive_asked": 1416,
+        "positive_wrong": 9,
+        "sessions_asked": 296,
+        "turns": 604,
+        "wrong": 9
+      }
+    }
+  },
+  "prefix": {
+    "history": {
+      "all_low": {
+        "asked": 2508,
+        "corrections": 143,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 145,
+        "positive_asked": 1519,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1430,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 2.721813917160034,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 2508,
+        "corrections": 143,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 145,
+        "positive_asked": 1519,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1430,
+        "wrong": 9
+      },
+      "threshold": 2.721813917160034,
+      "window": {
+        "asked": 2508,
+        "corrections": 143,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 145,
+        "positive_asked": 1519,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1430,
+        "wrong": 9
+      }
+    },
+    "last": {
+      "all_low": {
+        "asked": 2508,
+        "corrections": 143,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 145,
+        "positive_asked": 1519,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1430,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 2.6872482299804688,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 2161,
+        "corrections": 139,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 86,
+        "positive_asked": 1172,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1326,
+        "wrong": 9
+      },
+      "stop_delta": {
+        "asked": {
+          "observed": -347,
+          "p025": -415,
+          "p975": -285
+        },
+        "wrong": {
+          "observed": 0,
+          "p025": 0,
+          "p975": 0
+        }
+      },
+      "threshold": 2.6872482299804688,
+      "window": {
+        "asked": 2059,
+        "corrections": 139,
+        "no_action_asked": 921,
+        "no_action_wrong": 0,
+        "over_three": 81,
+        "positive_asked": 1138,
+        "positive_wrong": 9,
+        "sessions_asked": 688,
+        "turns": 1259,
+        "wrong": 9
+      },
+      "window_delta": {
+        "asked": {
+          "observed": -449,
+          "p025": -519,
+          "p975": -383
+        },
+        "wrong": {
+          "observed": 0,
+          "p025": 0,
+          "p975": 0
+        }
+      }
+    },
+    "undo": {
+      "all_low": {
+        "asked": 2508,
+        "corrections": 143,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 145,
+        "positive_asked": 1519,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1430,
+        "wrong": 9
+      },
+      "calibration": {
+        "active": {
+          "n": 209,
+          "q": 2.721813917160034,
+          "rank": 200
+        },
+        "other": {
+          "n": 791,
+          "q": "-inf",
+          "rank": 735
+        }
+      },
+      "stop": {
+        "asked": 2504,
+        "corrections": 143,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 145,
+        "positive_asked": 1515,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1428,
+        "wrong": 9
+      },
+      "threshold": 2.721813917160034,
+      "window": {
+        "asked": 2504,
+        "corrections": 143,
+        "no_action_asked": 989,
+        "no_action_wrong": 0,
+        "over_three": 145,
+        "positive_asked": 1515,
+        "positive_wrong": 9,
+        "sessions_asked": 710,
+        "turns": 1428,
+        "wrong": 9
+      }
+    }
+  }
+}

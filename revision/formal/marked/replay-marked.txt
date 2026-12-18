@@ -1,0 +1,50 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+FieldCriterion.lean sha256=04b8464bf6e833a84621cc728aba436324e8984edb8aa79e302afa36b006c188
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FieldCriterion
+Subsets.lean sha256=99ae8b05e06c1a75278d2a9b339e1a01dcabba22f3c2278a7d11d5503ffe7e1f
+'Marked.exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.minimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.isolated_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Subsets
+Chains.lean sha256=52cf6fa0f7248e027f6ebce86686f0f63c57e701963fac710afa9f1e706b0074
+'Marked.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.marked_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Chains
+Kernel.lean sha256=8a95bd3a228776ea8e666f2345fee9d8c269c81ceac346bf81c42016741deced
+'Marked.System.W_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.eval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.increments_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Kernel
+Edits.lean sha256=93dfa293907cf7b275d0f22bea6af2803999df2a9b121bbf8021fd87eada5f7d
+'Marked.System.distinct' depends on axioms: [propext, Quot.sound]
+'Marked.System.state_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.actual_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Edits
+Equivalence.lean sha256=cfcbce11ed1144d75c023d39465980030d36ea433bcb8e5a439a2c9b29ccf300
+'Marked.System.state_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.distinguish_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.minimal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.certificate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Equivalence
+Enumeration.lean sha256=8d1c6be7c41599e19197c046d59fc94dc3a45fb6c9b59976e3ff77c6800f6192
+'Marked.System.once_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.explicit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Enumeration
+RealMarked.lean sha256=fde9b0e8c8397a0c067fce359005adf3662b9a218cc60794ec0b56f65b2bd684
+'Marked.RealMarked.explicit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.distinguish_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.minimal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.certificate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RealMarked
+PASS modules=8 axiom_reports=32

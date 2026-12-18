@@ -1,0 +1,440 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+batch/Model.lean sha256=45f663201c70cd9970be34bb624a9a651a73081f1950e4d2ff70b82a95f44364
+kernel replay passed Model
+field/FieldCriterion.lean sha256=04b8464bf6e833a84621cc728aba436324e8984edb8aa79e302afa36b006c188
+'FieldEffect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldEffect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed FieldCriterion
+compressed/Lengths.lean sha256=e34580dd6f2590345c5dbea734bbe733a3344d8faec45d459577e3a5598ed0e0
+'Compressed.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Lengths
+dag/Effect.lean sha256=c0279df9f58a9e8298a9e630e3f56ec79603072df9aa147e7e6985671aedeab8
+kernel replay passed Effect
+hard/Triples.lean sha256=01648777758352e57b964448f3cf77d49adb60845a8163b57615c8e5db486477
+kernel replay passed Triples
+marked/Subsets.lean sha256=99ae8b05e06c1a75278d2a9b339e1a01dcabba22f3c2278a7d11d5503ffe7e1f
+'Marked.exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.minimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.isolated_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Subsets
+Revision.lean sha256=0b8ef733ef20ec3a54caf3a71a48b511110ef0db8a45613c534fb8c451a2c7e0
+'Revision.single_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revision.two_iff' depends on axioms: [propext]
+'Revision.saturation' depends on axioms: [propext]
+'Revision.strict_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Revision
+risk/Bridge.lean sha256=ec32d8c19a65c72ba61e57a9dbbfe41cc6a7f1f5cd9ab2bf5794c1f189afb492
+'Risk.no_hazard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Risk.all_low_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Risk.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Bridge
+window/Deletion.lean sha256=37097c66580e3ce29358d41a5ecd6579be72b6d39c53e46353d15782c32619cd
+'Window.signature_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Deletion
+batch/Orders.lean sha256=adc90d3405b42781dd0f541248b7bb2b434823e737a6dfc3ee9374cc35f23b5b
+kernel replay passed Orders
+field/FieldWidth.lean sha256=a2acc3956db55bf27b7b2bde70dff8369cde986d0e67a19e4d764ad6c398974e
+'FieldWidth.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldWidth.direct_iff_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldWidth.exact_direct_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed FieldWidth
+provenance/Fixed.lean sha256=f86de7abe03b5d8ac661ca671e1a311a0216992042d465e0dbd7f8e4e552a8e6
+'Provenance.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Fixed
+query/Query.lean sha256=f5c64fa352140dccfd723ba2f8506dbdcc6fb63def1ec311311dbd37f1335b9e
+kernel replay passed Query
+separator/Affine.lean sha256=b3209b5903c6f32fd10773f1ae87c913650222becb0074e6f0f859168548a594
+'AffineAudit.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.Checks.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Affine
+compressed/Contract.lean sha256=9b14c74d12961b8951e121166ee996e5a116660708296962987d88c44a05e659
+'Compressed.through_iff' does not depend on any axioms
+'Compressed.collapse_iff' depends on axioms: [propext, Quot.sound]
+kernel replay passed Contract
+dag/Recover.lean sha256=5f48ea037a5ddad5c9d1b2398d42154cb8c503403512475930011b4f7b03cd1f
+kernel replay passed Recover
+hard/Gates.lean sha256=b058387f5235ec3fcad586ff70bd8c156d69e9a9498523d803290ab1effb5713
+'Hard.all_outputs' depends on axioms: [propext, Quot.sound]
+'Hard.budget_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.all_true' depends on axioms: [propext, Quot.sound]
+kernel replay passed Gates
+marked/Chains.lean sha256=52cf6fa0f7248e027f6ebce86686f0f63c57e701963fac710afa9f1e706b0074
+'Marked.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.marked_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Chains
+window/Prefix.lean sha256=65df6055937350bb84a7059f2eb5dbba277c8c91a6dfe898632882bd2a573246
+'Window.entries_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Prefix
+batch/Extension.lean sha256=a66f586d3a1749efd227f05ef01e291d5cfacc255c6235413bdc464e7926b25d
+kernel replay passed Extension
+provenance/Identify.lean sha256=3d08ab7427124aa13c308525ef2cde1afc0cd202e51f5ef18a9dbc6e5c2ac626
+'Provenance.one_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.nonroot_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.root_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Identify
+query/Schedule.lean sha256=11a2ee65ea1e18def439f499e71d935fb31108010fb856eb83181658a87937d9
+kernel replay passed Schedule
+separator/RecoverAffine.lean sha256=d3d0635f1b11a47f62b6280a670b6ae453245daaf08d92152c86f6d083831f60
+'AffineAudit.binary_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.affine_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RecoverAffine
+compressed/Exceptions.lean sha256=bf175e7438aec846685452c54517e759965dfd4d0c2b4538a918ab43c2c7283d
+'Compressed.regular_after' depends on axioms: [propext, Quot.sound]
+'Compressed.branch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.exceptions_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Exceptions
+dag/Criterion.lean sha256=7893a0a3276acb3e4eb1dec5f259e6d433640360f6d5f59f3f6b20544041bbb4
+'Effect.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Criterion
+hard/Cover.lean sha256=f8541c9a2677e1a7dd7aa1a04378f90818db9f58e9eeba1876ef35ab1ad53e6d
+'Hard.covered_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.safe_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.soft_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.hard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Cover
+hard/Subdivision.lean sha256=872749b21461ddbe463b6d879dd8650335ed54566bf94a1414d515dc1906ec34
+'Hard.Graph.extend_cover' depends on axioms: [propext, Quot.sound]
+'Hard.Graph.cover_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.cost_floor' depends on axioms: [propext, Quot.sound]
+kernel replay passed Subdivision
+marked/Kernel.lean sha256=8a95bd3a228776ea8e666f2345fee9d8c269c81ceac346bf81c42016741deced
+'Marked.System.W_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.eval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.increments_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Kernel
+window/Scan.lean sha256=f6b0d1ecf552dee60c5f3b659b1e92f4e70be83bb6753ccbba86273198194edb
+'Window.success_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.error_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Scan
+batch/Singles.lean sha256=4c5931b4d42d4efa27130fb967f40569778a5eb7baa0d7484281b5e04a427c70
+'Batch.singleton_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Singles
+provenance/Propagation.lean sha256=813f83749bfe809b3d65dc93bce9053972aa4d96067fe242988a7cfad67dd9bf
+'Provenance.parent_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.trace_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.two_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Propagation
+query/Star.lean sha256=ada7c92f1be2709559220ce43ee0aa9d55feb40163157d0c8019b37f1aa5fc86
+kernel replay passed Star
+query/Upper.lean sha256=82d2aad9c271585497bffcf7e8e3bbd4ef67a8d21ae5f892c7438cf9f49f7ccd
+'Query.one_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.two_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Upper
+separator/Supports.lean sha256=2c62465d48180e2a6330a8291a88567c085d9cebc1bf7b85aecff80167e4a534
+'AffineAudit.Cert.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.policy_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.binary_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.minimum_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.same_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Supports
+compressed/Shortest.lean sha256=00595c8d919423691b846fad9b1b0ff5f7140fb0514ec61ea9b999a0240b5ee8
+'Compressed.shortest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.shortest_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.shortest_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Shortest
+dag/Observe.lean sha256=50f3c51d78250720dd6e38c8508c3d1913f6cf35b4c3659bd4b76f32f4e0cc48
+'Effect.response_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Observe
+dag/Width.lean sha256=4d79d04f3ce3ec90b19afb412808e7a7736fdf03fc00fe0e76ecc27000d9caf5
+'SharpWidth.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Width
+hard/Repair.lean sha256=04d58a96bfe4154de9b6b09490d0037a6b5463f64d08caa7add403b720acb194
+'Hard.Graph.repair_price' depends on axioms: [propext, Quot.sound]
+'Hard.Graph.twice_subdivided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.min_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Repair
+marked/Edits.lean sha256=93dfa293907cf7b275d0f22bea6af2803999df2a9b121bbf8021fd87eada5f7d
+'Marked.System.distinct' depends on axioms: [propext, Quot.sound]
+'Marked.System.state_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.actual_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Edits
+window/Needed.lean sha256=e473033df8f92fc17ee3407a87039551b1d19a455735a06f5357ab87b21f1d0e
+'Window.required_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.asked_exact' depends on axioms: [propext, Quot.sound]
+kernel replay passed Needed
+batch/Pairs.lean sha256=4cc44390e6864653ff86cd7cbff20aa989666e3090e1d9968853d85200799942
+'Batch.rank_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Pairs
+query/Lower.lean sha256=7a0d74181760c3874a49a56a39bbf27b4213b99f4d4ddc0b00a4c96dab3bc713
+'Query.optimal_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.optimal_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Lower
+separator/Focused.lean sha256=0665da0211f8866e0b2e9560ea2130c077bfac102cf09c748eeaad9862eeca6f
+'AffineAudit.edge_two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.baseline_one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Focused
+compressed/Slack.lean sha256=9469b8c5e477e06e4073d6691c4e4ef1dbb4fa555d1294edff76b9aaac45e05e
+'Compressed.delta_xi' depends on axioms: [propext, Quot.sound]
+'Compressed.xi_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.xi_shortcut' depends on axioms: [propext, Quot.sound]
+'Compressed.no_cheap' depends on axioms: [propext, Quot.sound]
+kernel replay passed Slack
+dag/Direct.lean sha256=dfcf0087a0eaeda4ddb4fa4ab0ce202716d9e8b2d3cac17cf9e634124e3b125a
+kernel replay passed Direct
+hard/Reduction.lean sha256=3237b7d66465ae22403280b9eb8d397f077e867e83473a4e0e0bd7a6e4162842
+'Hard.Graph.soft_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.hard_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.Graph.exact_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Reduction
+marked/Equivalence.lean sha256=cfcbce11ed1144d75c023d39465980030d36ea433bcb8e5a439a2c9b29ccf300
+'Marked.System.state_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.distinguish_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.minimal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.certificate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Equivalence
+window/Policy.lean sha256=326156de6a49b659e68b555932786e43fe432b88d65a017e91f7e8e2dd45ecd9
+'Window.run_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.strategy_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.indistinguishable' depends on axioms: [propext]
+kernel replay passed Policy
+batch/Count.lean sha256=ccc732875dc3991c41ce23905cc1adeb0af6e2fd3ed24aa094145ce839458da4
+'Batch.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Count
+query/DirectTree.lean sha256=afba8ea85640095f328bf3a83fb493a6b7f371c9a9e95962c12c4c25915f10b1
+'Query.returned_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.direct_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed DirectTree
+separator/DirectAffine.lean sha256=3059afc3a2914e599932c22e19f6c30c8cf112d2c716353acd786acdc6a5e98a
+'AffineAudit.fits_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.direct_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.direct_two_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed DirectAffine
+compressed/Tight.lean sha256=40d5e016d9e245c335070708b01051c5800aacacfc802a6571ea6835177093a6
+'Compressed.prefix_least' depends on axioms: [propext, Quot.sound]
+'Compressed.tight_iff' depends on axioms: [propext, Quot.sound]
+'Compressed.no_cheap_shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Tight
+dag/Structural.lean sha256=a339eb6920c7f599a1cc6c81ab7c4b8d2c96770321940be6f17d608ec0939106
+'Effect.answer_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.unique_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Effect.structural_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Structural
+hard/OneMore.lean sha256=cc9904c2a4b34672b193af0902a95edd60afd4a9803247b87ac1f0849d8c964f
+'Hard.one_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hard.hard_one_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed OneMore
+confirm/Hitting.lean sha256=3e451db225df7b87b0e910e61b6fe5b8997c354b0842d1a607f967fa3ab98980
+'Confirm.sufficient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confirm.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confirm.independent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Hitting
+marked/Enumeration.lean sha256=8d1c6be7c41599e19197c046d59fc94dc3a45fb6c9b59976e3ff77c6800f6192
+'Marked.System.once_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.System.explicit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Enumeration
+window/Optimal.lean sha256=4ee4ca868b9a343b89d0974a7dcdc425c7fbfb2f614eee141b266e09ef26952e
+'Window.independent_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.independent_locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.must_ask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.instance_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.product_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Optimal
+batch/Exact.lean sha256=3b86aaad54e026dd9c7a0d43e0c0075e5866700f506852c37c388a6b39a8891d
+'Batch.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Exact
+query/Unknown.lean sha256=fbef175b4b4ef27047384beacca0a8279a8a8cb67d98268ab08ec4a0e3ce16a0
+'Query.unknown_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.unknown_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.single_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Unknown
+compressed/Branches.lean sha256=befbea17c0adbe1658cefe5e4bef492067bb460780e319313b1d0e9b0c8970ce
+'Compressed.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.reject_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.xi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.delta_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.base_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Branches
+dag/Realize.lean sha256=5bdfc2031f9e5f406374e3204ab421bf1164705fafb55c8729bcf325ea474503
+'Effect.induced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Realize
+access/Spine.lean sha256=b7551848b4537c839cf79139c1e63709b467d6feff00548aafa05d927b26e01e
+'Access.split_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.live_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Spine
+confirm/Packing.lean sha256=8f13ab96f5a69a2be195e0ec6436b699690a7d80cac9db9ba0845bfd35f63664
+'Confirm.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confirm.prices_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confirm.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Packing
+window/Positions.lean sha256=126cce1d8b627faa717ad81062310c32ff8198118a8ce45173970be7847f3b55
+'Window.valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.decoder_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Positions
+batch/Structure.lean sha256=0035e456a391928f1ab79bc41a579f7bf6ef83bf82817cc00829547124a6594b
+'Batch.Structural.project_valid' depends on axioms: [propext, Quot.sound]
+'Batch.Structural.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.expand_acyclic' depends on axioms: [propext, Quot.sound]
+kernel replay passed Structure
+query/Ordered.lean sha256=7ba3220b249d21f04b64ae16bdc6c051a28f8c10241a52878fd126c40e9a5880
+kernel replay passed Ordered
+antichain/Violations.lean sha256=f836b5a3f92b099290a06aacf9623e1949ab457d4c1e9cc91eea967ec258f8f7
+'Compressed.conflict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.antichain_separated' does not depend on any axioms
+'Compressed.xi_no_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.xi_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.replace_or_violate' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Violations
+dag/FinalWidth.lean sha256=60b7c7632c373350c4ee5869f0530531e72483310504891fa619ca5155a3c36d
+'SharpWidth.direct_iff_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWidth.exact_direct_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed FinalWidth
+access/SiteGraph.lean sha256=ffea36528ada297af55f30d45902a6f0d13c5a5fcedf07548e127c5e17dfcaee
+'Access.full_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.missed_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed SiteGraph
+confirm/Sound.lean sha256=07bf46b8a91ef80618237371d55c897f57750fee53a3570f7993bf4a85dd8686
+'Confirm.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confirm.independent_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Sound
+batch/Answers.lean sha256=a829cc1d9155ebd1e184c109a639233e52d3677e77babefb8742d75756f5cbc7
+'Batch.Structural.raw_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Answers
+query/OrderUpper.lean sha256=084bf0a732cd716dc72edbe388ad19eba7c370e2d85330e401cddc2d14feb211
+'Query.Ordered.upper_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed OrderUpper
+antichain/Segment.lean sha256=8cbca0d41f23a9c4f99fd90bd62f4744b26162a9ea9b76e60bf006cdf63f22c4
+'Compressed.segment_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.separated_shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.separated_no_cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.antichain_no_cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Segment
+access/Paths.lean sha256=d8e4a7bca68d1a90a808e5b5ca984da33fdfd133a9ae0edcb9cab3a04cb6e9e6
+'Access.route_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.reach_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.residual_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Paths
+batch/TwoBatch.lean sha256=70bd4066a8607be156c3170d3e213fe27026f02933f76c6b7f97ed5c2a027010
+'Batch.Structural.two_batch_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.one_batch_cost' depends on axioms: [propext, Quot.sound]
+'Batch.Structural.one_batch_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.Structural.exact_two_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed TwoBatch
+query/OrderLower.lean sha256=f83fc9532206e0cead8daecbb69519265f5a1ea7bc2c8c3e8da3ada1901a283a
+'Query.Ordered.known_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.Ordered.known_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed OrderLower
+antichain/PairCut.lean sha256=094603da6fff7beb95f0bca37934550f5d117e7d350cb0094a0bf746b548a3e0
+'Compressed.separated_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.separated_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.antichain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.cover_iff_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.pair_cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed PairCut
+access/AccessCriterion.lean sha256=c9a87fc4f1193a7c982e0caf077955e81b8ead528fc75e8603a80eecbd6d1700
+'Access.discrepancy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.full_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.pins_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed AccessCriterion
+query/Triangular.lean sha256=0f614b4fd65cea4eea05d6ccb83c0bc1915c98eae81c53b65c4cb10b7fbf7c8d
+'Query.Ordered.known_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Triangular
+antichain/StarOrder.lean sha256=4ffc2edcd5b06eb86f93f37725de9efa01eb4bf51969ec2872cb90d4975e05b2
+'Compressed.Star.old_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.Star.leaves_antichain' does not depend on any axioms
+'Compressed.Star.every_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.Star.center_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed StarOrder
+access/Mandatory.lean sha256=0694ccfbdefbae2097b477e6d89db80c7b2a95f383e3816b6f1bde0234dec85f
+'Access.no_residual_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.singleton_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.mandatory_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Mandatory
+compressed/Roles.lean sha256=97b1a57b7953c02e6e8b8085cf85dcb33847b1a2d5ce90957bec5b5a05092f20
+'Compressed.path_of_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.head_of_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.via_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.tail_of_via' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Roles
+compressed/Ordinary.lean sha256=1e96b977289291013530a0a873900f1c97db58883675f7a99768b3b177cca791
+'Compressed.original_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.activation_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.private_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.private_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.exceptional_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed Ordinary
+compressed/BudgetCut.lean sha256=1a0a9b42f9f5c5a10c02cafb34400c04e7c75edd80e40d2bd5a8a7384cfbf158
+'Compressed.activated_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.xi_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.xi_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed BudgetCut
+antichain/RoleCut.lean sha256=805bab91674917212a6da1a3c3ed30e5c7c928c5895916576a435a7e8e46bde9
+'Compressed.compressed_ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.antichain_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.pair_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RoleCut
+field/RealDAG.lean sha256=eb26a7a5b3b5cd92ca9153d39e7db672a47fd188c78c47d440c1626ade84f58f
+'RealDAG.real_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDAG.real_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealDAG
+provenance/RealProvenance.lean sha256=27ac214ae1f3777d1e59aab29a12aff7287b8f7b10d14f054e8c98680e933522
+'Provenance.RealProvenance.two_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provenance.RealProvenance.all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealProvenance
+separator/RealAffine.lean sha256=aa5472a296d2ca75b2257ee0e018cd396e94c135d833b7efe3af2f41b2b9379c
+'AffineAudit.RealCase.any_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineAudit.RealCase.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealAffine
+marked/RealMarked.lean sha256=fde9b0e8c8397a0c067fce359005adf3662b9a218cc60794ec0b56f65b2bd684
+'Marked.RealMarked.explicit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.distinguish_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.minimal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.certificate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked.RealMarked.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealMarked
+confirm/RealConfirm.lean sha256=4f851e031157b8c9cc043b7f96c4932c1d784210f9dbd80be3460cfdf9a7fe70
+'Confirm.RealConfirm.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confirm.RealConfirm.independent_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealConfirm
+batch/RealBatch.lean sha256=060b36e4b6d4b5ed86cf4ff8e4de34088181e9f2d002487d905568e601e75f29
+'Batch.RealBatch.two_batch_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.RealBatch.one_batch_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.RealBatch.exact_two_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealBatch
+query/RealQuery.lean sha256=158a82b2a263ab34a34c4dee710ef6ef4514cc3f42d5158be18c17a9b59be781
+'Query.RealQuery.unknown_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.unknown_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.unknown_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.ordered_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.ordered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Query.RealQuery.ordered_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealQuery
+access/RealAccess.lean sha256=941b4c74d51bb7bec0d8b924087d25a483c4e7541a9eb268af7e5782713e54ef
+'Access.RealAccess.path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.RealAccess.discrepancy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.RealAccess.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.RealAccess.full_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.RealAccess.pins_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Access.RealAccess.mandatory_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealAccess
+compressed/RealCompressed.lean sha256=0d2ee012b3bc532c726cd28059255ef20ef9519203b257e3ce1f183bd048fdf2
+'Compressed.RealCompressed.compressed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.RealCompressed.private_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.RealCompressed.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.RealCompressed.xi_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealCompressed
+antichain/RealPairs.lean sha256=68242fabc012b342a8c91c2814d4fbdf1fccbc36ed7641540259cd553bc49598
+'Compressed.RealPairs.antichain_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compressed.RealPairs.pair_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay passed RealPairs
+PASS unique_modules=95 reports=248 real_modules=10
